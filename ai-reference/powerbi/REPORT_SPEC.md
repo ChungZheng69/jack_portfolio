@@ -60,7 +60,7 @@ the card says whether up is good.
 | KPI card | **Analyst hours / day** | `[Analyst Hours per Day @ Threshold]`, subtitle `[Analyst Hours Baseline Text]` | Compared with the production threshold of 30. |
 | Table | **Rule scorecard (back-test)** | Values: `dim_rule[rule_label]`, `dim_rule[queue]`, `[Rule Hits]`, `[Rule Share of Hits %]`, `[Rule Precision]`, `[Rule FP Rate]`, `[Rule Fraud Loss Flagged (MYR)]` | Sortable: R01 velocity is a quarter of hits at ~2% precision. |
 | Bar chart | **Precision by rule (red < 15%, amber < 40%)** | Category: `dim_rule[rule_label]`; Y: `[Rule Precision]` | Bar colour comes from the [Rule Precision Color] measure. |
-| Column + line combo | **Alerts (columns) and precision (line) by month** | Category: `dim_date[month_label]`; Y: `[Alerts]`; Y2: `[Alert Precision]` | Volume up, precision flat: noise, not better detection. |
+| Line chart | **Alert precision by month** | Category: `dim_date[month_label]`; Y: `[Alert Precision]` | Alert volume rises in campaign months but precision stays flat: more noise, not better detection. |
 
 ## 4 Operations: Is the queue under control, and does speed save money?
 
@@ -74,8 +74,8 @@ the card says whether up is good.
 | KPI card | **Cases / analyst / shift** | `[Cases per Analyst per Shift]`, subtitle `[Cases per Analyst Delta Text]` | BPO productivity number. |
 | KPI card | **Case recovery** | `[Case Recovery Rate %]`, subtitle `[Case Recovery Delta Text]` | Share of confirmed-fraud value held or recalled. Up is good. |
 | KPI card | **Open backlog** | `[Backlog (Open Cases)]` | Snapshot at the extract date, so it has no prior-period comparison. |
-| Column + line combo | **Cases (columns) and SLA breach % (line) by month** | Category: `dim_date[month_label]`; Y: `[Cases Opened]`; Y2: `[SLA Breach %]` | SLA breaks in campaign months, worst on nights. |
-| Column chart | **SLA breach % by risk band and shift** | Category: `dim_risk_band[risk_band]`; Y: `[SLA Breach %]`; Series: `fact_cases[opened_shift]` | Night shift has half the people. |
+| Column chart | **SLA breach % by month and shift** | Category: `dim_date[month_label]`; Y: `[SLA Breach %]`; Series: `fact_cases[opened_shift]` | SLA breaks in campaign months, worst on nights (half the people). |
+| Bar chart | **SLA breach % by risk band** | Category: `dim_risk_band[risk_band]`; Y: `[SLA Breach %]` | About 1 in 9 Critical cases misses its 1-hour SLA. |
 | Column chart | **Recovery % by time to close (confirmed fraud)** | Category: `fact_cases[age_bucket]`; Y: `[Case Recovery Rate %]` | Under 1 hour recovers ~46%; after 12 hours almost nothing. |
 | Matrix | **Productivity by analyst tenure** | Rows: `dim_analyst[tenure_band]`; Values: `[Cases Opened]`, `[Avg Handle Time (min)]`, `[Cases per Analyst per Shift]`, `[SLA Breach %]` | New joiners take ~50% longer per case: a coaching target. |
 

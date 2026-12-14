@@ -214,7 +214,7 @@ class Page:
 
 VTYPE_LABEL = {
     "lineChart": "Line chart", "clusteredBarChart": "Bar chart", "clusteredColumnChart": "Column chart",
-    "columnChart": "Stacked column", "lineClusteredColumnComboChart": "Column + line combo",
+    "columnChart": "Stacked column",
     "tableEx": "Table", "pivotTable": "Matrix", "card": "Card", "slicer": "Slicer",
 }
 
@@ -308,9 +308,10 @@ def build_pages() -> list[Page]:
             {"Category": [C("dim_rule", "rule_label")], "Y": [M("Rule Precision")]},
             "Bar colour comes from the [Rule Precision Color] measure.", sort=(M("Rule Precision"), "Descending"),
             objects=prec_color)
-    p.chart("alerts_month", "lineClusteredColumnComboChart", (764, 460, 500, 224), "Alerts (columns) and precision (line) by month",
-            {"Category": [C("dim_date", "month_label")], "Y": [M("Alerts")], "Y2": [M("Alert Precision")]},
-            "Volume up, precision flat: noise, not better detection.", sort=(C("dim_date", "month_label"), "Ascending"))
+    p.chart("alerts_month", "lineChart", (764, 460, 500, 224), "Alert precision by month",
+            {"Category": [C("dim_date", "month_label")], "Y": [M("Alert Precision")]},
+            "Alert volume rises in campaign months but precision stays flat: more noise, not better detection.",
+            sort=(C("dim_date", "month_label"), "Ascending"))
     pages.append(p)
 
     # 4 ------------------------------------------------------------------
@@ -326,12 +327,12 @@ def build_pages() -> list[Page]:
         p.kpi(f"ops{i + 1}", (16 + i * 210, 124, 200, 90), label, m, d, note)
     p.kpi("ops6", (1066, 124, 198, 90), "Open backlog", "Backlog (Open Cases)", None,
           "Snapshot at the extract date, so it has no prior-period comparison.")
-    p.chart("sla_month", "lineClusteredColumnComboChart", (16, 222, 620, 226), "Cases (columns) and SLA breach % (line) by month",
-            {"Category": [C("dim_date", "month_label")], "Y": [M("Cases Opened")], "Y2": [M("SLA Breach %")]},
-            "SLA breaks in campaign months, worst on nights.", sort=(C("dim_date", "month_label"), "Ascending"))
-    p.chart("sla_band_shift", "clusteredColumnChart", (644, 222, 620, 226), "SLA breach % by risk band and shift",
-            {"Category": [C("dim_risk_band", "risk_band")], "Y": [M("SLA Breach %")], "Series": [C("fact_cases", "opened_shift")]},
-            "Night shift has half the people.", sort=(C("dim_risk_band", "risk_band"), "Ascending"))
+    p.chart("sla_month", "clusteredColumnChart", (16, 222, 620, 226), "SLA breach % by month and shift",
+            {"Category": [C("dim_date", "month_label")], "Y": [M("SLA Breach %")], "Series": [C("fact_cases", "opened_shift")]},
+            "SLA breaks in campaign months, worst on nights (half the people).", sort=(C("dim_date", "month_label"), "Ascending"))
+    p.chart("sla_band", "clusteredBarChart", (644, 222, 620, 226), "SLA breach % by risk band",
+            {"Category": [C("dim_risk_band", "risk_band")], "Y": [M("SLA Breach %")]},
+            "About 1 in 9 Critical cases misses its 1-hour SLA.", sort=(C("dim_risk_band", "risk_band"), "Ascending"))
     p.chart("recovery_speed", "clusteredColumnChart", (16, 456, 410, 228), "Recovery % by time to close (confirmed fraud)",
             {"Category": [C("fact_cases", "age_bucket")], "Y": [M("Case Recovery Rate %")]},
             "Under 1 hour recovers ~46%; after 12 hours almost nothing.", sort=(C("fact_cases", "age_bucket"), "Ascending"))

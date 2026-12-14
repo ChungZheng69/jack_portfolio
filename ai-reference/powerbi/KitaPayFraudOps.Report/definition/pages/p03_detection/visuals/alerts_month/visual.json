@@ -10,7 +10,7 @@
     "tabOrder": 24000
   },
   "visual": {
-    "visualType": "lineClusteredColumnComboChart",
+    "visualType": "lineChart",
     "query": {
       "queryState": {
         "Category": {
@@ -32,24 +32,6 @@
           ]
         },
         "Y": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
-                  "Property": "Alerts"
-                }
-              },
-              "queryRef": "_Measures.Alerts",
-              "nativeQueryRef": "Alerts"
-            }
-          ]
-        },
-        "Y2": {
           "projections": [
             {
               "field": {
@@ -101,7 +83,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Alerts (columns) and precision (line) by month'"
+                  "Value": "'Alert precision by month'"
                 }
               }
             }

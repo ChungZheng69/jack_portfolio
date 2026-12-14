@@ -29,8 +29,9 @@ table _Measures
 		formatString: #,0
 		displayFolder: 2. Fraud
 
-	/// Fraud transactions per 10,000 transactions (basis points). 50 bps = 0.5%.
-	measure 'Fraud Rate (bps)' = DIVIDE ( [Fraud Txn], [Total Txn] ) * 10000
+	/// Fraud transactions per 10,000 transactions (basis points). 50 bps = 0.5%. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Fraud Rate (bps)' =
+			DIVIDE ( [Fraud Txn], CALCULATE ( [Total Txn], REMOVEFILTERS ( dim_typology ) ) ) * 10000
 		formatString: 0.0
 		displayFolder: 2. Fraud
 
@@ -87,8 +88,9 @@ table _Measures
 		formatString: #,0
 		displayFolder: 3. Detection
 
-	/// Of all alerts, the share that were real fraud. Low precision = analysts chasing noise.
-	measure 'Alert Precision' = DIVIDE ( [True Positive Alerts], [Alerts] )
+	/// Of all alerts, the share that were real fraud. Low precision = analysts chasing noise. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Alert Precision' =
+			DIVIDE ( [True Positive Alerts], CALCULATE ( [Alerts], REMOVEFILTERS ( dim_typology ) ) )
 		formatString: 0.0%
 		displayFolder: 3. Detection
 
@@ -458,8 +460,9 @@ table _Measures
 		formatString: #,0
 		displayFolder: 6. What-if threshold
 
-	/// Precision at the selected threshold: share of those alerts that are fraud.
-	measure 'Precision @ Threshold' = DIVIDE ( [Fraud Caught @ Threshold], [Alerts @ Threshold] )
+	/// Precision at the selected threshold: share of those alerts that are fraud. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Precision @ Threshold' =
+			DIVIDE ( [Fraud Caught @ Threshold], CALCULATE ( [Alerts @ Threshold], REMOVEFILTERS ( dim_typology ) ) )
 		formatString: 0.0%
 		displayFolder: 6. What-if threshold
 
@@ -530,8 +533,9 @@ table _Measures
 		formatString: #,0
 		displayFolder: 7. Rules
 
-	/// Share of a rule's hits that were fraud.
-	measure 'Rule Precision' = DIVIDE ( [Rule Fraud Hits], [Rule Hits] )
+	/// Share of a rule's hits that were fraud. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Rule Precision' =
+			DIVIDE ( [Rule Fraud Hits], CALCULATE ( [Rule Hits], REMOVEFILTERS ( dim_typology ) ) )
 		formatString: 0.0%
 		displayFolder: 7. Rules
 

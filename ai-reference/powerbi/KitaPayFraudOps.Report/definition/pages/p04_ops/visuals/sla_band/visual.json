@@ -1,6 +1,6 @@
 {
   "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
-  "name": "sla_band_shift",
+  "name": "sla_band",
   "position": {
     "x": 644,
     "y": 222,
@@ -10,7 +10,7 @@
     "tabOrder": 23000
   },
   "visual": {
-    "visualType": "clusteredColumnChart",
+    "visualType": "clusteredBarChart",
     "query": {
       "queryState": {
         "Category": {
@@ -48,24 +48,6 @@
               "nativeQueryRef": "SLA Breach %"
             }
           ]
-        },
-        "Series": {
-          "projections": [
-            {
-              "field": {
-                "Column": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "fact_cases"
-                    }
-                  },
-                  "Property": "opened_shift"
-                }
-              },
-              "queryRef": "fact_cases.opened_shift",
-              "nativeQueryRef": "opened_shift"
-            }
-          ]
         }
       },
       "sortDefinition": {
@@ -101,7 +83,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'SLA breach % by risk band and shift'"
+                  "Value": "'SLA breach % by risk band'"
                 }
               }
             }

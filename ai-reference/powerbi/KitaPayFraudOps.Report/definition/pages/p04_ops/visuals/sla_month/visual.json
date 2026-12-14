@@ -10,7 +10,7 @@
     "tabOrder": 22000
   },
   "visual": {
-    "visualType": "lineClusteredColumnComboChart",
+    "visualType": "clusteredColumnChart",
     "query": {
       "queryState": {
         "Category": {
@@ -41,29 +41,29 @@
                       "Entity": "_Measures"
                     }
                   },
-                  "Property": "Cases Opened"
-                }
-              },
-              "queryRef": "_Measures.Cases Opened",
-              "nativeQueryRef": "Cases Opened"
-            }
-          ]
-        },
-        "Y2": {
-          "projections": [
-            {
-              "field": {
-                "Measure": {
-                  "Expression": {
-                    "SourceRef": {
-                      "Entity": "_Measures"
-                    }
-                  },
                   "Property": "SLA Breach %"
                 }
               },
               "queryRef": "_Measures.SLA Breach %",
               "nativeQueryRef": "SLA Breach %"
+            }
+          ]
+        },
+        "Series": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "opened_shift"
+                }
+              },
+              "queryRef": "fact_cases.opened_shift",
+              "nativeQueryRef": "opened_shift"
             }
           ]
         }
@@ -101,7 +101,7 @@
             "text": {
               "expr": {
                 "Literal": {
-                  "Value": "'Cases (columns) and SLA breach % (line) by month'"
+                  "Value": "'SLA breach % by month and shift'"
                 }
               }
             }
