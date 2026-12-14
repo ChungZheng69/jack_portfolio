@@ -1,0 +1,16 @@
+analyst_id,analyst_name,shift,tenure_months
+A01,Analyst 01,Day,22.0
+A02,Analyst 02,Day,31.0
+A03,Analyst 03,Day,45.0
+A04,Analyst 04,Day,8.0
+A05,Analyst 05,Day,26.0
+A06,Analyst 06,Day,15.0
+A07,Analyst 07,Day,
+A08,Analyst 08,Day,22.0
+A09,Analyst 09,Day,16.0
+A10,Analyst 10,Day,2.0
+A11,Analyst 11,Night,5.0
+A12,Analyst 12,Night,26.0
+A13,Analyst 13,Night,12.0
+A14,Analyst 14,Night,17.0
+A15,Analyst 15,Night,6.0

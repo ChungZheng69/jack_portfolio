@@ -1,0 +1,6 @@
+# Full generated data is ~55 MB: rebuild it with `python ai-reference/run_all.py`.
+# A 5,000-row sample of every table is committed in data/sample/.
+data/raw/
+data/kitapay.duckdb
+data/kitapay.duckdb.wal
+__pycache__/
