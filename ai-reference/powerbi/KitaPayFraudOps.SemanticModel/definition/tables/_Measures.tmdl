@@ -132,9 +132,10 @@ table _Measures
 		formatString: #,0
 		displayFolder: 4. Ops
 
-	/// Cases still open at the end of the latest day in view (the queue backlog).
+	/// Cases still open at the end of the latest day in view (the queue backlog). Capped at the last
+	/// day with transactions, so the default view shows the end-of-November queue, not the extract date.
 	measure 'Backlog (Open Cases)' =
-			VAR _end = MAX ( dim_date[date] )
+			VAR _end = MIN ( MAX ( dim_date[date] ), [_Last Data Date] )
 			RETURN
 				CALCULATE (
 					COUNTROWS ( fact_cases ),
@@ -156,6 +157,15 @@ table _Measures
 	/// Median hours from alert to case closed (or age so far, if still open).
 	measure 'Median Resolution (h)' = MEDIAN ( fact_cases[resolution_hours] )
 		formatString: 0.00
+		displayFolder: 4. Ops
+
+	/// Share of confirmed-fraud case value that was held or recalled. Slice by fact_cases[age_bucket]: the faster a case closes, the more money comes back.
+	measure 'Case Recovery Rate %' =
+			CALCULATE (
+				DIVIDE ( SUM ( fact_cases[recovered_myr] ), SUM ( fact_cases[amount_myr] ) ),
+				fact_cases[outcome] = "Confirmed fraud"
+			)
+		formatString: 0.0%
 		displayFolder: 4. Ops
 
 	/// Cases that took longer than their SLA (Critical 1h, High 4h, Medium 12h).
@@ -321,6 +331,70 @@ table _Measures
 			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 pts;▼ 0.0 pts;● 0.0 pts" ) & "  " & [Comparison Label] )
 		displayFolder: 5. Time intelligence\KPI subtitles
 
+	/// Change in cases opened: comparison window vs the window before it.
+	measure 'Cases Opened vs PP %' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Cases Opened], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Cases Opened], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN DIVIDE ( _cur - _prev, _prev )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Time intelligence
+
+	/// Change in average handle time, in minutes.
+	measure 'Avg Handle Time vs PP (min)' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Avg Handle Time (min)], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Avg Handle Time (min)], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), _cur - _prev )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// Change in case recovery rate, in percentage points.
+	measure 'Case Recovery vs PP (pts)' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Case Recovery Rate %], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Case Recovery Rate %], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), ( _cur - _prev ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// Change in cases worked per analyst per shift.
+	measure 'Cases per Analyst vs PP' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Cases per Analyst per Shift], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Cases per Analyst per Shift], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), _cur - _prev )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// KPI subtitle for Cases Opened. Neither direction is good on its own: read it with SLA breach.
+	measure 'Cases Opened Delta Text' =
+			VAR _d = [Cases Opened vs PP %]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0%;▼ 0.0%;● 0.0%" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Avg Handle Time. Up is bad.
+	measure 'Avg Handle Time Delta Text' =
+			VAR _d = [Avg Handle Time vs PP (min)]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 min;▼ 0.0 min;● 0.0 min" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Case Recovery Rate. Up is good.
+	measure 'Case Recovery Delta Text' =
+			VAR _d = [Case Recovery vs PP (pts)]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 pts;▼ 0.0 pts;● 0.0 pts" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Cases per Analyst per Shift.
+	measure 'Cases per Analyst Delta Text' =
+			VAR _d = [Cases per Analyst vs PP]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0;▼ 0.0;● 0.0" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
 	/// Gross fraud loss in the previous month (for month-by-month tables).
 	measure 'Fraud Loss PM' =
 			CALCULATE ( [Fraud Loss (MYR)], DATEADD ( dim_date[date], -1, MONTH ) )
@@ -419,6 +493,31 @@ table _Measures
 			RETURN DIVIDE ( [Alerts @ Threshold] - _today, _today )
 		formatString: +0.0%;-0.0%;0.0%
 		displayFolder: 6. What-if threshold
+
+	/// What-if card subtitle: the same number at the production threshold of 30.
+	measure 'Alerts per Day Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Alerts per Day @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: precision at the production threshold of 30.
+	measure 'Precision Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Precision @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0%" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: recall at the production threshold of 30.
+	measure 'Recall Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Recall @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0%" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: loss covered at the production threshold of 30.
+	measure 'Loss Covered Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Loss Covered % @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0%" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: analyst hours per day at the production threshold of 30.
+	measure 'Analyst Hours Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Analyst Hours per Day @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0" )
+		displayFolder: 6. What-if threshold\Baseline text
 
 	/// Transactions on which a rule fired (back-test over every transaction).
 	measure 'Rule Hits' = COUNTROWS ( fact_rule_hits )
