@@ -1,0 +1,120 @@
+relationship 584180f2-fa3c-50a4-8c0c-8557ffe3e03c
+	fromColumn: fact_transactions.date
+	toColumn: dim_date.date
+
+relationship e5de68be-8afc-58a9-9051-a93426f454e3
+	fromColumn: fact_alerts.date
+	toColumn: dim_date.date
+
+relationship 598ec2a9-7f50-5415-a5a8-79c5874223e5
+	fromColumn: fact_cases.date
+	toColumn: dim_date.date
+
+relationship 2be003bb-429c-5fca-a874-aabc45d0303f
+	fromColumn: fact_rule_hits.date
+	toColumn: dim_date.date
+
+relationship 43b2a5ad-b4a4-54d5-9cb9-31c606e047dc
+	fromColumn: fact_transactions.user_id
+	toColumn: dim_user.user_id
+
+relationship 4893b15b-56d6-5ef8-8b9f-098399356e87
+	fromColumn: fact_alerts.user_id
+	toColumn: dim_user.user_id
+
+relationship e5cc2534-083b-51bd-81eb-97c77cbb85f0
+	fromColumn: fact_cases.user_id
+	toColumn: dim_user.user_id
+
+relationship 7a58d1e4-89ee-5263-b6b7-e5cce2d511c7
+	fromColumn: fact_rule_hits.user_id
+	toColumn: dim_user.user_id
+
+relationship 8c176d6e-a5a8-5383-b45b-a62b8f32eeb1
+	fromColumn: fact_transactions.state
+	toColumn: dim_location.state
+
+relationship 3ff55775-2cd7-5854-8dcd-766373b00a82
+	fromColumn: fact_alerts.state
+	toColumn: dim_location.state
+
+relationship ad08f22f-03a0-5777-9168-8fc90a1bdfa1
+	fromColumn: fact_cases.state
+	toColumn: dim_location.state
+
+relationship 2e2468aa-5b09-539b-acce-8e5e6b8b6ec0
+	fromColumn: fact_rule_hits.state
+	toColumn: dim_location.state
+
+relationship 82fc82ee-aaa6-5af9-83c4-2955ff627d16
+	fromColumn: fact_transactions.channel
+	toColumn: dim_channel.channel
+
+relationship b3a2a70f-1d03-587a-b2bc-2d78b659cf7a
+	fromColumn: fact_alerts.channel
+	toColumn: dim_channel.channel
+
+relationship 5141c257-9b5a-57fa-a508-3bbef4402476
+	fromColumn: fact_cases.channel
+	toColumn: dim_channel.channel
+
+relationship dac34187-c246-5781-a271-c9611f8db3ae
+	fromColumn: fact_rule_hits.channel
+	toColumn: dim_channel.channel
+
+relationship 5ce9a86b-1b00-55ed-9fda-e84baa25202a
+	fromColumn: fact_transactions.fraud_typology
+	toColumn: dim_typology.fraud_typology
+
+relationship c53c640a-e48e-5067-a746-7761b7859e92
+	fromColumn: fact_alerts.fraud_typology
+	toColumn: dim_typology.fraud_typology
+
+relationship ade83dbb-4692-5dfb-ab3c-3bf9ed397c99
+	fromColumn: fact_cases.fraud_typology
+	toColumn: dim_typology.fraud_typology
+
+relationship 51b49dbc-c480-58d1-98e8-a44c7211a338
+	fromColumn: fact_rule_hits.fraud_typology
+	toColumn: dim_typology.fraud_typology
+
+relationship 1c6ea88f-f017-5013-a97d-828eb1f1af59
+	fromColumn: fact_transactions.risk_band
+	toColumn: dim_risk_band.risk_band
+
+relationship b9267999-446d-519f-88d0-6158db60ac93
+	fromColumn: fact_alerts.risk_band
+	toColumn: dim_risk_band.risk_band
+
+relationship bcc47622-6170-5d3c-ba7d-ac43f213b814
+	fromColumn: fact_cases.risk_band
+	toColumn: dim_risk_band.risk_band
+
+relationship b0d80cdd-d655-5da8-9aa2-c28101bb8819
+	fromColumn: fact_rule_hits.risk_band
+	toColumn: dim_risk_band.risk_band
+
+relationship 722c4b81-d1f6-517a-a84f-f72c6b509d2a
+	fromColumn: fact_transactions.merchant_id
+	toColumn: dim_merchant.merchant_id
+
+relationship 657478b6-ac95-5845-bb43-530153ee03d3
+	fromColumn: fact_rule_hits.rule_id
+	toColumn: dim_rule.rule_id
+
+relationship ebffba46-b2a1-5695-b04b-137e202b9fe0
+	fromColumn: fact_alerts.primary_rule_id
+	toColumn: dim_rule.rule_id
+
+relationship c7df1a9d-e839-50c5-a71b-7345ab1d6c1c
+	fromColumn: fact_cases.analyst_id
+	toColumn: dim_analyst.analyst_id
+
+relationship 55434928-6c5c-5493-ab35-0981c3c858cb
+	isActive: false
+	fromColumn: fact_cases.closed_date
+	toColumn: dim_date.date
+
+relationship 27e64aae-aec0-5a0e-834b-ee798f984aa0
+	fromColumn: dim_device_link.user_id
+	toColumn: dim_user.user_id

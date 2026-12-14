@@ -1,0 +1,162 @@
+/// Calendar, marked as the model's date table.
+table dim_date
+	lineageTag: 009170a0-f4f2-5285-8e37-34b6e3d634bf
+	dataCategory: Time
+
+	column date
+		dataType: dateTime
+		isKey
+		formatString: dd mmm yyyy
+		lineageTag: ac7fd367-44e4-5507-8027-8c26685ede45
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column date_key
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4807cbd1-b7d1-59ea-9dcd-ec9783a7d424
+		summarizeBy: none
+		sourceColumn: date_key
+
+		annotation SummarizationSetBy = Automatic
+
+	column year
+		dataType: int64
+		formatString: 0
+		lineageTag: ae157ce9-b922-5cf1-9f57-df2ab6ff4b04
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_num
+		dataType: int64
+		formatString: 0
+		lineageTag: 9b72b628-3ad2-5b9e-b5c6-0b44d11eb8a6
+		summarizeBy: none
+		sourceColumn: month_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_label
+		dataType: string
+		lineageTag: c141c36c-d95c-5427-b257-240154ffb91f
+		summarizeBy: none
+		sourceColumn: month_label
+		sortByColumn: month_start
+
+		annotation SummarizationSetBy = Automatic
+
+	column month_start
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 581f9285-5db5-553b-bf53-ea295fabab0e
+		summarizeBy: none
+		sourceColumn: month_start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column week_start
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 225e3544-ac16-5fbd-89b9-9ed68d54e54c
+		summarizeBy: none
+		sourceColumn: week_start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column weekday_num
+		dataType: int64
+		formatString: 0
+		lineageTag: 4a8de4c4-ac7c-5d78-9436-d519240efd30
+		summarizeBy: none
+		sourceColumn: weekday_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column weekday_name
+		dataType: string
+		lineageTag: 3cd4107c-9082-5ff9-a25e-7c132bc1573c
+		summarizeBy: none
+		sourceColumn: weekday_name
+		sortByColumn: weekday_num
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_weekend
+		dataType: boolean
+		lineageTag: 25402fd1-2249-5047-8390-0f49f7ff0904
+		summarizeBy: none
+		sourceColumn: is_weekend
+
+		annotation SummarizationSetBy = Automatic
+
+	column day_of_month
+		dataType: int64
+		formatString: 0
+		lineageTag: bd5e4e99-afaa-519a-8bae-b125ce305252
+		summarizeBy: none
+		sourceColumn: day_of_month
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_payday_window
+		dataType: boolean
+		lineageTag: fd6a355b-8538-5260-a4d9-59a91c0000ae
+		summarizeBy: none
+		sourceColumn: is_payday_window
+
+		annotation SummarizationSetBy = Automatic
+
+	column campaign
+		dataType: string
+		lineageTag: 08b3ec22-a8f5-5018-b78c-2eb187a0f8a1
+		summarizeBy: none
+		sourceColumn: campaign
+
+		annotation SummarizationSetBy = Automatic
+
+	column in_reporting_period
+		dataType: boolean
+		lineageTag: 9eae9ccd-155e-56fc-b6a4-c2036f96f4dd
+		summarizeBy: none
+		sourceColumn: in_reporting_period
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_date = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"date", type date},
+				        {"date_key", Int64.Type},
+				        {"year", Int64.Type},
+				        {"month_num", Int64.Type},
+				        {"month_label", type text},
+				        {"month_start", type date},
+				        {"week_start", type date},
+				        {"weekday_num", Int64.Type},
+				        {"weekday_name", type text},
+				        {"is_weekend", type logical},
+				        {"day_of_month", Int64.Type},
+				        {"is_payday_window", type logical},
+				        {"campaign", type text},
+				        {"in_reporting_period", type logical}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

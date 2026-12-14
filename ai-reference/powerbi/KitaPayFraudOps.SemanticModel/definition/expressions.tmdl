@@ -1,0 +1,6 @@
+/// Folder that holds the model CSVs (ai-reference/data/model/). Change it in
+/// Transform data > Edit parameters. It must end with a backslash.
+expression DataFolder = "C:\KitaPay\ai-reference\data\model\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 589a2463-d46b-51fc-ac83-ae23f1d7bb00
+
+	annotation PBI_ResultType = Text

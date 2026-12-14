@@ -1,0 +1,68 @@
+/// Low / Medium / High / Critical, with score range and SLA target.
+table dim_risk_band
+	lineageTag: 0f93446c-0409-54d2-9843-3a6642c998f3
+
+	column risk_band
+		dataType: string
+		lineageTag: aad318ff-3103-56a3-a032-06be434d0461
+		summarizeBy: none
+		sourceColumn: risk_band
+		sortByColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column min_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 2e7829d5-187d-574b-b796-110809f48145
+		summarizeBy: none
+		sourceColumn: min_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column max_score
+		dataType: int64
+		formatString: 0
+		lineageTag: d4661425-5d40-53fe-8464-800f8d1b2f04
+		summarizeBy: none
+		sourceColumn: max_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_target_hours
+		dataType: int64
+		formatString: 0
+		lineageTag: dea1e291-55ed-5bc1-bde8-b10a409c4531
+		summarizeBy: none
+		sourceColumn: sla_target_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column sort_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 07c95714-be3d-5def-a845-dcbf8ea3781f
+		summarizeBy: none
+		sourceColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_risk_band = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_risk_band.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"risk_band", type text},
+				        {"min_score", Int64.Type},
+				        {"max_score", Int64.Type},
+				        {"sla_target_hours", Int64.Type},
+				        {"sort_order", Int64.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

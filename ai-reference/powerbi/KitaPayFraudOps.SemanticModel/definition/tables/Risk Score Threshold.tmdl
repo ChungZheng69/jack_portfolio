@@ -1,0 +1,29 @@
+/// What-if parameter: the alert threshold to back-test (0 to 100, steps of 5).
+/// Production alerts at 30. Move the slider to see alerts, precision and fraud caught change.
+table 'Risk Score Threshold'
+	lineageTag: 2f9d4c61-7a0b-4e8e-b6d3-1c5a9e0f4b72
+
+	/// The threshold picked on the slider. Defaults to 30 (production) when nothing is picked.
+	measure 'Risk Score Threshold Value' = SELECTEDVALUE ( 'Risk Score Threshold'[Risk Score Threshold], 30 )
+		formatString: 0
+
+	column 'Risk Score Threshold'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b1e7d20-4c3a-4f59-9e61-0a2d7c4b5f93
+		summarizeBy: none
+		sourceColumn: [Value]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 0
+				}
+
+		annotation SummarizationSetBy = User
+
+	partition 'Risk Score Threshold' = calculated
+		mode: import
+		source = GENERATESERIES ( 0, 100, 5 )
+
+	annotation PBI_ResultType = Table
+

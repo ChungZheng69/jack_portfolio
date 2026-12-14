@@ -1,0 +1,314 @@
+/// One row per case worked by the fraud ops team: queue, analyst, timings, SLA, outcome, recovery.
+table fact_cases
+	lineageTag: 3b72b030-b1c7-50c6-bf71-4b833c39ead5
+
+	column case_id
+		dataType: string
+		lineageTag: 7853aa8b-e97a-56bf-801c-17ab835d9539
+		summarizeBy: none
+		sourceColumn: case_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column alert_id
+		dataType: string
+		isHidden
+		lineageTag: bb9fcc93-ea9c-553a-b29f-60f0de50049e
+		summarizeBy: none
+		sourceColumn: alert_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column txn_id
+		dataType: string
+		lineageTag: a8b3a09c-6607-541c-839d-4a4abbceb7a0
+		summarizeBy: none
+		sourceColumn: txn_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column user_id
+		dataType: string
+		isHidden
+		lineageTag: 4ab6372d-0f4f-59a0-bfbc-474e7615c695
+		summarizeBy: none
+		sourceColumn: user_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column queue
+		dataType: string
+		lineageTag: dcdb3b15-c9f3-5d9a-a0f4-eea7806179e1
+		summarizeBy: none
+		sourceColumn: queue
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_band
+		dataType: string
+		isHidden
+		lineageTag: aded28e2-9639-5a2c-897c-02d96cb7ec79
+		summarizeBy: none
+		sourceColumn: risk_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column analyst_id
+		dataType: string
+		isHidden
+		lineageTag: 65f1bb8c-a68b-51a8-81db-4bffefcb96a9
+		summarizeBy: none
+		sourceColumn: analyst_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 8652c980-4248-5fba-8afe-a73f82ffbbfb
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column opened_at
+		dataType: dateTime
+		formatString: dd mmm yyyy hh:nn
+		lineageTag: 990d506b-527f-5428-9525-7f547391563e
+		summarizeBy: none
+		sourceColumn: opened_at
+
+		annotation SummarizationSetBy = Automatic
+
+	column assigned_at
+		dataType: dateTime
+		formatString: dd mmm yyyy hh:nn
+		lineageTag: b150d9e6-ac11-5b41-811a-e0251383dee7
+		summarizeBy: none
+		sourceColumn: assigned_at
+
+		annotation SummarizationSetBy = Automatic
+
+	column closed_at
+		dataType: dateTime
+		formatString: dd mmm yyyy hh:nn
+		lineageTag: 5d38a7f6-ae6f-5adc-9ffe-03c9327bd5df
+		summarizeBy: none
+		sourceColumn: closed_at
+
+		annotation SummarizationSetBy = Automatic
+
+	column closed_date
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 8241c929-63df-5ba3-984c-1d82f112385f
+		summarizeBy: none
+		sourceColumn: closed_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column opened_shift
+		dataType: string
+		lineageTag: 16c1c81b-9307-5f49-b6b2-f473094e93a7
+		summarizeBy: none
+		sourceColumn: opened_shift
+
+		annotation SummarizationSetBy = Automatic
+
+	column work_shift
+		dataType: string
+		lineageTag: 217979f6-9f4b-565f-8154-b68961bf0f8d
+		summarizeBy: none
+		sourceColumn: work_shift
+
+		annotation SummarizationSetBy = Automatic
+
+	column work_shift_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: d34dfce9-86c9-5768-b55e-28435367bf62
+		summarizeBy: none
+		sourceColumn: work_shift_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column handle_time_min
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 57e84571-c6ab-57ab-a8ca-43414485abb2
+		summarizeBy: none
+		sourceColumn: handle_time_min
+
+		annotation SummarizationSetBy = Automatic
+
+	column resolution_hours
+		dataType: double
+		formatString: #,0.0
+		lineageTag: a28d68d9-a08e-5aa7-9798-a12fb8e4fe30
+		summarizeBy: none
+		sourceColumn: resolution_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_target_hours
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c8bd09b-e4a0-5f4d-98c6-aed5a28be09d
+		summarizeBy: none
+		sourceColumn: sla_target_hours
+
+		annotation SummarizationSetBy = Automatic
+
+	column sla_breached
+		dataType: boolean
+		lineageTag: 119089a6-2207-524c-b50b-bc3a8b11250a
+		summarizeBy: none
+		sourceColumn: sla_breached
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_open
+		dataType: boolean
+		lineageTag: 93df717e-a5c0-5396-a62a-5a4bba52ce47
+		summarizeBy: none
+		sourceColumn: is_open
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_bucket
+		dataType: string
+		lineageTag: bb696fbc-ed48-5d39-aece-008110767309
+		summarizeBy: none
+		sourceColumn: age_bucket
+
+		annotation SummarizationSetBy = Automatic
+
+	column outcome
+		dataType: string
+		lineageTag: 930cc76a-716b-5874-a605-8aec55ac853f
+		summarizeBy: none
+		sourceColumn: outcome
+
+		annotation SummarizationSetBy = Automatic
+
+	column action
+		dataType: string
+		lineageTag: edbf6b46-079a-562b-a6f6-ec63169d5b51
+		summarizeBy: none
+		sourceColumn: action
+
+		annotation SummarizationSetBy = Automatic
+
+	column recovered_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: e2baa3b2-4981-5e21-a83b-c2ad68a5df46
+		summarizeBy: sum
+		sourceColumn: recovered_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		isHidden
+		lineageTag: b939ddf9-8191-52c1-9d45-57989327938b
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		isHidden
+		lineageTag: 794a25ff-6007-59c4-974c-e797a1e10b8f
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: c6b72a66-360f-5da2-a3aa-2940167dfb16
+		summarizeBy: sum
+		sourceColumn: amount_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	column fraud_typology
+		dataType: string
+		isHidden
+		lineageTag: d1f4788c-fb2d-5c16-b1ca-d356da0ba466
+		summarizeBy: none
+		sourceColumn: fraud_typology
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_fraud
+		dataType: boolean
+		lineageTag: af7f03c7-8bba-5ae7-a432-617c66b08093
+		summarizeBy: none
+		sourceColumn: is_fraud
+
+		annotation SummarizationSetBy = Automatic
+
+	column loss_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 91f03cd5-2750-5bdf-8c7f-ccb83aaad90e
+		summarizeBy: sum
+		sourceColumn: loss_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_cases = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_cases.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"case_id", type text},
+				        {"alert_id", type text},
+				        {"txn_id", type text},
+				        {"user_id", type text},
+				        {"queue", type text},
+				        {"risk_band", type text},
+				        {"analyst_id", type text},
+				        {"date", type date},
+				        {"opened_at", type datetime},
+				        {"assigned_at", type datetime},
+				        {"closed_at", type datetime},
+				        {"closed_date", type date},
+				        {"opened_shift", type text},
+				        {"work_shift", type text},
+				        {"work_shift_date", type date},
+				        {"handle_time_min", type number},
+				        {"resolution_hours", type number},
+				        {"sla_target_hours", Int64.Type},
+				        {"sla_breached", type logical},
+				        {"is_open", type logical},
+				        {"age_bucket", type text},
+				        {"outcome", type text},
+				        {"action", type text},
+				        {"recovered_myr", Currency.Type},
+				        {"state", type text},
+				        {"channel", type text},
+				        {"amount_myr", Currency.Type},
+				        {"fraud_typology", type text},
+				        {"is_fraud", type logical},
+				        {"loss_myr", Currency.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

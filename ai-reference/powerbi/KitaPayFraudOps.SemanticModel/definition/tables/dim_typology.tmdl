@@ -1,0 +1,56 @@
+/// Fraud type, or 'Not fraud'.
+table dim_typology
+	lineageTag: b6d0bc0e-bedf-529e-80d0-265d955f65b2
+
+	column fraud_typology
+		dataType: string
+		lineageTag: 2a6e0292-b080-51e1-a3cb-9a6ddfe356df
+		summarizeBy: none
+		sourceColumn: fraud_typology
+		sortByColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: e350c17a-0e18-5e37-9805-e2cbda5bb9ca
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column typical_signal
+		dataType: string
+		lineageTag: f9fda1a1-8be3-54f1-a225-10b590d61cb6
+		summarizeBy: none
+		sourceColumn: typical_signal
+
+		annotation SummarizationSetBy = Automatic
+
+	column sort_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 13050924-154f-5d94-a822-7c92a20aac17
+		summarizeBy: none
+		sourceColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_typology = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_typology.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"fraud_typology", type text},
+				        {"description", type text},
+				        {"typical_signal", type text},
+				        {"sort_order", Int64.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

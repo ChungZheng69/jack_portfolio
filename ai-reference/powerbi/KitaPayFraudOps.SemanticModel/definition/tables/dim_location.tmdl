@@ -1,0 +1,57 @@
+/// Malaysian states and regions (the user's home state).
+table dim_location
+	lineageTag: 2247f239-0f99-5e1b-b335-a100fb9a06c4
+
+	column state
+		dataType: string
+		lineageTag: 78a55613-267f-58b3-8ac2-9e9f533eee97
+		summarizeBy: none
+		sourceColumn: state
+		sortByColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column region
+		dataType: string
+		lineageTag: cab91a06-a9bd-569b-af3c-c3f771be3fe6
+		summarizeBy: none
+		sourceColumn: region
+
+		annotation SummarizationSetBy = Automatic
+
+	column state_for_map
+		dataType: string
+		lineageTag: 36b9d09e-6117-53f7-802d-b61f0b734db5
+		summarizeBy: none
+		sourceColumn: state_for_map
+		dataCategory: StateOrProvince
+
+		annotation SummarizationSetBy = Automatic
+
+	column sort_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 897607ed-74b8-5fc1-933b-de8eac30aa77
+		summarizeBy: none
+		sourceColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_location = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_location.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"state", type text},
+				        {"region", type text},
+				        {"state_for_map", type text},
+				        {"sort_order", Int64.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

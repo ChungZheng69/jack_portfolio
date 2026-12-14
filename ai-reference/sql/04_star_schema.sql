@@ -207,6 +207,13 @@ SELECT
     c.closed_at,
     CAST(c.closed_at AS DATE)                       AS closed_date,
     CASE WHEN hour(c.opened_at) BETWEEN 7 AND 18 THEN 'Day' ELSE 'Night' END AS opened_shift,
+    -- The shift that worked the case. A night shift runs 19:00-07:00, so work done
+    -- after midnight belongs to the shift that started the evening before.
+    CASE WHEN c.assigned_at IS NULL THEN NULL
+         WHEN hour(c.assigned_at) BETWEEN 7 AND 18 THEN 'Day' ELSE 'Night' END AS work_shift,
+    CASE WHEN c.assigned_at IS NULL THEN NULL
+         WHEN hour(c.assigned_at) < 7 THEN CAST(c.assigned_at AS DATE) - 1
+         ELSE CAST(c.assigned_at AS DATE) END     AS work_shift_date,
     c.handle_time_min,
     ROUND(c.age_hours, 2)                           AS resolution_hours,  -- or age so far, if open
     c.sla_target_hours,

@@ -1,0 +1,63 @@
+/// Fraud analysts, their shift and tenure.
+table dim_analyst
+	lineageTag: f6e4b13b-c786-5353-bdd2-8c0f5b392a83
+
+	column analyst_id
+		dataType: string
+		lineageTag: d10f47d0-4066-5b84-a0db-e1f063736201
+		summarizeBy: none
+		sourceColumn: analyst_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column analyst_name
+		dataType: string
+		lineageTag: 9756b4fd-0e9c-56d9-be9d-8bc90da19435
+		summarizeBy: none
+		sourceColumn: analyst_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column shift
+		dataType: string
+		lineageTag: c374edfe-c9ee-581e-8e09-2744476f5bb1
+		summarizeBy: none
+		sourceColumn: shift
+
+		annotation SummarizationSetBy = Automatic
+
+	column tenure_months
+		dataType: double
+		formatString: #,0.0
+		lineageTag: 3f3401f6-6a03-549f-9a31-e8700e8e920c
+		summarizeBy: none
+		sourceColumn: tenure_months
+
+		annotation SummarizationSetBy = Automatic
+
+	column tenure_band
+		dataType: string
+		lineageTag: ea4cd6bc-38f9-5a52-bab0-ad23c29826fd
+		summarizeBy: none
+		sourceColumn: tenure_band
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_analyst = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_analyst.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"analyst_id", type text},
+				        {"analyst_name", type text},
+				        {"shift", type text},
+				        {"tenure_months", type number},
+				        {"tenure_band", type text}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

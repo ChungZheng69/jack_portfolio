@@ -1,0 +1,82 @@
+/// Which devices each user has linked, and how many accounts share each device.
+table dim_device_link
+	lineageTag: 36e9df14-65fe-5f23-bf89-ac380cbd2840
+
+	column user_id
+		dataType: string
+		lineageTag: 5b4387a9-1108-5846-bfac-bacfaf6b2750
+		summarizeBy: none
+		sourceColumn: user_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column device_id
+		dataType: string
+		lineageTag: 6a64d0c1-9624-5ea5-ae73-bbc2d0556645
+		summarizeBy: none
+		sourceColumn: device_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column linked_ts
+		dataType: dateTime
+		formatString: dd mmm yyyy hh:nn
+		lineageTag: fe39fa75-16c2-5b6e-8674-aeafef3ead05
+		summarizeBy: none
+		sourceColumn: linked_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column device_os
+		dataType: string
+		lineageTag: 3b520939-0f77-5057-8f60-7acfcef729b9
+		summarizeBy: none
+		sourceColumn: device_os
+
+		annotation SummarizationSetBy = Automatic
+
+	column device_class
+		dataType: string
+		lineageTag: ad7b9295-bd67-592d-8303-5538c25e2b39
+		summarizeBy: none
+		sourceColumn: device_class
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_emulator
+		dataType: boolean
+		lineageTag: 90fcb220-99bb-555c-b8f8-71873fa39abd
+		summarizeBy: none
+		sourceColumn: is_emulator
+
+		annotation SummarizationSetBy = Automatic
+
+	column accounts_on_device
+		dataType: int64
+		formatString: 0
+		lineageTag: df322879-88d2-54b6-bff7-88cdc728f1b5
+		summarizeBy: none
+		sourceColumn: accounts_on_device
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_device_link = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_device_link.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"user_id", type text},
+				        {"device_id", type text},
+				        {"linked_ts", type datetime},
+				        {"device_os", type text},
+				        {"device_class", type text},
+				        {"is_emulator", type logical},
+				        {"accounts_on_device", Int64.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

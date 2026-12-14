@@ -1,0 +1,176 @@
+/// One row per production alert (duplicates removed). An alert is raised when risk score >= 30.
+table fact_alerts
+	lineageTag: f6c2eb61-c746-5153-8228-1cf8da085657
+
+	column alert_id
+		dataType: string
+		lineageTag: e5337748-e0d9-52d1-b3f5-ace2fbf7b839
+		summarizeBy: none
+		sourceColumn: alert_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column txn_id
+		dataType: string
+		lineageTag: bac0f4f1-ac6a-5782-9160-d4029943f2f5
+		summarizeBy: none
+		sourceColumn: txn_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column user_id
+		dataType: string
+		isHidden
+		lineageTag: cec44b8e-cefe-55ba-b1ef-71136c76f43a
+		summarizeBy: none
+		sourceColumn: user_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: c28d274e-c062-5d69-bb90-0a628061c21e
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column created_at
+		dataType: dateTime
+		formatString: dd mmm yyyy hh:nn
+		lineageTag: 2af45d39-4bd9-55f1-9343-2347c85c756d
+		summarizeBy: none
+		sourceColumn: created_at
+
+		annotation SummarizationSetBy = Automatic
+
+	column alert_hour
+		dataType: int64
+		formatString: 0
+		lineageTag: 8f85260f-a913-5b14-977d-17a4a6525dc0
+		summarizeBy: none
+		sourceColumn: alert_hour
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 129d4142-3b96-5ea7-896c-3467d981b8a3
+		summarizeBy: none
+		sourceColumn: risk_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_band
+		dataType: string
+		isHidden
+		lineageTag: 19ac2045-36a4-5705-913c-60a999bd2398
+		summarizeBy: none
+		sourceColumn: risk_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column primary_rule_id
+		dataType: string
+		isHidden
+		lineageTag: 1160b4b2-5724-54ad-a871-8f5fb096410c
+		summarizeBy: none
+		sourceColumn: primary_rule_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column rules_hit
+		dataType: string
+		lineageTag: 360395bd-0b16-55d1-8edf-1eb2f724f125
+		summarizeBy: none
+		sourceColumn: rules_hit
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		isHidden
+		lineageTag: 637c658c-a90b-5dd9-abdd-26bdffb5cb92
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		isHidden
+		lineageTag: 610b3b62-4cec-5990-8b86-3f2ca623c107
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 63c8642d-2482-5fec-b5b4-28a21884241f
+		summarizeBy: sum
+		sourceColumn: amount_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	column fraud_typology
+		dataType: string
+		isHidden
+		lineageTag: b78723fd-fedf-5c6c-9cff-3fa4d602e5db
+		summarizeBy: none
+		sourceColumn: fraud_typology
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_fraud
+		dataType: boolean
+		lineageTag: 1bb6c3de-43e2-5442-9c2e-4094a3fc6bb5
+		summarizeBy: none
+		sourceColumn: is_fraud
+
+		annotation SummarizationSetBy = Automatic
+
+	column loss_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: c8e61958-2218-5476-801d-fa3a411f0b4a
+		summarizeBy: sum
+		sourceColumn: loss_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_alerts = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_alerts.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"alert_id", type text},
+				        {"txn_id", type text},
+				        {"user_id", type text},
+				        {"date", type date},
+				        {"created_at", type datetime},
+				        {"alert_hour", Int64.Type},
+				        {"risk_score", Int64.Type},
+				        {"risk_band", type text},
+				        {"primary_rule_id", type text},
+				        {"rules_hit", type text},
+				        {"state", type text},
+				        {"channel", type text},
+				        {"amount_myr", Currency.Type},
+				        {"fraud_typology", type text},
+				        {"is_fraud", type logical},
+				        {"loss_myr", Currency.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
