@@ -1,0 +1,169 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "cases",
+  "position": {
+    "x": 544,
+    "y": 500,
+    "z": 14000,
+    "height": 186,
+    "width": 720,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "case_id"
+                }
+              },
+              "queryRef": "fact_cases.case_id",
+              "nativeQueryRef": "case_id",
+              "displayName": "Case"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "queue"
+                }
+              },
+              "queryRef": "fact_cases.queue",
+              "nativeQueryRef": "queue",
+              "displayName": "Queue"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "risk_band"
+                }
+              },
+              "queryRef": "fact_cases.risk_band",
+              "nativeQueryRef": "risk_band",
+              "displayName": "Band"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "analyst_id"
+                }
+              },
+              "queryRef": "fact_cases.analyst_id",
+              "nativeQueryRef": "analyst_id",
+              "displayName": "Analyst"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "resolution_hours"
+                }
+              },
+              "queryRef": "fact_cases.resolution_hours",
+              "nativeQueryRef": "resolution_hours",
+              "displayName": "Hours"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "outcome"
+                }
+              },
+              "queryRef": "fact_cases.outcome",
+              "nativeQueryRef": "outcome",
+              "displayName": "Outcome"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "fact_cases"
+                    }
+                  },
+                  "Property": "action"
+                }
+              },
+              "queryRef": "fact_cases.action",
+              "nativeQueryRef": "action",
+              "displayName": "Action"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "fact_cases"
+                  }
+                },
+                "Property": "case_id"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Cases and outcomes'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

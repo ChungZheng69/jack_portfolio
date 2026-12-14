@@ -1,0 +1,139 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "devices",
+  "position": {
+    "x": 16,
+    "y": 500,
+    "z": 13000,
+    "height": 186,
+    "width": 520,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_device_link"
+                    }
+                  },
+                  "Property": "device_id"
+                }
+              },
+              "queryRef": "dim_device_link.device_id",
+              "nativeQueryRef": "device_id",
+              "displayName": "Device"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_device_link"
+                    }
+                  },
+                  "Property": "device_class"
+                }
+              },
+              "queryRef": "dim_device_link.device_class",
+              "nativeQueryRef": "device_class",
+              "displayName": "Class"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_device_link"
+                    }
+                  },
+                  "Property": "is_emulator"
+                }
+              },
+              "queryRef": "dim_device_link.is_emulator",
+              "nativeQueryRef": "is_emulator",
+              "displayName": "Emulator"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_device_link"
+                    }
+                  },
+                  "Property": "accounts_on_device"
+                }
+              },
+              "queryRef": "dim_device_link.accounts_on_device",
+              "nativeQueryRef": "accounts_on_device",
+              "displayName": "Accounts on device"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_device_link"
+                    }
+                  },
+                  "Property": "linked_ts"
+                }
+              },
+              "queryRef": "dim_device_link.linked_ts",
+              "nativeQueryRef": "linked_ts",
+              "displayName": "Linked"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "dim_device_link"
+                  }
+                },
+                "Property": "linked_ts"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Devices on this account'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

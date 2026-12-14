@@ -1,0 +1,125 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "tenure",
+  "position": {
+    "x": 434,
+    "y": 456,
+    "z": 25000,
+    "height": 228,
+    "width": 830,
+    "tabOrder": 25000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_analyst"
+                    }
+                  },
+                  "Property": "tenure_band"
+                }
+              },
+              "queryRef": "dim_analyst.tenure_band",
+              "nativeQueryRef": "tenure_band",
+              "displayName": "Tenure"
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Cases Opened"
+                }
+              },
+              "queryRef": "_Measures.Cases Opened",
+              "nativeQueryRef": "Cases Opened",
+              "displayName": "Cases"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Handle Time (min)"
+                }
+              },
+              "queryRef": "_Measures.Avg Handle Time (min)",
+              "nativeQueryRef": "Avg Handle Time (min)",
+              "displayName": "AHT (min)"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Cases per Analyst per Shift"
+                }
+              },
+              "queryRef": "_Measures.Cases per Analyst per Shift",
+              "nativeQueryRef": "Cases per Analyst per Shift",
+              "displayName": "Cases / shift"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "SLA Breach %"
+                }
+              },
+              "queryRef": "_Measures.SLA Breach %",
+              "nativeQueryRef": "SLA Breach %",
+              "displayName": "SLA breach"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Productivity by analyst tenure'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

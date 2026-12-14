@@ -1,0 +1,52 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "caveat",
+  "position": {
+    "x": 16,
+    "y": 590,
+    "z": 12000,
+    "height": 96,
+    "width": 1248,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Caveats: the last month is understated until late fraud reports arrive (chargebacks take ~3 weeks). Rule results are a back-test on synthetic data; a real change would go through a shadow-mode test first. Any regulatory point in this project is general, not legal advice.",
+                    "textStyle": {
+                      "fontSize": "10pt",
+                      "color": "#8DA2C0"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
