@@ -6,9 +6,23 @@
   <title>Jack — Trust &amp; Safety → Fintech Fraud Operations</title>
   <meta name="description" content="Trust & Safety professional moving into fintech fraud operations — SQL, Power BI, automation.">
   <meta name="theme-color" content="#0A1628">
+  <link rel="canonical" href="https://chungzheng69.github.io/jack_portfolio/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Link previews (LinkedIn, Slack, X, etc.) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chungzheng69.github.io/jack_portfolio/">
+  <meta property="og:title" content="Jack — Trust &amp; Safety → Fintech Fraud Operations">
+  <meta property="og:description" content="Trust & Safety professional moving into fintech fraud operations — SQL, Power BI, automation.">
+  <meta property="og:image" content="https://chungzheng69.github.io/jack_portfolio/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+  <a class="skip-link" href="#about">Skip to content</a>
   <header class="site-header">
     <nav class="nav wrap" aria-label="Main">
       <a class="brand" href="#top">Jack</a>
@@ -22,7 +36,8 @@
   </header>
 
   <main id="top">
-    <section class="hero wrap">
+    <section class="hero">
+      <div class="wrap">
       <p class="eyebrow">Portfolio</p>
       <h1>Jack</h1>
       <!-- TODO: add your surname above if you want it shown -->
@@ -30,6 +45,9 @@
       <div class="cta">
         <a class="btn btn-primary" href="#projects">View projects</a>
         <a class="btn" href="#contact">Get in touch</a>
+        <!-- TODO: add your CV as resume.pdf in the repo root, then uncomment:
+        <a class="btn" href="resume.pdf">Download CV</a> -->
+      </div>
       </div>
     </section>
 
@@ -45,8 +63,8 @@
       <h2>Projects</h2>
       <div class="cards">
         <article class="card">
-          <!-- TODO: replace with a real screenshot, e.g. assets/tns-dashboard.png -->
-          <img src="assets/placeholder-tns.svg" alt="Trust & Safety Operations Intelligence dashboard" width="800" height="450" loading="lazy">
+          <!-- TODO: replace both paths (link + image) with a real screenshot, e.g. assets/tns-dashboard.png -->
+          <a class="shot" href="assets/placeholder-tns.svg" aria-label="Open full-size screenshot"><img src="assets/placeholder-tns.svg" alt="Trust & Safety Operations Intelligence dashboard" width="800" height="450" loading="lazy"></a>
           <div class="card-body">
             <h3>Trust &amp; Safety Operations Intelligence</h3>
             <p>A Power BI dashboard for monitoring Trust &amp; Safety operations, built on AI-generated synthetic data. [Add one line on what it shows — e.g. the queues, volumes or SLAs it tracks.]</p>
@@ -61,8 +79,8 @@
         </article>
 
         <article class="card">
-          <!-- TODO: replace with a real screenshot, e.g. assets/ewallet-fraud-ops.png -->
-          <img src="assets/placeholder-ewallet.svg" alt="E-Wallet Fraud Ops project" width="800" height="450" loading="lazy">
+          <!-- TODO: replace both paths (link + image) with a real screenshot, e.g. assets/ewallet-fraud-ops.png -->
+          <a class="shot" href="assets/placeholder-ewallet.svg" aria-label="Open full-size screenshot"><img src="assets/placeholder-ewallet.svg" alt="E-Wallet Fraud Ops project" width="800" height="450" loading="lazy"></a>
           <div class="card-body">
             <h3>E-Wallet Fraud Ops <span class="badge">In progress</span></h3>
             <p>A fraud operations project for an e-wallet use case. [Add one line on its scope — e.g. the fraud patterns, rules or metrics it covers.]</p>
@@ -118,7 +136,8 @@
   </main>
 
   <footer class="site-footer wrap">
-    <p>© 2026 Jack</p>
+    <p>© 2026 Jack · Built with plain HTML &amp; CSS</p>
+    <a href="#top">Back to top ↑</a>
   </footer>
 </body>
 </html>
