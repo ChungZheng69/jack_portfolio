@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-label="Screenshot placeholder">
+  <rect width="800" height="450" fill="#0F2240"/>
+  <rect x="24" y="24" width="752" height="402" rx="10" fill="none" stroke="#2A4A7A" stroke-width="2" stroke-dasharray="8 8"/>
+  <text x="400" y="215" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" fill="#8FB3E8">Project screenshot</text>
+  <text x="400" y="255" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" fill="#5C7BA8">Replace with assets/ewallet-fraud-ops.png</text>
+</svg>
