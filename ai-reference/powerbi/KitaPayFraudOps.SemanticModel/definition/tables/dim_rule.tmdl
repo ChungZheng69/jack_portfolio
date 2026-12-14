@@ -1,0 +1,90 @@
+/// The eight detection rules, their weights and which queue they feed.
+table dim_rule
+	lineageTag: 761bdb15-cbda-5950-ad84-be7afd3d57c6
+
+	column rule_id
+		dataType: string
+		lineageTag: 4f416b68-a092-58fe-9b1f-d2b80d06f62e
+		summarizeBy: none
+		sourceColumn: rule_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column rule_name
+		dataType: string
+		lineageTag: 1317899d-f158-5f6b-a600-7b8880c7ad91
+		summarizeBy: none
+		sourceColumn: rule_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column rule_label
+		dataType: string
+		lineageTag: ae55a65b-6c93-5137-a93b-8e46efcf291a
+		summarizeBy: none
+		sourceColumn: rule_label
+
+		annotation SummarizationSetBy = Automatic
+
+	column logic_description
+		dataType: string
+		lineageTag: 2f2edc65-8916-5341-ab36-e3c1ed03d5dd
+		summarizeBy: none
+		sourceColumn: logic_description
+
+		annotation SummarizationSetBy = Automatic
+
+	column weight
+		dataType: int64
+		formatString: 0
+		lineageTag: 359cb10d-4bf8-55d1-8d83-96450502ad84
+		summarizeBy: none
+		sourceColumn: weight
+
+		annotation SummarizationSetBy = Automatic
+
+	column threshold
+		dataType: string
+		lineageTag: 15c87659-ebba-5c96-b60e-e65c8baeccdd
+		summarizeBy: none
+		sourceColumn: threshold
+
+		annotation SummarizationSetBy = Automatic
+
+	column target_typology
+		dataType: string
+		lineageTag: 0413c2a3-f88b-5369-9834-66999553f093
+		summarizeBy: none
+		sourceColumn: target_typology
+
+		annotation SummarizationSetBy = Automatic
+
+	column queue
+		dataType: string
+		lineageTag: 4013b96e-0872-51eb-97cf-3039dfd3e9b7
+		summarizeBy: none
+		sourceColumn: queue
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_rule = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_rule.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"rule_id", type text},
+				        {"rule_name", type text},
+				        {"rule_label", type text},
+				        {"logic_description", type text},
+				        {"weight", Int64.Type},
+				        {"threshold", type text},
+				        {"target_typology", type text},
+				        {"queue", type text}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

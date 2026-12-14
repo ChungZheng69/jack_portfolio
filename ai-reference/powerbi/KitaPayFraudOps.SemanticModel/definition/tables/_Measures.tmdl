@@ -1,0 +1,642 @@
+/// Home for every measure in the model, grouped into display folders.
+/// Keeping measures in one table (not on the fact tables) makes them easy to find.
+table _Measures
+	lineageTag: 0b6f8a52-2c1e-4f0a-9a43-6d2f3b0c7e10
+
+	/// Number of wallet transactions.
+	measure 'Total Txn' = COUNTROWS ( fact_transactions )
+		formatString: #,0
+		displayFolder: 1. Volume
+
+	/// Total value of all transactions, in ringgit.
+	measure 'Total Value (MYR)' = SUM ( fact_transactions[amount_myr] )
+		formatString: \R\M #,0
+		displayFolder: 1. Volume
+
+	/// Number of distinct users who made at least one transaction.
+	measure 'Active Users' = DISTINCTCOUNT ( fact_transactions[user_id] )
+		formatString: #,0
+		displayFolder: 1. Volume
+
+	/// Average transaction value, in ringgit.
+	measure 'Avg Txn Value (MYR)' = DIVIDE ( [Total Value (MYR)], [Total Txn] )
+		formatString: \R\M #,0.00
+		displayFolder: 1. Volume
+
+	/// Number of transactions confirmed as fraud (a fraud report exists by the extract date).
+	measure 'Fraud Txn' =
+			CALCULATE ( COUNTROWS ( fact_transactions ), fact_transactions[is_fraud] = TRUE () )
+		formatString: #,0
+		displayFolder: 2. Fraud
+
+	/// Fraud transactions per 10,000 transactions (basis points). 50 bps = 0.5%. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Fraud Rate (bps)' =
+			DIVIDE ( [Fraud Txn], CALCULATE ( [Total Txn], REMOVEFILTERS ( dim_typology ) ) ) * 10000
+		formatString: 0.0
+		displayFolder: 2. Fraud
+
+	/// Value of confirmed fraud transactions, including mule cash-outs.
+	measure 'Fraud Value (MYR)' =
+			CALCULATE ( SUM ( fact_transactions[amount_myr] ), fact_transactions[is_fraud] = TRUE () )
+		formatString: \R\M #,0
+		displayFolder: 2. Fraud
+
+	/// Gross fraud loss. Mule cash-outs count as 0 because the victim's transfer is already the loss.
+	measure 'Fraud Loss (MYR)' = SUM ( fact_transactions[loss_myr] )
+		formatString: \R\M #,0
+		displayFolder: 2. Fraud
+
+	/// Money held in real time or recovered by the fraud team after a case.
+	measure 'Loss Prevented (MYR)' = SUM ( fact_transactions[recovered_myr] )
+		formatString: \R\M #,0
+		displayFolder: 2. Fraud
+
+	/// What fraud actually cost: gross loss minus what was held or recovered.
+	measure 'Net Loss (MYR)' = [Fraud Loss (MYR)] - [Loss Prevented (MYR)]
+		formatString: \R\M #,0
+		displayFolder: 2. Fraud
+
+	/// Share of gross fraud loss that was held or recovered.
+	measure 'Recovery Rate %' = DIVIDE ( [Loss Prevented (MYR)], [Fraud Loss (MYR)] )
+		formatString: 0.0%
+		displayFolder: 2. Fraud
+
+	/// Average days between a fraud transaction and the fraud being reported.
+	measure 'Avg Days to Report' =
+			CALCULATE ( AVERAGE ( fact_transactions[days_to_report] ), fact_transactions[is_fraud] = TRUE () )
+		formatString: 0.0
+		displayFolder: 2. Fraud
+
+	/// Production alerts raised (risk score >= 30), duplicates removed.
+	measure Alerts = COUNTROWS ( fact_alerts )
+		formatString: #,0
+		displayFolder: 3. Detection
+
+	/// Alerts per 1,000 transactions: how noisy detection is relative to volume.
+	measure 'Alerts per 1k Txn' = DIVIDE ( [Alerts], [Total Txn] ) * 1000
+		formatString: 0.0
+		displayFolder: 3. Detection
+
+	/// Average alerts per day that had at least one alert.
+	measure 'Alerts per Day' = DIVIDE ( [Alerts], DISTINCTCOUNT ( fact_alerts[date] ) )
+		formatString: 0.0
+		displayFolder: 3. Detection
+
+	/// Alerts whose transaction turned out to be confirmed fraud.
+	measure 'True Positive Alerts' =
+			CALCULATE ( COUNTROWS ( fact_alerts ), fact_alerts[is_fraud] = TRUE () )
+		formatString: #,0
+		displayFolder: 3. Detection
+
+	/// Of all alerts, the share that were real fraud. Low precision = analysts chasing noise. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Alert Precision' =
+			DIVIDE ( [True Positive Alerts], CALCULATE ( [Alerts], REMOVEFILTERS ( dim_typology ) ) )
+		formatString: 0.0%
+		displayFolder: 3. Detection
+
+	/// Of closed cases, the share the analyst marked "False positive".
+	measure 'False Positive Rate' =
+			DIVIDE (
+				CALCULATE ( COUNTROWS ( fact_cases ), fact_cases[outcome] = "False positive" ),
+				CALCULATE ( COUNTROWS ( fact_cases ), fact_cases[is_open] = FALSE () )
+			)
+		formatString: 0.0%
+		displayFolder: 3. Detection
+
+	/// Of all confirmed fraud, the share that raised an alert (recall).
+	measure 'Detection Rate (Recall)' =
+			DIVIDE (
+				CALCULATE ( [Fraud Txn], fact_transactions[is_alerted] = TRUE () ),
+				[Fraud Txn]
+			)
+		formatString: 0.0%
+		displayFolder: 3. Detection
+
+	/// Gross fraud loss on transactions that raised an alert.
+	measure 'Fraud Loss Alerted (MYR)' =
+			CALCULATE ( [Fraud Loss (MYR)], fact_transactions[is_alerted] = TRUE () )
+		formatString: \R\M #,0
+		displayFolder: 3. Detection
+
+	/// Cases opened (counted on the day the alert came in).
+	measure 'Cases Opened' = COUNTROWS ( fact_cases )
+		formatString: #,0
+		displayFolder: 4. Ops
+
+	/// Cases closed, counted on the day they were CLOSED. USERELATIONSHIP switches to the
+	/// inactive relationship fact_cases[closed_date] -> dim_date[date] for this measure only.
+	measure 'Cases Closed' =
+			CALCULATE (
+				COUNTROWS ( fact_cases ),
+				USERELATIONSHIP ( fact_cases[closed_date], dim_date[date] ),
+				fact_cases[is_open] = FALSE ()
+			)
+		formatString: #,0
+		displayFolder: 4. Ops
+
+	/// Cases still open at the end of the latest day in view (the queue backlog). Capped at the last
+	/// day with transactions, so the default view shows the end-of-November queue, not the extract date.
+	measure 'Backlog (Open Cases)' =
+			VAR _end = MIN ( MAX ( dim_date[date] ), [_Last Data Date] )
+			RETURN
+				CALCULATE (
+					COUNTROWS ( fact_cases ),
+					REMOVEFILTERS ( dim_date ),
+					FILTER (
+						fact_cases,
+						fact_cases[date] <= _end
+							&& ( ISBLANK ( fact_cases[closed_date] ) || fact_cases[closed_date] > _end )
+					)
+				)
+		formatString: #,0
+		displayFolder: 4. Ops
+
+	/// Average minutes an analyst spent working a case.
+	measure 'Avg Handle Time (min)' = AVERAGE ( fact_cases[handle_time_min] )
+		formatString: 0.0
+		displayFolder: 4. Ops
+
+	/// Median hours from alert to case closed (or age so far, if still open).
+	measure 'Median Resolution (h)' = MEDIAN ( fact_cases[resolution_hours] )
+		formatString: 0.00
+		displayFolder: 4. Ops
+
+	/// Share of confirmed-fraud case value that was held or recalled. Slice by fact_cases[age_bucket]: the faster a case closes, the more money comes back.
+	measure 'Case Recovery Rate %' =
+			CALCULATE (
+				DIVIDE ( SUM ( fact_cases[recovered_myr] ), SUM ( fact_cases[amount_myr] ) ),
+				fact_cases[outcome] = "Confirmed fraud"
+			)
+		formatString: 0.0%
+		displayFolder: 4. Ops
+
+	/// Cases that took longer than their SLA (Critical 1h, High 4h, Medium 12h).
+	measure 'SLA Breaches' =
+			CALCULATE ( COUNTROWS ( fact_cases ), fact_cases[sla_breached] = TRUE () )
+		formatString: #,0
+		displayFolder: 4. Ops
+
+	/// Share of cases that missed their SLA.
+	measure 'SLA Breach %' = DIVIDE ( [SLA Breaches], [Cases Opened] )
+		formatString: 0.0%
+		displayFolder: 4. Ops
+
+	/// Number of analyst-shifts in which cases were worked (one analyst x one shift = 1).
+	measure 'Analyst Shifts Worked' =
+			CALCULATE (
+				COUNTROWS ( SUMMARIZE ( fact_cases, fact_cases[analyst_id], fact_cases[work_shift_date] ) ),
+				NOT ISBLANK ( fact_cases[work_shift_date] )
+			)
+		formatString: #,0
+		displayFolder: 4. Ops
+
+	/// Cases worked per analyst per shift: the BPO productivity number.
+	measure 'Cases per Analyst per Shift' =
+			DIVIDE (
+				CALCULATE ( [Cases Opened], NOT ISBLANK ( fact_cases[work_shift_date] ) ),
+				[Analyst Shifts Worked]
+			)
+		formatString: 0.0
+		displayFolder: 4. Ops
+
+	/// Total analyst hours spent on fraud cases.
+	measure 'Analyst Hours' = DIVIDE ( SUM ( fact_cases[handle_time_min] ), 60 )
+		formatString: #,0
+		displayFolder: 4. Ops
+
+	/// Helper: last date that has transactions (ignores all filters).
+	measure '_Last Data Date' = CALCULATE ( MAX ( fact_transactions[date] ), REMOVEFILTERS () )
+		formatString: dd mmm yyyy
+		isHidden
+		displayFolder: 5. Time intelligence\Helpers
+
+	/// Helper: first date that has transactions (ignores all filters).
+	measure '_First Data Date' = CALCULATE ( MIN ( fact_transactions[date] ), REMOVEFILTERS () )
+		formatString: dd mmm yyyy
+		isHidden
+		displayFolder: 5. Time intelligence\Helpers
+
+	/// Helper: end of the current comparison window = the last selected date that has data.
+	measure '_Cmp End' = MIN ( MAX ( dim_date[date] ), [_Last Data Date] )
+		formatString: dd mmm yyyy
+		isHidden
+		displayFolder: 5. Time intelligence\Helpers
+
+	/// Helper: length of the comparison window in days. If the same-length period before the
+	/// selection has data, the whole selection is compared; otherwise the last 30 days.
+	measure '_Cmp Days' =
+			VAR _start = MAX ( MIN ( dim_date[date] ), [_First Data Date] )
+			VAR _end = [_Cmp End]
+			VAR _days = INT ( _end - _start ) + 1
+			RETURN IF ( _start - _days >= [_First Data Date], _days, 30 )
+		formatString: 0
+		isHidden
+		displayFolder: 5. Time intelligence\Helpers
+
+	/// Text that says what the KPI deltas compare, e.g. "last 30d vs prior 30d".
+	measure 'Comparison Label' = "last " & [_Cmp Days] & "d vs prior " & [_Cmp Days] & "d"
+		displayFolder: 5. Time intelligence
+
+	/// % change in transaction value: current window vs the window just before it.
+	measure 'Total Value vs PP %' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Total Value (MYR)], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Total Value (MYR)], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN DIVIDE ( _cur - _prev, _prev )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Time intelligence
+
+	/// Change in fraud rate, in basis points: current window minus the window before.
+	measure 'Fraud Rate vs PP (bps)' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Fraud Rate (bps)], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Fraud Rate (bps)], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), _cur - _prev )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// % change in gross fraud loss: current window vs the window before.
+	measure 'Fraud Loss vs PP %' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Fraud Loss (MYR)], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Fraud Loss (MYR)], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN DIVIDE ( _cur - _prev, _prev )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Time intelligence
+
+	/// % change in net loss: current window vs the window before.
+	measure 'Net Loss vs PP %' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Net Loss (MYR)], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Net Loss (MYR)], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN DIVIDE ( _cur - _prev, _prev )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Time intelligence
+
+	/// Change in alert precision, in percentage points.
+	measure 'Alert Precision vs PP (pts)' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Alert Precision], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Alert Precision], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), ( _cur - _prev ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// Change in SLA breach %, in percentage points.
+	measure 'SLA Breach vs PP (pts)' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [SLA Breach %], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [SLA Breach %], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), ( _cur - _prev ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// KPI subtitle for Total Value. Up is good.
+	measure 'Total Value Delta Text' =
+			VAR _d = [Total Value vs PP %]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0%;▼ 0.0%;● 0.0%" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Fraud Rate. Up is bad.
+	measure 'Fraud Rate Delta Text' =
+			VAR _d = [Fraud Rate vs PP (bps)]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 bps;▼ 0.0 bps;● 0.0 bps" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Fraud Loss. Up is bad.
+	measure 'Fraud Loss Delta Text' =
+			VAR _d = [Fraud Loss vs PP %]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0%;▼ 0.0%;● 0.0%" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Net Loss. Up is bad.
+	measure 'Net Loss Delta Text' =
+			VAR _d = [Net Loss vs PP %]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0%;▼ 0.0%;● 0.0%" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Alert Precision. Up is good.
+	measure 'Alert Precision Delta Text' =
+			VAR _d = [Alert Precision vs PP (pts)]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 pts;▼ 0.0 pts;● 0.0 pts" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for SLA Breach %. Up is bad.
+	measure 'SLA Breach Delta Text' =
+			VAR _d = [SLA Breach vs PP (pts)]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 pts;▼ 0.0 pts;● 0.0 pts" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// Change in cases opened: comparison window vs the window before it.
+	measure 'Cases Opened vs PP %' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Cases Opened], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Cases Opened], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN DIVIDE ( _cur - _prev, _prev )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Time intelligence
+
+	/// Change in average handle time, in minutes.
+	measure 'Avg Handle Time vs PP (min)' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Avg Handle Time (min)], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Avg Handle Time (min)], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), _cur - _prev )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// Change in case recovery rate, in percentage points.
+	measure 'Case Recovery vs PP (pts)' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Case Recovery Rate %], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Case Recovery Rate %], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), ( _cur - _prev ) * 100 )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// Change in cases worked per analyst per shift.
+	measure 'Cases per Analyst vs PP' =
+			VAR _days = [_Cmp Days]
+			VAR _end = [_Cmp End]
+			VAR _cur = CALCULATE ( [Cases per Analyst per Shift], DATESBETWEEN ( dim_date[date], _end - _days + 1, _end ) )
+			VAR _prev = CALCULATE ( [Cases per Analyst per Shift], DATESBETWEEN ( dim_date[date], _end - 2 * _days + 1, _end - _days ) )
+			RETURN IF ( ISBLANK ( _prev ), BLANK (), _cur - _prev )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence
+
+	/// KPI subtitle for Cases Opened. Neither direction is good on its own: read it with SLA breach.
+	measure 'Cases Opened Delta Text' =
+			VAR _d = [Cases Opened vs PP %]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0%;▼ 0.0%;● 0.0%" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Avg Handle Time. Up is bad.
+	measure 'Avg Handle Time Delta Text' =
+			VAR _d = [Avg Handle Time vs PP (min)]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 min;▼ 0.0 min;● 0.0 min" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Case Recovery Rate. Up is good.
+	measure 'Case Recovery Delta Text' =
+			VAR _d = [Case Recovery vs PP (pts)]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0 pts;▼ 0.0 pts;● 0.0 pts" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// KPI subtitle for Cases per Analyst per Shift.
+	measure 'Cases per Analyst Delta Text' =
+			VAR _d = [Cases per Analyst vs PP]
+			RETURN IF ( ISBLANK ( _d ), "no prior period", FORMAT ( _d, "▲ 0.0;▼ 0.0;● 0.0" ) & "  " & [Comparison Label] )
+		displayFolder: 5. Time intelligence\KPI subtitles
+
+	/// Gross fraud loss in the previous month (for month-by-month tables).
+	measure 'Fraud Loss PM' =
+			CALCULATE ( [Fraud Loss (MYR)], DATEADD ( dim_date[date], -1, MONTH ) )
+		formatString: \R\M #,0
+		displayFolder: 5. Time intelligence\Month on month
+
+	/// Month-on-month % change in gross fraud loss.
+	measure 'Fraud Loss MoM %' =
+			DIVIDE ( [Fraud Loss (MYR)] - [Fraud Loss PM], [Fraud Loss PM] )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Time intelligence\Month on month
+
+	/// Month-on-month % change in transaction count.
+	measure 'Total Txn MoM %' =
+			VAR _pm = CALCULATE ( [Total Txn], DATEADD ( dim_date[date], -1, MONTH ) )
+			RETURN DIVIDE ( [Total Txn] - _pm, _pm )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Time intelligence\Month on month
+
+	/// Month-on-month change in fraud rate, in basis points.
+	measure 'Fraud Rate MoM (bps)' =
+			VAR _pm = CALCULATE ( [Fraud Rate (bps)], DATEADD ( dim_date[date], -1, MONTH ) )
+			RETURN IF ( ISBLANK ( _pm ), BLANK (), [Fraud Rate (bps)] - _pm )
+		formatString: +0.0;-0.0;0.0
+		displayFolder: 5. Time intelligence\Month on month
+
+	/// Gross fraud loss over the 7 days ending on each date (smooths daily noise).
+	measure 'Fraud Loss Rolling 7D' =
+			CALCULATE ( [Fraud Loss (MYR)], DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -7, DAY ) )
+		formatString: \R\M #,0
+		displayFolder: 5. Time intelligence\Rolling
+
+	/// Average alerts per day over the 7 days ending on each date.
+	measure 'Alerts Rolling 7D Avg' =
+			DIVIDE ( CALCULATE ( [Alerts], DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -7, DAY ) ), 7 )
+		formatString: 0.0
+		displayFolder: 5. Time intelligence\Rolling
+
+	/// Fraud rate (bps) over the 7 days ending on each date.
+	measure 'Fraud Rate Rolling 7D (bps)' =
+			CALCULATE ( [Fraud Rate (bps)], DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -7, DAY ) )
+		formatString: 0.0
+		displayFolder: 5. Time intelligence\Rolling
+
+	/// Back-test: transactions that would raise an alert at the threshold on the slider.
+	measure 'Alerts @ Threshold' =
+			VAR _t = [Risk Score Threshold Value]
+			RETURN CALCULATE ( COUNTROWS ( fact_transactions ), fact_transactions[risk_score] >= _t )
+		formatString: #,0
+		displayFolder: 6. What-if threshold
+
+	/// Back-test: confirmed fraud that would be alerted at the selected threshold.
+	measure 'Fraud Caught @ Threshold' =
+			VAR _t = [Risk Score Threshold Value]
+			RETURN
+				CALCULATE (
+					COUNTROWS ( fact_transactions ),
+					fact_transactions[risk_score] >= _t,
+					fact_transactions[is_fraud] = TRUE ()
+				)
+		formatString: #,0
+		displayFolder: 6. What-if threshold
+
+	/// Precision at the selected threshold: share of those alerts that are fraud. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Precision @ Threshold' =
+			DIVIDE ( [Fraud Caught @ Threshold], CALCULATE ( [Alerts @ Threshold], REMOVEFILTERS ( dim_typology ) ) )
+		formatString: 0.0%
+		displayFolder: 6. What-if threshold
+
+	/// Recall at the selected threshold: share of all fraud that would be alerted.
+	measure 'Recall @ Threshold' = DIVIDE ( [Fraud Caught @ Threshold], [Fraud Txn] )
+		formatString: 0.0%
+		displayFolder: 6. What-if threshold
+
+	/// Share of gross fraud loss on transactions that would be alerted.
+	measure 'Loss Covered % @ Threshold' =
+			VAR _t = [Risk Score Threshold Value]
+			RETURN DIVIDE ( CALCULATE ( [Fraud Loss (MYR)], fact_transactions[risk_score] >= _t ), [Fraud Loss (MYR)] )
+		formatString: 0.0%
+		displayFolder: 6. What-if threshold
+
+	/// Alerts per day at the selected threshold.
+	measure 'Alerts per Day @ Threshold' =
+			DIVIDE ( [Alerts @ Threshold], DISTINCTCOUNT ( fact_transactions[date] ) )
+		formatString: 0.0
+		displayFolder: 6. What-if threshold
+
+	/// Analyst hours per day those alerts would need, at today's average handle time.
+	measure 'Analyst Hours per Day @ Threshold' =
+			[Alerts per Day @ Threshold] * [Avg Handle Time (min)] / 60
+		formatString: 0.0
+		displayFolder: 6. What-if threshold
+
+	/// Alert volume at the selected threshold vs the production threshold of 30.
+	measure 'Alert Volume vs Today %' =
+			VAR _today = CALCULATE ( COUNTROWS ( fact_transactions ), fact_transactions[risk_score] >= 30 )
+			RETURN DIVIDE ( [Alerts @ Threshold] - _today, _today )
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 6. What-if threshold
+
+	/// What-if card subtitle: the same number at the production threshold of 30.
+	measure 'Alerts per Day Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Alerts per Day @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: precision at the production threshold of 30.
+	measure 'Precision Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Precision @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0%" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: recall at the production threshold of 30.
+	measure 'Recall Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Recall @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0%" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: loss covered at the production threshold of 30.
+	measure 'Loss Covered Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Loss Covered % @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0%" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// What-if card subtitle: analyst hours per day at the production threshold of 30.
+	measure 'Analyst Hours Baseline Text' =
+			"today (30): " & FORMAT ( CALCULATE ( [Analyst Hours per Day @ Threshold], 'Risk Score Threshold'[Risk Score Threshold] = 30 ), "0.0" )
+		displayFolder: 6. What-if threshold\Baseline text
+
+	/// Transactions on which a rule fired (back-test over every transaction).
+	measure 'Rule Hits' = COUNTROWS ( fact_rule_hits )
+		formatString: #,0
+		displayFolder: 7. Rules
+
+	/// Rule hits on confirmed fraud.
+	measure 'Rule Fraud Hits' =
+			CALCULATE ( COUNTROWS ( fact_rule_hits ), fact_rule_hits[is_fraud] = TRUE () )
+		formatString: #,0
+		displayFolder: 7. Rules
+
+	/// Share of a rule's hits that were fraud. A fraud-type filter narrows the fraud counted, not the population: REMOVEFILTERS ( dim_typology ) keeps the denominator whole, otherwise picking a fraud type would always read 100%.
+	measure 'Rule Precision' =
+			DIVIDE ( [Rule Fraud Hits], CALCULATE ( [Rule Hits], REMOVEFILTERS ( dim_typology ) ) )
+		formatString: 0.0%
+		displayFolder: 7. Rules
+
+	/// Share of a rule's hits that were NOT fraud (1 - precision).
+	measure 'Rule FP Rate' = IF ( [Rule Hits] > 0, 1 - [Rule Precision] )
+		formatString: 0.0%
+		displayFolder: 7. Rules
+
+	/// This rule's share of all rule hits: how much of the queue it generates.
+	measure 'Rule Share of Hits %' =
+			DIVIDE ( [Rule Hits], CALCULATE ( [Rule Hits], REMOVEFILTERS ( dim_rule ) ) )
+		formatString: 0.0%
+		displayFolder: 7. Rules
+
+	/// Gross fraud loss on transactions where this rule fired.
+	measure 'Rule Fraud Loss Flagged (MYR)' = SUM ( fact_rule_hits[loss_myr] )
+		formatString: \R\M #,0
+		displayFolder: 7. Rules
+
+	/// Background colour for rule precision: dark red < 15%, dark amber < 40%, otherwise teal.
+	measure 'Rule Precision Color' =
+			VAR _p = [Rule Precision]
+			RETURN
+				SWITCH (
+					TRUE (),
+					ISBLANK ( _p ), BLANK (),
+					_p < 0.15, "#7A2E3A",
+					_p < 0.40, "#7A5A24",
+					"#1F4E5A"
+				)
+		displayFolder: 9. Formatting
+
+	/// One-line description of the account in view (Account 360 drill-through).
+	measure 'Account Header' =
+			VAR _u = SELECTEDVALUE ( dim_user[user_id] )
+			RETURN
+				IF (
+					ISBLANK ( _u ),
+					"Right-click a user on another page > Drill through > Account 360",
+					"Account " & _u & "  ·  " & SELECTEDVALUE ( dim_user[state] )
+						& "  ·  KYC " & SELECTEDVALUE ( dim_user[kyc_tier] )
+						& "  ·  age " & SELECTEDVALUE ( dim_user[age_band] )
+						& "  ·  joined " & FORMAT ( SELECTEDVALUE ( dim_user[signup_date] ), "dd mmm yyyy" )
+				)
+		displayFolder: 8. Account 360
+
+	/// Money sent out of the wallet (P2P, bank transfer, cash-out).
+	measure 'Money Out (MYR)' =
+			CALCULATE ( [Total Value (MYR)], fact_transactions[is_outflow] = TRUE () )
+		formatString: \R\M #,0
+		displayFolder: 8. Account 360
+
+	/// Highest risk score on any of the account's transactions.
+	measure 'Highest Risk Score' = MAX ( fact_transactions[risk_score] )
+		formatString: 0
+		displayFolder: 8. Account 360
+
+	/// Devices linked to the account.
+	measure 'Devices Linked' = COUNTROWS ( dim_device_link )
+		formatString: 0
+		displayFolder: 8. Account 360
+
+	/// Most accounts seen on any one of this account's devices (4+ looks like a device farm).
+	measure 'Max Accounts on a Device' = MAX ( dim_device_link[accounts_on_device] )
+		formatString: 0
+		displayFolder: 8. Account 360
+
+	/// One-sentence "so what" for the Executive Overview, written from the numbers in view.
+	measure 'Exec Headline' =
+			VAR _top =
+				TOPN (
+					1,
+					FILTER ( VALUES ( dim_typology[fraud_typology] ), [Fraud Loss (MYR)] > 0 ),
+					[Fraud Loss (MYR)], DESC
+				)
+			VAR _topName = MAXX ( _top, dim_typology[fraud_typology] )
+			VAR _topShare = DIVIDE ( CALCULATE ( [Fraud Loss (MYR)], _top ), [Fraud Loss (MYR)] )
+			RETURN
+				IF (
+					ISBLANK ( _topName ),
+					"No confirmed fraud loss in this selection.",
+					_topName & " drives " & FORMAT ( _topShare, "0%" ) & " of fraud loss. "
+						& FORMAT ( [Recovery Rate %], "0%" ) & " was held or recovered, leaving RM"
+						& FORMAT ( [Net Loss (MYR)], "#,0" ) & " net loss. Only "
+						& FORMAT ( [Alert Precision], "0%" ) & " of alerts are real fraud."
+				)
+		displayFolder: 9. Narrative
+
+	column Value
+		dataType: string
+		isHidden
+		lineageTag: 5c0d1e7a-3b2f-4e6d-8a91-2f4c6b8d0e21
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Value]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition _Measures = calculated
+		mode: import
+		source = ROW ( "Value", "" )
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,56 @@
+/// Field parameter: lets the viewer pick which measure the main trend chart shows.
+table 'Trend Metric'
+	lineageTag: 4a7c2e93-1d5f-4b08-a3c6-9e2b7d1f0c54
+
+	column 'Trend Metric'
+		dataType: string
+		lineageTag: 6d3b9f12-8e4a-4c71-b5d0-3f9a1c7e2b86
+		summarizeBy: none
+		sourceColumn: [Value1]
+		sortByColumn: 'Trend Metric Order'
+
+		relatedColumnDetails
+			groupByColumn: 'Trend Metric Fields'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Trend Metric Fields'
+		dataType: string
+		isHidden
+		lineageTag: 9e5a1c74-2b6d-4f83-8c19-7a0e3d5b1f28
+		summarizeBy: none
+		sourceColumn: [Value2]
+		sortByColumn: 'Trend Metric Order'
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Trend Metric Order'
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 1b8f4d36-5c2e-4a97-9d40-6e3c8a2f7b15
+		summarizeBy: sum
+		sourceColumn: [Value3]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Trend Metric' = calculated
+		mode: import
+		source =
+				{
+					( "Fraud rate (bps)", NAMEOF ( '_Measures'[Fraud Rate (bps)] ), 0 ),
+					( "Fraud loss (MYR)", NAMEOF ( '_Measures'[Fraud Loss (MYR)] ), 1 ),
+					( "Net loss (MYR)", NAMEOF ( '_Measures'[Net Loss (MYR)] ), 2 ),
+					( "Alerts", NAMEOF ( '_Measures'[Alerts] ), 3 ),
+					( "Alert precision", NAMEOF ( '_Measures'[Alert Precision] ), 4 ),
+					( "SLA breach %", NAMEOF ( '_Measures'[SLA Breach %] ), 5 )
+				}
+
+	annotation PBI_ResultType = Table
+

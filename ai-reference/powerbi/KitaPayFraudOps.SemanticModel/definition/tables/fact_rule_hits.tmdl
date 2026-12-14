@@ -1,0 +1,147 @@
+/// One row per transaction per rule that fired. Used for rule-level precision.
+table fact_rule_hits
+	lineageTag: 45348d2b-0f61-5c24-8200-1905d2492a6e
+
+	column txn_id
+		dataType: string
+		lineageTag: 491d7a34-eb2e-5829-a339-4ab32b70e7d5
+		summarizeBy: none
+		sourceColumn: txn_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column rule_id
+		dataType: string
+		isHidden
+		lineageTag: 3af027f9-1d68-5773-ad7e-f6126fa99519
+		summarizeBy: none
+		sourceColumn: rule_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: 016f9287-fbfe-59e0-b727-07bd70004496
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column user_id
+		dataType: string
+		isHidden
+		lineageTag: b7d97e85-14e0-5d8c-95c3-aa755f2fcef4
+		summarizeBy: none
+		sourceColumn: user_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		isHidden
+		lineageTag: 393d3421-82e7-590f-9521-c78ca4ef190e
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		isHidden
+		lineageTag: 17bdb9ef-3856-5402-a7d2-37aeebd458a0
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_score
+		dataType: int64
+		formatString: 0
+		lineageTag: 7190bc43-5125-507b-816d-81daf4d5f26f
+		summarizeBy: none
+		sourceColumn: risk_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_band
+		dataType: string
+		isHidden
+		lineageTag: ac2e9b52-fc54-5356-9f83-2b89c1bd3790
+		summarizeBy: none
+		sourceColumn: risk_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 77dbc483-15ea-5729-97b6-8f94ba5b7d59
+		summarizeBy: sum
+		sourceColumn: amount_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	column fraud_typology
+		dataType: string
+		isHidden
+		lineageTag: ecf39f80-dc6b-5608-af75-67f8e38f814d
+		summarizeBy: none
+		sourceColumn: fraud_typology
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_fraud
+		dataType: boolean
+		lineageTag: 0f4f5bc2-5d4e-5a1d-bc16-5895d590ce0c
+		summarizeBy: none
+		sourceColumn: is_fraud
+
+		annotation SummarizationSetBy = Automatic
+
+	column loss_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: a29fd891-3589-5059-bae7-aaf5d351c9b0
+		summarizeBy: sum
+		sourceColumn: loss_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_alerted
+		dataType: boolean
+		lineageTag: eb2e4505-3a44-573d-8570-c618d5871585
+		summarizeBy: none
+		sourceColumn: is_alerted
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_rule_hits = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_rule_hits.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"txn_id", type text},
+				        {"rule_id", type text},
+				        {"date", type date},
+				        {"user_id", type text},
+				        {"state", type text},
+				        {"channel", type text},
+				        {"risk_score", Int64.Type},
+				        {"risk_band", type text},
+				        {"amount_myr", Currency.Type},
+				        {"fraud_typology", type text},
+				        {"is_fraud", type logical},
+				        {"loss_myr", Currency.Type},
+				        {"is_alerted", type logical}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,2001 @@
+merchant_id,merchant_name,merchant_category,merchant_state,onboarded_date
+M00001,Petrol Merchant 0001,Petrol,Kelantan,2024-08-26
+M00002,Groceries Merchant 0002,Groceries,Johor,2024-12-10
+M00003,Online Merchant 0003,Online Marketplace,Terengganu,2023-02-06
+M00004,Retail Merchant 0004,Retail & Fashion,Sabah,2023-06-20
+M00005,Food Merchant 0005,Food & Beverage,Selangor,2025-11-18
+M00006,Telco Merchant 0006,Telco,Negeri Sembilan,2025-07-01
+M00007,Retail Merchant 0007,Retail & Fashion,Penang,2023-09-12
+M00008,Petrol Merchant 0008,Petrol,Selangor,2022-12-28
+M00009,Food Merchant 0009,Food & Beverage,Selangor,2023-03-29
+M00010,Convenience Merchant 0010,Convenience Store,Sarawak,2024-03-18
+M00011,Groceries Merchant 0011,Groceries,Selangor,2024-04-30
+M00012,Entertainment Merchant 0012,Entertainment,Kuala Lumpur,2022-10-04
+M00013,Transport Merchant 0013,Transport & Parking,Selangor,2022-04-09
+M00014,Petrol Merchant 0014,Petrol,Johor,2024-01-13
+M00015,Groceries Merchant 0015,Groceries,Johor,2025-04-11
+M00016,Food Merchant 0016,Food & Beverage,Penang,2022-08-17
+M00017,Convenience Merchant 0017,Convenience Store,Kuala Lumpur,2023-09-05
+M00018,Food Merchant 0018,Food & Beverage,Selangor,2022-08-31
+M00019,Petrol Merchant 0019,Petrol,Perak,2022-12-30
+M00020,Transport Merchant 0020,Transport & Parking,Johor,2024-07-07
+M00021,Retail Merchant 0021,Retail & Fashion,Sabah,2023-03-06
+M00022,Groceries Merchant 0022,Groceries,Selangor,2023-01-31
+M00023,Telco Merchant 0023,Telco,Selangor,2026-02-02
+M00024,Online Merchant 0024,Online Marketplace,Kuala Lumpur,2022-09-16
+M00025,Petrol Merchant 0025,Petrol,Johor,2022-10-11
+M00026,Food Merchant 0026,Food & Beverage,Johor,2025-10-26
+M00027,Convenience Merchant 0027,Convenience Store,Kelantan,2024-04-05
+M00028,Food Merchant 0028,Food & Beverage,Johor,2022-03-06
+M00029,Food Merchant 0029,Food & Beverage,Penang,2023-09-30
+M00030,Retail Merchant 0030,Retail & Fashion,Perak,2024-04-27
+M00031,Retail Merchant 0031,Retail & Fashion,Selangor,2023-01-15
+M00032,Utilities Merchant 0032,Utilities,Penang,2024-04-02
+M00033,Groceries Merchant 0033,Groceries,Kuala Lumpur,2024-08-30
+M00034,Groceries Merchant 0034,Groceries,Johor,2023-01-11
+M00035,Convenience Merchant 0035,Convenience Store,Selangor,2025-05-03
+M00036,Food Merchant 0036,Food & Beverage,Kedah,2023-11-11
+M00037,Food Merchant 0037,Food & Beverage,Melaka,2025-12-16
+M00038,Convenience Merchant 0038,Convenience Store,Selangor,2022-05-12
+M00039,Food Merchant 0039,Food & Beverage,Perak,2023-05-02
+M00040,Transport Merchant 0040,Transport & Parking,Kedah,2024-12-17
+M00041,Groceries Merchant 0041,Groceries,Kuala Lumpur,2025-09-04
+M00042,Petrol Merchant 0042,Petrol,Kedah,2022-11-29
+M00043,Retail Merchant 0043,Retail & Fashion,Sabah,2026-01-10
+M00044,Groceries Merchant 0044,Groceries,Melaka,2022-10-18
+M00045,Petrol Merchant 0045,Petrol,Perlis,2023-09-17
+M00046,Petrol Merchant 0046,Petrol,Selangor,2023-04-18
+M00047,Groceries Merchant 0047,Groceries,Johor,2023-09-29
+M00048,Food Merchant 0048,Food & Beverage,Penang,2025-09-15
+M00049,Retail Merchant 0049,Retail & Fashion,Selangor,2025-01-03
+M00050,Food Merchant 0050,Food & Beverage,Kuala Lumpur,2025-04-09
+M00051,Food Merchant 0051,Food & Beverage,Perlis,2023-01-16
+M00052,Food Merchant 0052,Food & Beverage,Selangor,2025-11-21
+M00053,Petrol Merchant 0053,Petrol,Johor,2023-10-16
+M00054,Transport Merchant 0054,Transport & Parking,Kelantan,2024-09-04
+M00055,Retail Merchant 0055,Retail & Fashion,Kuala Lumpur,2024-11-12
+M00056,Petrol Merchant 0056,Petrol,Johor,2024-09-21
+M00057,Convenience Merchant 0057,Convenience Store,Terengganu,2024-06-21
+M00058,Convenience Merchant 0058,Convenience Store,Johor,2023-12-22
+M00059,Food Merchant 0059,Food & Beverage,Selangor,2024-08-29
+M00060,Food Merchant 0060,Food & Beverage,Selangor,2025-09-19
+M00061,Transport Merchant 0061,Transport & Parking,Melaka,2023-08-08
+M00062,Convenience Merchant 0062,Convenience Store,Kuala Lumpur,2024-02-06
+M00063,Convenience Merchant 0063,Convenience Store,Penang,2022-09-28
+M00064,Retail Merchant 0064,Retail & Fashion,Selangor,2023-06-17
+M00065,Transport Merchant 0065,Transport & Parking,Johor,2025-03-04
+M00066,Convenience Merchant 0066,Convenience Store,Melaka,2024-08-18
+M00067,Convenience Merchant 0067,Convenience Store,Penang,2022-11-13
+M00068,Groceries Merchant 0068,Groceries,Terengganu,2024-03-30
+M00069,Food Merchant 0069,Food & Beverage,Kuala Lumpur,2025-05-02
+M00070,Groceries Merchant 0070,Groceries,Penang,2022-07-06
+M00071,Food Merchant 0071,Food & Beverage,Pahang,2022-04-03
+M00072,Groceries Merchant 0072,Groceries,Johor,2023-08-13
+M00073,Online Merchant 0073,Online Marketplace,Kuala Lumpur,2024-09-11
+M00074,Food Merchant 0074,Food & Beverage,Pahang,2023-04-15
+M00075,Food Merchant 0075,Food & Beverage,Johor,2025-05-16
+M00076,Food Merchant 0076,Food & Beverage,Penang,2025-06-24
+M00077,Food Merchant 0077,Food & Beverage,Terengganu,2024-03-09
+M00078,Transport Merchant 0078,Transport & Parking,Selangor,2023-07-23
+M00079,Convenience Merchant 0079,Convenience Store,Kuala Lumpur,2022-03-04
+M00080,Petrol Merchant 0080,Petrol,Selangor,2025-05-17
+M00081,Transport Merchant 0081,Transport & Parking,Johor,2025-09-04
+M00082,Groceries Merchant 0082,Groceries,Selangor,2023-10-26
+M00083,Petrol Merchant 0083,Petrol,Sabah,2024-02-14
+M00084,Food Merchant 0084,Food & Beverage,Selangor,2025-02-04
+M00085,Food Merchant 0085,Food & Beverage,Sabah,2024-11-09
+M00086,Food Merchant 0086,Food & Beverage,Kuala Lumpur,2022-07-22
+M00087,Retail Merchant 0087,Retail & Fashion,Kuala Lumpur,2024-10-05
+M00088,Convenience Merchant 0088,Convenience Store,Kuala Lumpur,2025-10-18
+M00089,Food Merchant 0089,Food & Beverage,Sarawak,2025-01-31
+M00090,Convenience Merchant 0090,Convenience Store,Johor,2023-12-22
+M00091,Food Merchant 0091,Food & Beverage,Kuala Lumpur,2024-02-24
+M00092,Retail Merchant 0092,Retail & Fashion,Pahang,2023-01-25
+M00093,Groceries Merchant 0093,Groceries,Perak,2024-09-18
+M00094,Groceries Merchant 0094,Groceries,Selangor,2022-12-29
+M00095,Groceries Merchant 0095,Groceries,Negeri Sembilan,2023-05-28
+M00096,Transport Merchant 0096,Transport & Parking,Kuala Lumpur,2023-02-02
+M00097,Groceries Merchant 0097,Groceries,Selangor,2023-05-18
+M00098,Food Merchant 0098,Food & Beverage,Penang,2023-07-05
+M00099,Food Merchant 0099,Food & Beverage,Selangor,2022-05-05
+M00100,Utilities Merchant 0100,Utilities,Kuala Lumpur,2024-12-12
+M00101,Entertainment Merchant 0101,Entertainment,Sarawak,2023-10-24
+M00102,Retail Merchant 0102,Retail & Fashion,Selangor,2025-11-25
+M00103,Food Merchant 0103,Food & Beverage,Kelantan,2022-09-29
+M00104,Utilities Merchant 0104,Utilities,Melaka,2024-09-30
+M00105,Petrol Merchant 0105,Petrol,Perak,2022-09-26
+M00106,Retail Merchant 0106,Retail & Fashion,Sarawak,2024-03-31
+M00107,Groceries Merchant 0107,Groceries,Sarawak,2024-01-07
+M00108,Food Merchant 0108,Food & Beverage,Putrajaya,2023-11-04
+M00109,Food Merchant 0109,Food & Beverage,Kuala Lumpur,2024-09-09
+M00110,Entertainment Merchant 0110,Entertainment,Selangor,2025-05-27
+M00111,Convenience Merchant 0111,Convenience Store,Penang,2023-04-21
+M00112,Food Merchant 0112,Food & Beverage,Penang,2025-06-28
+M00113,Groceries Merchant 0113,Groceries,Selangor,2022-10-05
+M00114,Transport Merchant 0114,Transport & Parking,Perak,2023-03-16
+M00115,Food Merchant 0115,Food & Beverage,Selangor,2023-04-12
+M00116,Online Merchant 0116,Online Marketplace,Melaka,2025-12-01
+M00117,Retail Merchant 0117,Retail & Fashion,Kuala Lumpur,2022-06-27
+M00118,Retail Merchant 0118,Retail & Fashion,Selangor,2023-08-16
+M00119,Groceries Merchant 0119,Groceries,Selangor,2023-09-29
+M00120,Transport Merchant 0120,Transport & Parking,Kuala Lumpur,2025-04-15
+M00121,Transport Merchant 0121,Transport & Parking,Kuala Lumpur,2023-12-30
+M00122,Transport Merchant 0122,Transport & Parking,Selangor,2025-12-21
+M00123,Food Merchant 0123,Food & Beverage,Kuala Lumpur,2025-01-15
+M00124,Groceries Merchant 0124,Groceries,Selangor,2024-11-21
+M00125,Food Merchant 0125,Food & Beverage,Johor,2025-02-03
+M00126,Convenience Merchant 0126,Convenience Store,Johor,2022-08-31
+M00127,Groceries Merchant 0127,Groceries,Kuala Lumpur,2023-11-05
+M00128,Food Merchant 0128,Food & Beverage,Kuala Lumpur,2024-05-29
+M00129,Food Merchant 0129,Food & Beverage,Selangor,2022-11-09
+M00130,Transport Merchant 0130,Transport & Parking,Selangor,2022-06-28
+M00131,Food Merchant 0131,Food & Beverage,Selangor,2022-07-23
+M00132,Entertainment Merchant 0132,Entertainment,Kedah,2025-03-29
+M00133,Transport Merchant 0133,Transport & Parking,Putrajaya,2024-09-12
+M00134,Groceries Merchant 0134,Groceries,Melaka,2023-02-26
+M00135,Transport Merchant 0135,Transport & Parking,Penang,2025-01-10
+M00136,Food Merchant 0136,Food & Beverage,Penang,2024-11-08
+M00137,Utilities Merchant 0137,Utilities,Kuala Lumpur,2025-05-09
+M00138,Convenience Merchant 0138,Convenience Store,Kedah,2025-09-27
+M00139,Petrol Merchant 0139,Petrol,Kedah,2025-08-16
+M00140,Food Merchant 0140,Food & Beverage,Pahang,2022-09-29
+M00141,Convenience Merchant 0141,Convenience Store,Negeri Sembilan,2025-02-27
+M00142,Convenience Merchant 0142,Convenience Store,Johor,2023-08-13
+M00143,Entertainment Merchant 0143,Entertainment,Kedah,2023-08-28
+M00144,Transport Merchant 0144,Transport & Parking,Kelantan,2024-08-28
+M00145,Convenience Merchant 0145,Convenience Store,Kuala Lumpur,2024-06-22
+M00146,Food Merchant 0146,Food & Beverage,Melaka,2023-09-22
+M00147,Groceries Merchant 0147,Groceries,Selangor,2026-02-08
+M00148,Convenience Merchant 0148,Convenience Store,Putrajaya,2022-09-20
+M00149,Groceries Merchant 0149,Groceries,Kedah,2022-05-26
+M00150,Food Merchant 0150,Food & Beverage,Selangor,2022-02-13
+M00151,Petrol Merchant 0151,Petrol,Sabah,2025-05-06
+M00152,Online Merchant 0152,Online Marketplace,Selangor,2023-09-02
+M00153,Food Merchant 0153,Food & Beverage,Kedah,2023-10-19
+M00154,Convenience Merchant 0154,Convenience Store,Kedah,2024-08-31
+M00155,Food Merchant 0155,Food & Beverage,Perak,2023-10-16
+M00156,Retail Merchant 0156,Retail & Fashion,Pahang,2024-05-10
+M00157,Food Merchant 0157,Food & Beverage,Selangor,2022-03-29
+M00158,Transport Merchant 0158,Transport & Parking,Kuala Lumpur,2022-08-23
+M00159,Retail Merchant 0159,Retail & Fashion,Johor,2025-10-30
+M00160,Retail Merchant 0160,Retail & Fashion,Selangor,2023-11-08
+M00161,Food Merchant 0161,Food & Beverage,Johor,2022-09-09
+M00162,Entertainment Merchant 0162,Entertainment,Kuala Lumpur,2023-07-09
+M00163,Food Merchant 0163,Food & Beverage,Johor,2023-05-18
+M00164,Food Merchant 0164,Food & Beverage,Johor,2023-02-16
+M00165,Convenience Merchant 0165,Convenience Store,Pahang,2023-03-17
+M00166,Groceries Merchant 0166,Groceries,Kuala Lumpur,2024-12-29
+M00167,Petrol Merchant 0167,Petrol,Negeri Sembilan,2022-06-10
+M00168,Petrol Merchant 0168,Petrol,Johor,2023-04-10
+M00169,Groceries Merchant 0169,Groceries,Kuala Lumpur,2023-12-03
+M00170,Utilities Merchant 0170,Utilities,Penang,2024-03-21
+M00171,Food Merchant 0171,Food & Beverage,Johor,2025-08-13
+M00172,Convenience Merchant 0172,Convenience Store,Kuala Lumpur,2025-10-16
+M00173,Food Merchant 0173,Food & Beverage,Penang,2023-03-23
+M00174,Entertainment Merchant 0174,Entertainment,Selangor,2024-03-19
+M00175,Food Merchant 0175,Food & Beverage,Kuala Lumpur,2022-02-03
+M00176,Food Merchant 0176,Food & Beverage,Perak,2024-07-14
+M00177,Groceries Merchant 0177,Groceries,Johor,2022-08-18
+M00178,Telco Merchant 0178,Telco,Kelantan,2022-04-20
+M00179,Online Merchant 0179,Online Marketplace,Kuala Lumpur,2024-10-04
+M00180,Retail Merchant 0180,Retail & Fashion,Terengganu,2022-09-25
+M00181,Online Merchant 0181,Online Marketplace,Kedah,2023-12-18
+M00182,Online Merchant 0182,Online Marketplace,Terengganu,2022-06-01
+M00183,Convenience Merchant 0183,Convenience Store,Kelantan,2025-01-23
+M00184,Groceries Merchant 0184,Groceries,Selangor,2025-02-21
+M00185,Petrol Merchant 0185,Petrol,Penang,2024-05-12
+M00186,Transport Merchant 0186,Transport & Parking,Selangor,2025-06-07
+M00187,Groceries Merchant 0187,Groceries,Kelantan,2023-10-18
+M00188,Food Merchant 0188,Food & Beverage,Perak,2022-10-07
+M00189,Retail Merchant 0189,Retail & Fashion,Kuala Lumpur,2022-08-16
+M00190,Food Merchant 0190,Food & Beverage,Melaka,2022-11-25
+M00191,Entertainment Merchant 0191,Entertainment,Selangor,2022-10-28
+M00192,Food Merchant 0192,Food & Beverage,Perak,2023-04-30
+M00193,Food Merchant 0193,Food & Beverage,Sarawak,2022-11-18
+M00194,Petrol Merchant 0194,Petrol,Selangor,2024-06-05
+M00195,Food Merchant 0195,Food & Beverage,Perak,2022-08-11
+M00196,Food Merchant 0196,Food & Beverage,Kelantan,2024-07-21
+M00197,Transport Merchant 0197,Transport & Parking,Selangor,2023-05-17
+M00198,Online Merchant 0198,Online Marketplace,Penang,2024-10-27
+M00199,Food Merchant 0199,Food & Beverage,Kuala Lumpur,2024-02-09
+M00200,Groceries Merchant 0200,Groceries,Sabah,2025-09-19
+M00201,Petrol Merchant 0201,Petrol,Selangor,2023-10-22
+M00202,Telco Merchant 0202,Telco,Melaka,2023-03-19
+M00203,Convenience Merchant 0203,Convenience Store,Negeri Sembilan,2024-06-02
+M00204,Food Merchant 0204,Food & Beverage,Selangor,2024-09-15
+M00205,Food Merchant 0205,Food & Beverage,Kuala Lumpur,2023-10-21
+M00206,Food Merchant 0206,Food & Beverage,Perak,2024-04-19
+M00207,Food Merchant 0207,Food & Beverage,Sarawak,2023-12-08
+M00208,Retail Merchant 0208,Retail & Fashion,Johor,2023-04-04
+M00209,Food Merchant 0209,Food & Beverage,Selangor,2023-04-16
+M00210,Convenience Merchant 0210,Convenience Store,Selangor,2025-09-23
+M00211,Retail Merchant 0211,Retail & Fashion,Labuan,2024-10-10
+M00212,Transport Merchant 0212,Transport & Parking,Johor,2022-05-24
+M00213,Food Merchant 0213,Food & Beverage,Pahang,2025-12-14
+M00214,Petrol Merchant 0214,Petrol,Johor,2024-12-04
+M00215,Retail Merchant 0215,Retail & Fashion,Melaka,2022-03-17
+M00216,Retail Merchant 0216,Retail & Fashion,Selangor,2024-12-27
+M00217,Food Merchant 0217,Food & Beverage,Selangor,2024-06-03
+M00218,Food Merchant 0218,Food & Beverage,Melaka,2025-10-04
+M00219,Entertainment Merchant 0219,Entertainment,Melaka,2024-01-05
+M00220,Groceries Merchant 0220,Groceries,Kuala Lumpur,2024-02-17
+M00221,Groceries Merchant 0221,Groceries,Kuala Lumpur,2023-04-18
+M00222,Convenience Merchant 0222,Convenience Store,Johor,2023-04-28
+M00223,Transport Merchant 0223,Transport & Parking,Johor,2024-07-15
+M00224,Utilities Merchant 0224,Utilities,Selangor,2025-05-26
+M00225,Food Merchant 0225,Food & Beverage,Negeri Sembilan,2025-08-29
+M00226,Entertainment Merchant 0226,Entertainment,Kuala Lumpur,2025-03-02
+M00227,Food Merchant 0227,Food & Beverage,Sarawak,2024-07-03
+M00228,Convenience Merchant 0228,Convenience Store,Selangor,2024-01-21
+M00229,Transport Merchant 0229,Transport & Parking,Selangor,2023-05-25
+M00230,Food Merchant 0230,Food & Beverage,Sabah,2025-02-25
+M00231,Food Merchant 0231,Food & Beverage,Kuala Lumpur,2023-04-23
+M00232,Groceries Merchant 0232,Groceries,Sabah,2023-02-06
+M00233,Utilities Merchant 0233,Utilities,Selangor,2025-07-25
+M00234,Transport Merchant 0234,Transport & Parking,Terengganu,2024-06-03
+M00235,Entertainment Merchant 0235,Entertainment,Sarawak,2023-06-16
+M00236,Petrol Merchant 0236,Petrol,Pahang,2025-07-21
+M00237,Convenience Merchant 0237,Convenience Store,Selangor,2025-12-15
+M00238,Petrol Merchant 0238,Petrol,Kuala Lumpur,2023-04-22
+M00239,Food Merchant 0239,Food & Beverage,Johor,2024-02-22
+M00240,Food Merchant 0240,Food & Beverage,Penang,2023-12-27
+M00241,Petrol Merchant 0241,Petrol,Kuala Lumpur,2024-11-18
+M00242,Petrol Merchant 0242,Petrol,Selangor,2025-11-27
+M00243,Food Merchant 0243,Food & Beverage,Johor,2024-04-02
+M00244,Convenience Merchant 0244,Convenience Store,Kuala Lumpur,2025-04-12
+M00245,Transport Merchant 0245,Transport & Parking,Johor,2024-06-12
+M00246,Online Merchant 0246,Online Marketplace,Selangor,2025-08-23
+M00247,Transport Merchant 0247,Transport & Parking,Kuala Lumpur,2023-08-30
+M00248,Groceries Merchant 0248,Groceries,Sabah,2023-08-01
+M00249,Groceries Merchant 0249,Groceries,Johor,2023-09-26
+M00250,Groceries Merchant 0250,Groceries,Kuala Lumpur,2026-02-03
+M00251,Transport Merchant 0251,Transport & Parking,Penang,2024-07-06
+M00252,Online Merchant 0252,Online Marketplace,Kedah,2022-08-17
+M00253,Convenience Merchant 0253,Convenience Store,Johor,2022-03-03
+M00254,Food Merchant 0254,Food & Beverage,Perak,2024-02-18
+M00255,Food Merchant 0255,Food & Beverage,Terengganu,2025-04-23
+M00256,Retail Merchant 0256,Retail & Fashion,Penang,2023-12-20
+M00257,Petrol Merchant 0257,Petrol,Negeri Sembilan,2024-04-20
+M00258,Food Merchant 0258,Food & Beverage,Kedah,2025-04-12
+M00259,Food Merchant 0259,Food & Beverage,Selangor,2024-02-14
+M00260,Transport Merchant 0260,Transport & Parking,Johor,2025-09-24
+M00261,Food Merchant 0261,Food & Beverage,Sarawak,2024-08-14
+M00262,Petrol Merchant 0262,Petrol,Perlis,2025-01-01
+M00263,Groceries Merchant 0263,Groceries,Johor,2025-03-18
+M00264,Food Merchant 0264,Food & Beverage,Selangor,2024-07-29
+M00265,Entertainment Merchant 0265,Entertainment,Perak,2022-03-17
+M00266,Food Merchant 0266,Food & Beverage,Selangor,2023-10-04
+M00267,Food Merchant 0267,Food & Beverage,Sarawak,2022-08-01
+M00268,Food Merchant 0268,Food & Beverage,Penang,2024-02-05
+M00269,Food Merchant 0269,Food & Beverage,Sarawak,2022-08-03
+M00270,Food Merchant 0270,Food & Beverage,Pahang,2024-02-03
+M00271,Food Merchant 0271,Food & Beverage,Sabah,2023-05-31
+M00272,Food Merchant 0272,Food & Beverage,Perak,2022-01-31
+M00273,Food Merchant 0273,Food & Beverage,Kedah,2022-07-07
+M00274,Transport Merchant 0274,Transport & Parking,Kelantan,2024-01-25
+M00275,Retail Merchant 0275,Retail & Fashion,Pahang,2022-04-29
+M00276,Groceries Merchant 0276,Groceries,Selangor,2025-07-07
+M00277,Groceries Merchant 0277,Groceries,Perak,2025-02-12
+M00278,Convenience Merchant 0278,Convenience Store,Selangor,2024-11-29
+M00279,Online Merchant 0279,Online Marketplace,Pahang,2022-09-16
+M00280,Online Merchant 0280,Online Marketplace,Sabah,2025-04-08
+M00281,Food Merchant 0281,Food & Beverage,Johor,2024-08-10
+M00282,Food Merchant 0282,Food & Beverage,Selangor,2023-08-09
+M00283,Food Merchant 0283,Food & Beverage,Kuala Lumpur,2022-01-01
+M00284,Food Merchant 0284,Food & Beverage,Sarawak,2024-03-04
+M00285,Transport Merchant 0285,Transport & Parking,Selangor,2025-04-08
+M00286,Groceries Merchant 0286,Groceries,Selangor,2022-02-20
+M00287,Food Merchant 0287,Food & Beverage,Negeri Sembilan,2022-03-20
+M00288,Groceries Merchant 0288,Groceries,Kedah,2023-07-29
+M00289,Convenience Merchant 0289,Convenience Store,Selangor,2024-02-07
+M00290,Food Merchant 0290,Food & Beverage,Kuala Lumpur,2023-12-13
+M00291,Petrol Merchant 0291,Petrol,Terengganu,2023-10-02
+M00292,Food Merchant 0292,Food & Beverage,Sarawak,2023-01-18
+M00293,Entertainment Merchant 0293,Entertainment,Perak,2022-03-31
+M00294,Food Merchant 0294,Food & Beverage,Kuala Lumpur,2022-02-16
+M00295,Online Merchant 0295,Online Marketplace,Kuala Lumpur,2022-05-29
+M00296,Entertainment Merchant 0296,Entertainment,Selangor,2024-11-01
+M00297,Telco Merchant 0297,Telco,Sarawak,2025-03-24
+M00298,Petrol Merchant 0298,Petrol,Selangor,2023-10-15
+M00299,Petrol Merchant 0299,Petrol,Selangor,2022-04-27
+M00300,Transport Merchant 0300,Transport & Parking,Sarawak,2023-09-16
+M00301,Petrol Merchant 0301,Petrol,Melaka,2026-01-18
+M00302,Food Merchant 0302,Food & Beverage,Kedah,2023-01-10
+M00303,Convenience Merchant 0303,Convenience Store,Johor,2024-01-07
+M00304,Convenience Merchant 0304,Convenience Store,Penang,2024-03-17
+M00305,Online Merchant 0305,Online Marketplace,Johor,2023-05-10
+M00306,Convenience Merchant 0306,Convenience Store,Kuala Lumpur,2023-10-20
+M00307,Groceries Merchant 0307,Groceries,Penang,2023-12-09
+M00308,Transport Merchant 0308,Transport & Parking,Johor,2023-12-12
+M00309,Food Merchant 0309,Food & Beverage,Perak,2024-12-12
+M00310,Food Merchant 0310,Food & Beverage,Negeri Sembilan,2024-05-21
+M00311,Convenience Merchant 0311,Convenience Store,Labuan,2022-03-22
+M00312,Groceries Merchant 0312,Groceries,Selangor,2022-01-10
+M00313,Food Merchant 0313,Food & Beverage,Johor,2023-09-09
+M00314,Groceries Merchant 0314,Groceries,Selangor,2025-09-23
+M00315,Groceries Merchant 0315,Groceries,Kuala Lumpur,2022-02-25
+M00316,Groceries Merchant 0316,Groceries,Kuala Lumpur,2022-04-17
+M00317,Groceries Merchant 0317,Groceries,Selangor,2024-10-15
+M00318,Retail Merchant 0318,Retail & Fashion,Kedah,2023-11-08
+M00319,Food Merchant 0319,Food & Beverage,Penang,2022-12-12
+M00320,Utilities Merchant 0320,Utilities,Negeri Sembilan,2022-11-08
+M00321,Entertainment Merchant 0321,Entertainment,Selangor,2024-09-24
+M00322,Convenience Merchant 0322,Convenience Store,Selangor,2024-02-25
+M00323,Groceries Merchant 0323,Groceries,Johor,2024-08-15
+M00324,Convenience Merchant 0324,Convenience Store,Selangor,2023-02-25
+M00325,Online Merchant 0325,Online Marketplace,Kuala Lumpur,2024-02-29
+M00326,Transport Merchant 0326,Transport & Parking,Perlis,2025-07-14
+M00327,Petrol Merchant 0327,Petrol,Selangor,2023-04-20
+M00328,Convenience Merchant 0328,Convenience Store,Selangor,2023-08-18
+M00329,Transport Merchant 0329,Transport & Parking,Perak,2022-09-03
+M00330,Food Merchant 0330,Food & Beverage,Penang,2024-08-16
+M00331,Retail Merchant 0331,Retail & Fashion,Perak,2022-02-18
+M00332,Food Merchant 0332,Food & Beverage,Johor,2023-01-09
+M00333,Retail Merchant 0333,Retail & Fashion,Kelantan,2024-12-05
+M00334,Online Merchant 0334,Online Marketplace,Selangor,2022-01-30
+M00335,Food Merchant 0335,Food & Beverage,Johor,2026-01-23
+M00336,Transport Merchant 0336,Transport & Parking,Sarawak,2023-08-30
+M00337,Food Merchant 0337,Food & Beverage,Pahang,2023-08-22
+M00338,Retail Merchant 0338,Retail & Fashion,Johor,2024-03-15
+M00339,Food Merchant 0339,Food & Beverage,Perak,2024-08-16
+M00340,Entertainment Merchant 0340,Entertainment,Selangor,2023-11-21
+M00341,Food Merchant 0341,Food & Beverage,Selangor,2025-08-19
+M00342,Utilities Merchant 0342,Utilities,Selangor,2025-12-14
+M00343,Petrol Merchant 0343,Petrol,Sarawak,2022-10-28
+M00344,Transport Merchant 0344,Transport & Parking,Kuala Lumpur,2024-11-26
+M00345,Petrol Merchant 0345,Petrol,Sarawak,2023-03-28
+M00346,Petrol Merchant 0346,Petrol,Selangor,2026-02-02
+M00347,Utilities Merchant 0347,Utilities,Pahang,2023-01-15
+M00348,Food Merchant 0348,Food & Beverage,Kelantan,2023-03-19
+M00349,Transport Merchant 0349,Transport & Parking,Selangor,2024-12-07
+M00350,Food Merchant 0350,Food & Beverage,Selangor,2025-03-29
+M00351,Transport Merchant 0351,Transport & Parking,Selangor,2022-07-12
+M00352,Food Merchant 0352,Food & Beverage,Pahang,2024-04-13
+M00353,Convenience Merchant 0353,Convenience Store,Kuala Lumpur,2023-06-03
+M00354,Transport Merchant 0354,Transport & Parking,Penang,2024-07-06
+M00355,Convenience Merchant 0355,Convenience Store,Johor,2024-04-15
+M00356,Convenience Merchant 0356,Convenience Store,Kedah,2026-01-18
+M00357,Retail Merchant 0357,Retail & Fashion,Penang,2025-11-01
+M00358,Petrol Merchant 0358,Petrol,Penang,2024-09-07
+M00359,Convenience Merchant 0359,Convenience Store,Putrajaya,2024-10-16
+M00360,Transport Merchant 0360,Transport & Parking,Selangor,2025-09-10
+M00361,Entertainment Merchant 0361,Entertainment,Kelantan,2022-10-03
+M00362,Food Merchant 0362,Food & Beverage,Selangor,2024-12-24
+M00363,Food Merchant 0363,Food & Beverage,Johor,2025-03-04
+M00364,Food Merchant 0364,Food & Beverage,Negeri Sembilan,2022-07-11
+M00365,Transport Merchant 0365,Transport & Parking,Sabah,2025-08-14
+M00366,Groceries Merchant 0366,Groceries,Sarawak,2024-11-15
+M00367,Petrol Merchant 0367,Petrol,Kuala Lumpur,2023-06-05
+M00368,Retail Merchant 0368,Retail & Fashion,Johor,2023-12-28
+M00369,Groceries Merchant 0369,Groceries,Johor,2024-01-05
+M00370,Online Merchant 0370,Online Marketplace,Penang,2025-10-10
+M00371,Retail Merchant 0371,Retail & Fashion,Johor,2025-12-24
+M00372,Food Merchant 0372,Food & Beverage,Kuala Lumpur,2025-04-25
+M00373,Groceries Merchant 0373,Groceries,Kuala Lumpur,2024-09-05
+M00374,Groceries Merchant 0374,Groceries,Kuala Lumpur,2022-06-06
+M00375,Food Merchant 0375,Food & Beverage,Johor,2025-10-04
+M00376,Food Merchant 0376,Food & Beverage,Selangor,2022-07-20
+M00377,Entertainment Merchant 0377,Entertainment,Pahang,2022-09-08
+M00378,Groceries Merchant 0378,Groceries,Perak,2022-04-15
+M00379,Groceries Merchant 0379,Groceries,Selangor,2025-11-22
+M00380,Retail Merchant 0380,Retail & Fashion,Sarawak,2024-01-10
+M00381,Convenience Merchant 0381,Convenience Store,Pahang,2022-12-20
+M00382,Entertainment Merchant 0382,Entertainment,Kuala Lumpur,2022-05-02
+M00383,Petrol Merchant 0383,Petrol,Selangor,2023-09-10
+M00384,Convenience Merchant 0384,Convenience Store,Selangor,2024-12-21
+M00385,Groceries Merchant 0385,Groceries,Selangor,2026-01-31
+M00386,Telco Merchant 0386,Telco,Kedah,2024-04-08
+M00387,Retail Merchant 0387,Retail & Fashion,Perlis,2024-06-29
+M00388,Utilities Merchant 0388,Utilities,Selangor,2025-06-07
+M00389,Food Merchant 0389,Food & Beverage,Sarawak,2025-09-14
+M00390,Online Merchant 0390,Online Marketplace,Selangor,2023-02-24
+M00391,Transport Merchant 0391,Transport & Parking,Perak,2026-01-27
+M00392,Food Merchant 0392,Food & Beverage,Kedah,2024-02-18
+M00393,Transport Merchant 0393,Transport & Parking,Kuala Lumpur,2025-10-27
+M00394,Retail Merchant 0394,Retail & Fashion,Selangor,2022-06-26
+M00395,Food Merchant 0395,Food & Beverage,Perak,2022-05-27
+M00396,Convenience Merchant 0396,Convenience Store,Putrajaya,2025-08-19
+M00397,Petrol Merchant 0397,Petrol,Kuala Lumpur,2024-10-05
+M00398,Food Merchant 0398,Food & Beverage,Selangor,2022-09-20
+M00399,Convenience Merchant 0399,Convenience Store,Selangor,2025-09-04
+M00400,Groceries Merchant 0400,Groceries,Perak,2022-06-03
+M00401,Groceries Merchant 0401,Groceries,Perak,2024-10-20
+M00402,Entertainment Merchant 0402,Entertainment,Kedah,2022-11-04
+M00403,Petrol Merchant 0403,Petrol,Sarawak,2022-04-16
+M00404,Food Merchant 0404,Food & Beverage,Negeri Sembilan,2025-04-24
+M00405,Telco Merchant 0405,Telco,Kelantan,2025-06-25
+M00406,Online Merchant 0406,Online Marketplace,Kuala Lumpur,2022-06-08
+M00407,Food Merchant 0407,Food & Beverage,Perak,2022-05-20
+M00408,Petrol Merchant 0408,Petrol,Kuala Lumpur,2024-07-10
+M00409,Food Merchant 0409,Food & Beverage,Kuala Lumpur,2022-02-13
+M00410,Telco Merchant 0410,Telco,Melaka,2025-01-24
+M00411,Transport Merchant 0411,Transport & Parking,Sabah,2025-10-05
+M00412,Transport Merchant 0412,Transport & Parking,Terengganu,2025-01-31
+M00413,Food Merchant 0413,Food & Beverage,Johor,2022-12-13
+M00414,Online Merchant 0414,Online Marketplace,Penang,2022-10-13
+M00415,Food Merchant 0415,Food & Beverage,Penang,2024-10-17
+M00416,Food Merchant 0416,Food & Beverage,Selangor,2022-04-03
+M00417,Food Merchant 0417,Food & Beverage,Kuala Lumpur,2024-03-17
+M00418,Petrol Merchant 0418,Petrol,Penang,2023-11-05
+M00419,Food Merchant 0419,Food & Beverage,Selangor,2025-01-21
+M00420,Entertainment Merchant 0420,Entertainment,Melaka,2022-10-31
+M00421,Transport Merchant 0421,Transport & Parking,Selangor,2025-02-17
+M00422,Food Merchant 0422,Food & Beverage,Selangor,2024-11-14
+M00423,Food Merchant 0423,Food & Beverage,Kedah,2022-12-25
+M00424,Food Merchant 0424,Food & Beverage,Selangor,2023-06-20
+M00425,Transport Merchant 0425,Transport & Parking,Negeri Sembilan,2022-04-10
+M00426,Petrol Merchant 0426,Petrol,Sarawak,2023-11-06
+M00427,Food Merchant 0427,Food & Beverage,Selangor,2023-01-26
+M00428,Online Merchant 0428,Online Marketplace,Sarawak,2022-06-20
+M00429,Food Merchant 0429,Food & Beverage,Sabah,2024-04-19
+M00430,Petrol Merchant 0430,Petrol,Kedah,2024-05-01
+M00431,Entertainment Merchant 0431,Entertainment,Kelantan,2022-05-09
+M00432,Petrol Merchant 0432,Petrol,Sarawak,2022-10-06
+M00433,Retail Merchant 0433,Retail & Fashion,Perak,2022-05-04
+M00434,Petrol Merchant 0434,Petrol,Kuala Lumpur,2024-10-15
+M00435,Food Merchant 0435,Food & Beverage,Sarawak,2023-05-23
+M00436,Food Merchant 0436,Food & Beverage,Terengganu,2022-04-17
+M00437,Food Merchant 0437,Food & Beverage,Perak,2022-10-15
+M00438,Convenience Merchant 0438,Convenience Store,Sabah,2026-01-03
+M00439,Retail Merchant 0439,Retail & Fashion,Johor,2023-01-19
+M00440,Transport Merchant 0440,Transport & Parking,Kedah,2024-10-23
+M00441,Online Merchant 0441,Online Marketplace,Labuan,2023-12-04
+M00442,Food Merchant 0442,Food & Beverage,Selangor,2022-09-30
+M00443,Retail Merchant 0443,Retail & Fashion,Selangor,2023-04-07
+M00444,Food Merchant 0444,Food & Beverage,Penang,2022-01-22
+M00445,Food Merchant 0445,Food & Beverage,Johor,2025-01-25
+M00446,Retail Merchant 0446,Retail & Fashion,Perak,2023-05-17
+M00447,Telco Merchant 0447,Telco,Selangor,2024-01-19
+M00448,Transport Merchant 0448,Transport & Parking,Johor,2022-08-18
+M00449,Food Merchant 0449,Food & Beverage,Perak,2025-05-21
+M00450,Transport Merchant 0450,Transport & Parking,Perak,2022-11-24
+M00451,Food Merchant 0451,Food & Beverage,Sabah,2024-04-29
+M00452,Online Merchant 0452,Online Marketplace,Sarawak,2025-08-02
+M00453,Retail Merchant 0453,Retail & Fashion,Sabah,2024-12-05
+M00454,Food Merchant 0454,Food & Beverage,Kedah,2024-06-23
+M00455,Food Merchant 0455,Food & Beverage,Sabah,2025-08-25
+M00456,Food Merchant 0456,Food & Beverage,Penang,2022-09-22
+M00457,Telco Merchant 0457,Telco,Perak,2025-12-16
+M00458,Convenience Merchant 0458,Convenience Store,Selangor,2024-04-14
+M00459,Petrol Merchant 0459,Petrol,Kuala Lumpur,2023-09-07
+M00460,Transport Merchant 0460,Transport & Parking,Penang,2023-01-19
+M00461,Transport Merchant 0461,Transport & Parking,Pahang,2025-01-22
+M00462,Food Merchant 0462,Food & Beverage,Sabah,2026-01-04
+M00463,Utilities Merchant 0463,Utilities,Selangor,2024-11-01
+M00464,Groceries Merchant 0464,Groceries,Perak,2022-02-19
+M00465,Transport Merchant 0465,Transport & Parking,Kuala Lumpur,2023-12-05
+M00466,Retail Merchant 0466,Retail & Fashion,Sarawak,2025-01-03
+M00467,Transport Merchant 0467,Transport & Parking,Kelantan,2023-08-20
+M00468,Utilities Merchant 0468,Utilities,Perak,2025-03-05
+M00469,Food Merchant 0469,Food & Beverage,Perak,2024-11-26
+M00470,Convenience Merchant 0470,Convenience Store,Kuala Lumpur,2022-04-11
+M00471,Groceries Merchant 0471,Groceries,Johor,2024-04-16
+M00472,Convenience Merchant 0472,Convenience Store,Pahang,2022-09-15
+M00473,Food Merchant 0473,Food & Beverage,Sarawak,2023-12-31
+M00474,Food Merchant 0474,Food & Beverage,Penang,2023-07-31
+M00475,Food Merchant 0475,Food & Beverage,Johor,2025-04-25
+M00476,Groceries Merchant 0476,Groceries,Selangor,2025-07-26
+M00477,Groceries Merchant 0477,Groceries,Selangor,2023-11-24
+M00478,Transport Merchant 0478,Transport & Parking,Selangor,2024-03-16
+M00479,Transport Merchant 0479,Transport & Parking,Johor,2024-07-28
+M00480,Groceries Merchant 0480,Groceries,Melaka,2024-09-09
+M00481,Groceries Merchant 0481,Groceries,Penang,2024-08-11
+M00482,Food Merchant 0482,Food & Beverage,Kuala Lumpur,2025-03-20
+M00483,Transport Merchant 0483,Transport & Parking,Selangor,2026-01-12
+M00484,Groceries Merchant 0484,Groceries,Kuala Lumpur,2025-05-27
+M00485,Food Merchant 0485,Food & Beverage,Kelantan,2022-07-22
+M00486,Groceries Merchant 0486,Groceries,Johor,2023-12-16
+M00487,Convenience Merchant 0487,Convenience Store,Kedah,2023-11-23
+M00488,Food Merchant 0488,Food & Beverage,Kedah,2024-02-03
+M00489,Transport Merchant 0489,Transport & Parking,Selangor,2024-03-03
+M00490,Convenience Merchant 0490,Convenience Store,Perak,2024-12-13
+M00491,Retail Merchant 0491,Retail & Fashion,Terengganu,2023-09-24
+M00492,Transport Merchant 0492,Transport & Parking,Johor,2023-01-31
+M00493,Transport Merchant 0493,Transport & Parking,Selangor,2023-11-18
+M00494,Groceries Merchant 0494,Groceries,Melaka,2025-07-05
+M00495,Petrol Merchant 0495,Petrol,Pahang,2023-04-13
+M00496,Convenience Merchant 0496,Convenience Store,Penang,2022-02-01
+M00497,Groceries Merchant 0497,Groceries,Penang,2026-01-04
+M00498,Transport Merchant 0498,Transport & Parking,Selangor,2022-10-21
+M00499,Groceries Merchant 0499,Groceries,Kelantan,2024-06-23
+M00500,Convenience Merchant 0500,Convenience Store,Penang,2025-04-15
+M00501,Retail Merchant 0501,Retail & Fashion,Selangor,2023-02-16
+M00502,Online Merchant 0502,Online Marketplace,Sabah,2023-05-26
+M00503,Entertainment Merchant 0503,Entertainment,Terengganu,2023-02-25
+M00504,Convenience Merchant 0504,Convenience Store,Kelantan,2022-08-13
+M00505,Convenience Merchant 0505,Convenience Store,Kuala Lumpur,2022-08-18
+M00506,Petrol Merchant 0506,Petrol,Selangor,2022-10-08
+M00507,Groceries Merchant 0507,Groceries,Melaka,2023-11-19
+M00508,Petrol Merchant 0508,Petrol,Melaka,2024-03-07
+M00509,Convenience Merchant 0509,Convenience Store,Penang,2022-01-24
+M00510,Food Merchant 0510,Food & Beverage,Sabah,2025-06-23
+M00511,Food Merchant 0511,Food & Beverage,Johor,2024-10-10
+M00512,Online Merchant 0512,Online Marketplace,Johor,2022-04-16
+M00513,Food Merchant 0513,Food & Beverage,Selangor,2025-06-18
+M00514,Food Merchant 0514,Food & Beverage,Selangor,2022-02-15
+M00515,Groceries Merchant 0515,Groceries,Kuala Lumpur,2024-04-20
+M00516,Food Merchant 0516,Food & Beverage,Kelantan,2023-11-29
+M00517,Groceries Merchant 0517,Groceries,Selangor,2024-01-24
+M00518,Retail Merchant 0518,Retail & Fashion,Kuala Lumpur,2025-12-05
+M00519,Food Merchant 0519,Food & Beverage,Penang,2025-10-22
+M00520,Petrol Merchant 0520,Petrol,Selangor,2023-02-23
+M00521,Online Merchant 0521,Online Marketplace,Selangor,2024-05-19
+M00522,Groceries Merchant 0522,Groceries,Perak,2025-12-09
+M00523,Food Merchant 0523,Food & Beverage,Johor,2024-12-29
+M00524,Transport Merchant 0524,Transport & Parking,Sabah,2025-08-24
+M00525,Food Merchant 0525,Food & Beverage,Negeri Sembilan,2023-10-15
+M00526,Groceries Merchant 0526,Groceries,Selangor,2023-03-01
+M00527,Utilities Merchant 0527,Utilities,Negeri Sembilan,2024-02-05
+M00528,Telco Merchant 0528,Telco,Negeri Sembilan,2025-05-10
+M00529,Petrol Merchant 0529,Petrol,Kelantan,2025-10-25
+M00530,Groceries Merchant 0530,Groceries,Sabah,2024-10-25
+M00531,Retail Merchant 0531,Retail & Fashion,Perak,2024-11-25
+M00532,Retail Merchant 0532,Retail & Fashion,Sabah,2024-02-07
+M00533,Groceries Merchant 0533,Groceries,Sarawak,2023-04-25
+M00534,Transport Merchant 0534,Transport & Parking,Selangor,2023-09-27
+M00535,Food Merchant 0535,Food & Beverage,Terengganu,2024-01-17
+M00536,Food Merchant 0536,Food & Beverage,Perak,2025-05-08
+M00537,Convenience Merchant 0537,Convenience Store,Kedah,2024-04-13
+M00538,Food Merchant 0538,Food & Beverage,Johor,2025-04-04
+M00539,Food Merchant 0539,Food & Beverage,Selangor,2022-02-11
+M00540,Petrol Merchant 0540,Petrol,Penang,2025-02-09
+M00541,Telco Merchant 0541,Telco,Penang,2024-01-31
+M00542,Convenience Merchant 0542,Convenience Store,Johor,2026-02-06
+M00543,Petrol Merchant 0543,Petrol,Kuala Lumpur,2023-12-09
+M00544,Telco Merchant 0544,Telco,Kuala Lumpur,2023-12-19
+M00545,Food Merchant 0545,Food & Beverage,Penang,2022-07-11
+M00546,Groceries Merchant 0546,Groceries,Johor,2025-04-25
+M00547,Groceries Merchant 0547,Groceries,Terengganu,2024-11-18
+M00548,Food Merchant 0548,Food & Beverage,Selangor,2025-07-17
+M00549,Retail Merchant 0549,Retail & Fashion,Kuala Lumpur,2022-05-20
+M00550,Groceries Merchant 0550,Groceries,Kuala Lumpur,2022-11-14
+M00551,Convenience Merchant 0551,Convenience Store,Penang,2025-08-08
+M00552,Food Merchant 0552,Food & Beverage,Penang,2022-03-05
+M00553,Food Merchant 0553,Food & Beverage,Sabah,2024-02-02
+M00554,Entertainment Merchant 0554,Entertainment,Terengganu,2023-08-31
+M00555,Food Merchant 0555,Food & Beverage,Kuala Lumpur,2025-11-10
+M00556,Food Merchant 0556,Food & Beverage,Sarawak,2025-07-09
+M00557,Food Merchant 0557,Food & Beverage,Selangor,2025-09-07
+M00558,Convenience Merchant 0558,Convenience Store,Kuala Lumpur,2023-03-10
+M00559,Transport Merchant 0559,Transport & Parking,Johor,2024-05-31
+M00560,Convenience Merchant 0560,Convenience Store,Selangor,2024-11-16
+M00561,Food Merchant 0561,Food & Beverage,Perak,2025-12-22
+M00562,Food Merchant 0562,Food & Beverage,Sabah,2022-01-12
+M00563,Online Merchant 0563,Online Marketplace,Sarawak,2026-01-05
+M00564,Transport Merchant 0564,Transport & Parking,Penang,2023-06-18
+M00565,Transport Merchant 0565,Transport & Parking,Perak,2022-07-12
+M00566,Retail Merchant 0566,Retail & Fashion,Johor,2024-07-12
+M00567,Retail Merchant 0567,Retail & Fashion,Selangor,2025-03-18
+M00568,Food Merchant 0568,Food & Beverage,Selangor,2022-07-14
+M00569,Groceries Merchant 0569,Groceries,Sabah,2022-03-03
+M00570,Convenience Merchant 0570,Convenience Store,Labuan,2025-09-06
+M00571,Groceries Merchant 0571,Groceries,Selangor,2025-11-01
+M00572,Online Merchant 0572,Online Marketplace,Perak,2022-08-23
+M00573,Convenience Merchant 0573,Convenience Store,Sarawak,2025-09-18
+M00574,Retail Merchant 0574,Retail & Fashion,Kelantan,2025-09-26
+M00575,Online Merchant 0575,Online Marketplace,Penang,2026-02-05
+M00576,Convenience Merchant 0576,Convenience Store,Perak,2022-11-21
+M00577,Entertainment Merchant 0577,Entertainment,Sarawak,2024-05-18
+M00578,Transport Merchant 0578,Transport & Parking,Pahang,2026-01-31
+M00579,Online Merchant 0579,Online Marketplace,Selangor,2025-09-15
+M00580,Groceries Merchant 0580,Groceries,Melaka,2024-06-26
+M00581,Convenience Merchant 0581,Convenience Store,Selangor,2022-10-23
+M00582,Convenience Merchant 0582,Convenience Store,Kelantan,2022-05-07
+M00583,Food Merchant 0583,Food & Beverage,Selangor,2023-01-24
+M00584,Groceries Merchant 0584,Groceries,Selangor,2022-04-08
+M00585,Entertainment Merchant 0585,Entertainment,Selangor,2022-10-20
+M00586,Transport Merchant 0586,Transport & Parking,Johor,2022-04-23
+M00587,Food Merchant 0587,Food & Beverage,Kuala Lumpur,2025-02-17
+M00588,Groceries Merchant 0588,Groceries,Selangor,2024-06-03
+M00589,Food Merchant 0589,Food & Beverage,Johor,2024-02-16
+M00590,Food Merchant 0590,Food & Beverage,Johor,2025-04-29
+M00591,Entertainment Merchant 0591,Entertainment,Kedah,2023-09-09
+M00592,Groceries Merchant 0592,Groceries,Negeri Sembilan,2023-08-28
+M00593,Groceries Merchant 0593,Groceries,Sabah,2022-11-07
+M00594,Transport Merchant 0594,Transport & Parking,Selangor,2023-10-30
+M00595,Food Merchant 0595,Food & Beverage,Kuala Lumpur,2022-09-19
+M00596,Food Merchant 0596,Food & Beverage,Negeri Sembilan,2024-06-02
+M00597,Retail Merchant 0597,Retail & Fashion,Selangor,2026-02-05
+M00598,Transport Merchant 0598,Transport & Parking,Johor,2024-03-10
+M00599,Telco Merchant 0599,Telco,Melaka,2023-03-25
+M00600,Transport Merchant 0600,Transport & Parking,Terengganu,2024-10-29
+M00601,Convenience Merchant 0601,Convenience Store,Johor,2025-05-15
+M00602,Retail Merchant 0602,Retail & Fashion,Sabah,2023-12-09
+M00603,Entertainment Merchant 0603,Entertainment,Johor,2023-01-11
+M00604,Retail Merchant 0604,Retail & Fashion,Sarawak,2024-12-06
+M00605,Utilities Merchant 0605,Utilities,Selangor,2022-10-08
+M00606,Petrol Merchant 0606,Petrol,Selangor,2026-02-04
+M00607,Online Merchant 0607,Online Marketplace,Perak,2023-04-22
+M00608,Food Merchant 0608,Food & Beverage,Kuala Lumpur,2023-06-10
+M00609,Retail Merchant 0609,Retail & Fashion,Sabah,2024-12-26
+M00610,Groceries Merchant 0610,Groceries,Kuala Lumpur,2022-01-19
+M00611,Convenience Merchant 0611,Convenience Store,Negeri Sembilan,2022-11-01
+M00612,Transport Merchant 0612,Transport & Parking,Kelantan,2022-07-08
+M00613,Utilities Merchant 0613,Utilities,Penang,2023-08-10
+M00614,Telco Merchant 0614,Telco,Kedah,2024-04-10
+M00615,Food Merchant 0615,Food & Beverage,Kuala Lumpur,2022-09-27
+M00616,Retail Merchant 0616,Retail & Fashion,Penang,2023-06-01
+M00617,Retail Merchant 0617,Retail & Fashion,Selangor,2025-03-04
+M00618,Groceries Merchant 0618,Groceries,Pahang,2025-11-10
+M00619,Food Merchant 0619,Food & Beverage,Kelantan,2022-01-22
+M00620,Food Merchant 0620,Food & Beverage,Negeri Sembilan,2024-07-30
+M00621,Petrol Merchant 0621,Petrol,Pahang,2022-02-08
+M00622,Convenience Merchant 0622,Convenience Store,Terengganu,2024-02-20
+M00623,Telco Merchant 0623,Telco,Kuala Lumpur,2025-08-12
+M00624,Convenience Merchant 0624,Convenience Store,Melaka,2025-04-12
+M00625,Telco Merchant 0625,Telco,Perak,2022-12-16
+M00626,Groceries Merchant 0626,Groceries,Johor,2023-01-23
+M00627,Petrol Merchant 0627,Petrol,Perak,2025-03-21
+M00628,Food Merchant 0628,Food & Beverage,Kuala Lumpur,2025-05-14
+M00629,Convenience Merchant 0629,Convenience Store,Kuala Lumpur,2023-02-26
+M00630,Petrol Merchant 0630,Petrol,Kuala Lumpur,2022-01-05
+M00631,Entertainment Merchant 0631,Entertainment,Selangor,2023-10-29
+M00632,Petrol Merchant 0632,Petrol,Penang,2024-07-18
+M00633,Food Merchant 0633,Food & Beverage,Negeri Sembilan,2023-10-28
+M00634,Groceries Merchant 0634,Groceries,Sabah,2025-11-03
+M00635,Food Merchant 0635,Food & Beverage,Penang,2025-05-05
+M00636,Food Merchant 0636,Food & Beverage,Johor,2025-03-27
+M00637,Retail Merchant 0637,Retail & Fashion,Johor,2022-01-31
+M00638,Retail Merchant 0638,Retail & Fashion,Selangor,2025-07-04
+M00639,Petrol Merchant 0639,Petrol,Kelantan,2025-02-06
+M00640,Online Merchant 0640,Online Marketplace,Selangor,2023-08-19
+M00641,Retail Merchant 0641,Retail & Fashion,Sarawak,2024-06-03
+M00642,Petrol Merchant 0642,Petrol,Kedah,2025-05-21
+M00643,Food Merchant 0643,Food & Beverage,Perak,2025-09-21
+M00644,Food Merchant 0644,Food & Beverage,Pahang,2024-04-06
+M00645,Transport Merchant 0645,Transport & Parking,Kuala Lumpur,2022-03-04
+M00646,Online Merchant 0646,Online Marketplace,Pahang,2024-07-16
+M00647,Food Merchant 0647,Food & Beverage,Sarawak,2024-10-17
+M00648,Convenience Merchant 0648,Convenience Store,Kedah,2022-03-30
+M00649,Retail Merchant 0649,Retail & Fashion,Sabah,2025-05-10
+M00650,Food Merchant 0650,Food & Beverage,Pahang,2022-10-30
+M00651,Groceries Merchant 0651,Groceries,Putrajaya,2025-08-28
+M00652,Online Merchant 0652,Online Marketplace,Johor,2024-04-06
+M00653,Retail Merchant 0653,Retail & Fashion,Kelantan,2023-04-29
+M00654,Food Merchant 0654,Food & Beverage,Sarawak,2022-03-30
+M00655,Online Merchant 0655,Online Marketplace,Johor,2022-01-27
+M00656,Groceries Merchant 0656,Groceries,Melaka,2025-01-17
+M00657,Online Merchant 0657,Online Marketplace,Johor,2023-07-20
+M00658,Food Merchant 0658,Food & Beverage,Perak,2025-06-14
+M00659,Transport Merchant 0659,Transport & Parking,Selangor,2022-12-12
+M00660,Groceries Merchant 0660,Groceries,Kuala Lumpur,2025-10-12
+M00661,Food Merchant 0661,Food & Beverage,Kelantan,2025-11-13
+M00662,Online Merchant 0662,Online Marketplace,Johor,2022-06-02
+M00663,Food Merchant 0663,Food & Beverage,Johor,2024-08-28
+M00664,Food Merchant 0664,Food & Beverage,Kuala Lumpur,2025-11-10
+M00665,Groceries Merchant 0665,Groceries,Penang,2023-04-30
+M00666,Retail Merchant 0666,Retail & Fashion,Kelantan,2022-04-12
+M00667,Petrol Merchant 0667,Petrol,Negeri Sembilan,2025-08-06
+M00668,Telco Merchant 0668,Telco,Selangor,2023-12-13
+M00669,Food Merchant 0669,Food & Beverage,Perak,2022-02-10
+M00670,Groceries Merchant 0670,Groceries,Johor,2025-06-14
+M00671,Food Merchant 0671,Food & Beverage,Perak,2024-10-15
+M00672,Transport Merchant 0672,Transport & Parking,Johor,2022-04-16
+M00673,Telco Merchant 0673,Telco,Johor,2023-01-24
+M00674,Retail Merchant 0674,Retail & Fashion,Johor,2022-01-28
+M00675,Transport Merchant 0675,Transport & Parking,Perak,2025-12-03
+M00676,Groceries Merchant 0676,Groceries,Penang,2022-02-07
+M00677,Entertainment Merchant 0677,Entertainment,Johor,2025-04-08
+M00678,Convenience Merchant 0678,Convenience Store,Kelantan,2024-02-06
+M00679,Food Merchant 0679,Food & Beverage,Sarawak,2024-05-24
+M00680,Groceries Merchant 0680,Groceries,Kuala Lumpur,2025-05-02
+M00681,Food Merchant 0681,Food & Beverage,Kedah,2025-09-04
+M00682,Food Merchant 0682,Food & Beverage,Pahang,2022-07-11
+M00683,Food Merchant 0683,Food & Beverage,Selangor,2022-01-27
+M00684,Convenience Merchant 0684,Convenience Store,Perak,2022-07-06
+M00685,Transport Merchant 0685,Transport & Parking,Kuala Lumpur,2024-10-20
+M00686,Groceries Merchant 0686,Groceries,Sarawak,2024-05-02
+M00687,Groceries Merchant 0687,Groceries,Kuala Lumpur,2022-05-06
+M00688,Utilities Merchant 0688,Utilities,Sabah,2022-12-18
+M00689,Retail Merchant 0689,Retail & Fashion,Kuala Lumpur,2024-03-16
+M00690,Convenience Merchant 0690,Convenience Store,Penang,2024-12-31
+M00691,Food Merchant 0691,Food & Beverage,Melaka,2023-05-31
+M00692,Online Merchant 0692,Online Marketplace,Johor,2025-11-25
+M00693,Food Merchant 0693,Food & Beverage,Pahang,2026-01-28
+M00694,Groceries Merchant 0694,Groceries,Perlis,2025-02-23
+M00695,Entertainment Merchant 0695,Entertainment,Pahang,2023-11-13
+M00696,Convenience Merchant 0696,Convenience Store,Selangor,2025-08-08
+M00697,Retail Merchant 0697,Retail & Fashion,Kelantan,2024-12-27
+M00698,Transport Merchant 0698,Transport & Parking,Selangor,2024-02-19
+M00699,Transport Merchant 0699,Transport & Parking,Johor,2023-10-28
+M00700,Food Merchant 0700,Food & Beverage,Pahang,2025-06-02
+M00701,Food Merchant 0701,Food & Beverage,Sarawak,2024-04-15
+M00702,Groceries Merchant 0702,Groceries,Penang,2022-10-02
+M00703,Food Merchant 0703,Food & Beverage,Johor,2026-02-08
+M00704,Online Merchant 0704,Online Marketplace,Kelantan,2022-04-13
+M00705,Food Merchant 0705,Food & Beverage,Sarawak,2024-11-08
+M00706,Convenience Merchant 0706,Convenience Store,Johor,2024-09-10
+M00707,Petrol Merchant 0707,Petrol,Negeri Sembilan,2024-05-29
+M00708,Petrol Merchant 0708,Petrol,Kuala Lumpur,2022-03-19
+M00709,Groceries Merchant 0709,Groceries,Selangor,2024-01-09
+M00710,Convenience Merchant 0710,Convenience Store,Sabah,2025-08-31
+M00711,Telco Merchant 0711,Telco,Terengganu,2022-12-26
+M00712,Retail Merchant 0712,Retail & Fashion,Kuala Lumpur,2024-11-03
+M00713,Petrol Merchant 0713,Petrol,Kuala Lumpur,2025-07-12
+M00714,Entertainment Merchant 0714,Entertainment,Selangor,2025-11-29
+M00715,Petrol Merchant 0715,Petrol,Pahang,2024-02-14
+M00716,Food Merchant 0716,Food & Beverage,Kuala Lumpur,2023-04-16
+M00717,Convenience Merchant 0717,Convenience Store,Penang,2024-11-15
+M00718,Food Merchant 0718,Food & Beverage,Putrajaya,2023-12-31
+M00719,Transport Merchant 0719,Transport & Parking,Selangor,2024-07-29
+M00720,Utilities Merchant 0720,Utilities,Perak,2025-01-17
+M00721,Convenience Merchant 0721,Convenience Store,Penang,2024-12-01
+M00722,Groceries Merchant 0722,Groceries,Kelantan,2022-12-31
+M00723,Food Merchant 0723,Food & Beverage,Kuala Lumpur,2025-02-07
+M00724,Utilities Merchant 0724,Utilities,Johor,2024-03-23
+M00725,Food Merchant 0725,Food & Beverage,Selangor,2025-10-28
+M00726,Food Merchant 0726,Food & Beverage,Sarawak,2024-09-16
+M00727,Food Merchant 0727,Food & Beverage,Kedah,2025-08-30
+M00728,Food Merchant 0728,Food & Beverage,Selangor,2026-01-08
+M00729,Convenience Merchant 0729,Convenience Store,Johor,2026-01-31
+M00730,Convenience Merchant 0730,Convenience Store,Negeri Sembilan,2025-01-22
+M00731,Groceries Merchant 0731,Groceries,Selangor,2024-06-14
+M00732,Food Merchant 0732,Food & Beverage,Kuala Lumpur,2022-06-27
+M00733,Food Merchant 0733,Food & Beverage,Perak,2023-08-03
+M00734,Groceries Merchant 0734,Groceries,Kuala Lumpur,2023-12-15
+M00735,Food Merchant 0735,Food & Beverage,Kuala Lumpur,2025-03-16
+M00736,Retail Merchant 0736,Retail & Fashion,Johor,2024-06-02
+M00737,Food Merchant 0737,Food & Beverage,Selangor,2023-10-21
+M00738,Groceries Merchant 0738,Groceries,Penang,2022-08-08
+M00739,Groceries Merchant 0739,Groceries,Sarawak,2024-12-09
+M00740,Groceries Merchant 0740,Groceries,Perak,2023-10-10
+M00741,Food Merchant 0741,Food & Beverage,Selangor,2022-02-24
+M00742,Food Merchant 0742,Food & Beverage,Pahang,2023-03-03
+M00743,Online Merchant 0743,Online Marketplace,Selangor,2025-08-12
+M00744,Food Merchant 0744,Food & Beverage,Kedah,2022-06-28
+M00745,Convenience Merchant 0745,Convenience Store,Kuala Lumpur,2023-09-02
+M00746,Convenience Merchant 0746,Convenience Store,Kedah,2024-02-08
+M00747,Groceries Merchant 0747,Groceries,Selangor,2022-05-06
+M00748,Groceries Merchant 0748,Groceries,Selangor,2022-09-06
+M00749,Petrol Merchant 0749,Petrol,Penang,2025-11-11
+M00750,Online Merchant 0750,Online Marketplace,Selangor,2024-06-04
+M00751,Food Merchant 0751,Food & Beverage,Kuala Lumpur,2022-11-12
+M00752,Groceries Merchant 0752,Groceries,Sarawak,2022-09-12
+M00753,Food Merchant 0753,Food & Beverage,Kelantan,2023-10-01
+M00754,Convenience Merchant 0754,Convenience Store,Selangor,2024-12-21
+M00755,Retail Merchant 0755,Retail & Fashion,Pahang,2024-12-31
+M00756,Food Merchant 0756,Food & Beverage,Kedah,2022-10-20
+M00757,Groceries Merchant 0757,Groceries,Pahang,2024-12-24
+M00758,Entertainment Merchant 0758,Entertainment,Sarawak,2025-09-06
+M00759,Food Merchant 0759,Food & Beverage,Sabah,2022-12-06
+M00760,Convenience Merchant 0760,Convenience Store,Penang,2022-02-09
+M00761,Retail Merchant 0761,Retail & Fashion,Sabah,2025-12-09
+M00762,Food Merchant 0762,Food & Beverage,Negeri Sembilan,2024-02-22
+M00763,Food Merchant 0763,Food & Beverage,Selangor,2025-03-10
+M00764,Food Merchant 0764,Food & Beverage,Kuala Lumpur,2023-04-26
+M00765,Entertainment Merchant 0765,Entertainment,Selangor,2023-03-25
+M00766,Food Merchant 0766,Food & Beverage,Melaka,2022-12-04
+M00767,Food Merchant 0767,Food & Beverage,Johor,2022-11-22
+M00768,Food Merchant 0768,Food & Beverage,Sabah,2023-12-09
+M00769,Food Merchant 0769,Food & Beverage,Kelantan,2022-06-08
+M00770,Transport Merchant 0770,Transport & Parking,Putrajaya,2025-06-17
+M00771,Food Merchant 0771,Food & Beverage,Selangor,2024-02-06
+M00772,Convenience Merchant 0772,Convenience Store,Kedah,2025-10-04
+M00773,Transport Merchant 0773,Transport & Parking,Negeri Sembilan,2024-01-24
+M00774,Online Merchant 0774,Online Marketplace,Selangor,2023-03-31
+M00775,Food Merchant 0775,Food & Beverage,Kedah,2024-02-12
+M00776,Online Merchant 0776,Online Marketplace,Kuala Lumpur,2022-08-20
+M00777,Transport Merchant 0777,Transport & Parking,Sabah,2025-05-21
+M00778,Food Merchant 0778,Food & Beverage,Penang,2024-12-16
+M00779,Petrol Merchant 0779,Petrol,Kuala Lumpur,2022-08-09
+M00780,Online Merchant 0780,Online Marketplace,Selangor,2024-05-22
+M00781,Food Merchant 0781,Food & Beverage,Selangor,2024-03-17
+M00782,Entertainment Merchant 0782,Entertainment,Selangor,2022-10-29
+M00783,Convenience Merchant 0783,Convenience Store,Sabah,2022-07-03
+M00784,Transport Merchant 0784,Transport & Parking,Kuala Lumpur,2025-02-14
+M00785,Telco Merchant 0785,Telco,Selangor,2023-02-01
+M00786,Groceries Merchant 0786,Groceries,Sarawak,2024-02-18
+M00787,Petrol Merchant 0787,Petrol,Sarawak,2023-01-07
+M00788,Groceries Merchant 0788,Groceries,Penang,2024-09-07
+M00789,Petrol Merchant 0789,Petrol,Melaka,2022-03-15
+M00790,Transport Merchant 0790,Transport & Parking,Johor,2023-06-24
+M00791,Food Merchant 0791,Food & Beverage,Kelantan,2024-03-31
+M00792,Groceries Merchant 0792,Groceries,Selangor,2023-10-21
+M00793,Groceries Merchant 0793,Groceries,Sarawak,2024-07-07
+M00794,Food Merchant 0794,Food & Beverage,Putrajaya,2022-09-28
+M00795,Food Merchant 0795,Food & Beverage,Pahang,2023-10-25
+M00796,Groceries Merchant 0796,Groceries,Perak,2025-02-08
+M00797,Food Merchant 0797,Food & Beverage,Sabah,2023-05-16
+M00798,Food Merchant 0798,Food & Beverage,Kuala Lumpur,2022-08-24
+M00799,Retail Merchant 0799,Retail & Fashion,Sabah,2025-06-25
+M00800,Retail Merchant 0800,Retail & Fashion,Kedah,2025-03-13
+M00801,Retail Merchant 0801,Retail & Fashion,Labuan,2024-10-17
+M00802,Groceries Merchant 0802,Groceries,Penang,2025-04-12
+M00803,Online Merchant 0803,Online Marketplace,Selangor,2025-03-14
+M00804,Transport Merchant 0804,Transport & Parking,Perak,2025-01-24
+M00805,Food Merchant 0805,Food & Beverage,Selangor,2024-02-04
+M00806,Food Merchant 0806,Food & Beverage,Kuala Lumpur,2022-01-30
+M00807,Retail Merchant 0807,Retail & Fashion,Kuala Lumpur,2024-06-14
+M00808,Food Merchant 0808,Food & Beverage,Sarawak,2023-02-14
+M00809,Convenience Merchant 0809,Convenience Store,Selangor,2025-03-05
+M00810,Telco Merchant 0810,Telco,Selangor,2023-12-04
+M00811,Food Merchant 0811,Food & Beverage,Selangor,2025-09-19
+M00812,Food Merchant 0812,Food & Beverage,Pahang,2024-06-12
+M00813,Telco Merchant 0813,Telco,Sarawak,2024-04-05
+M00814,Transport Merchant 0814,Transport & Parking,Selangor,2025-10-10
+M00815,Food Merchant 0815,Food & Beverage,Selangor,2023-12-14
+M00816,Online Merchant 0816,Online Marketplace,Perak,2023-07-18
+M00817,Online Merchant 0817,Online Marketplace,Kuala Lumpur,2023-07-12
+M00818,Convenience Merchant 0818,Convenience Store,Perak,2025-08-05
+M00819,Transport Merchant 0819,Transport & Parking,Johor,2025-02-08
+M00820,Food Merchant 0820,Food & Beverage,Melaka,2022-09-03
+M00821,Food Merchant 0821,Food & Beverage,Kuala Lumpur,2024-01-09
+M00822,Transport Merchant 0822,Transport & Parking,Sabah,2023-07-11
+M00823,Food Merchant 0823,Food & Beverage,Selangor,2024-08-28
+M00824,Transport Merchant 0824,Transport & Parking,Terengganu,2022-03-20
+M00825,Petrol Merchant 0825,Petrol,Perlis,2024-12-07
+M00826,Food Merchant 0826,Food & Beverage,Sarawak,2025-01-18
+M00827,Transport Merchant 0827,Transport & Parking,Johor,2022-12-06
+M00828,Food Merchant 0828,Food & Beverage,Selangor,2022-08-14
+M00829,Online Merchant 0829,Online Marketplace,Kelantan,2024-07-30
+M00830,Food Merchant 0830,Food & Beverage,Sarawak,2023-01-21
+M00831,Transport Merchant 0831,Transport & Parking,Kuala Lumpur,2025-11-13
+M00832,Convenience Merchant 0832,Convenience Store,Johor,2025-03-08
+M00833,Groceries Merchant 0833,Groceries,Johor,2025-12-03
+M00834,Retail Merchant 0834,Retail & Fashion,Kelantan,2024-03-13
+M00835,Retail Merchant 0835,Retail & Fashion,Sarawak,2025-11-08
+M00836,Convenience Merchant 0836,Convenience Store,Sabah,2022-01-21
+M00837,Retail Merchant 0837,Retail & Fashion,Sabah,2023-03-11
+M00838,Telco Merchant 0838,Telco,Kuala Lumpur,2022-01-04
+M00839,Groceries Merchant 0839,Groceries,Johor,2024-10-13
+M00840,Convenience Merchant 0840,Convenience Store,Selangor,2024-02-05
+M00841,Food Merchant 0841,Food & Beverage,Kedah,2023-03-08
+M00842,Petrol Merchant 0842,Petrol,Johor,2023-04-03
+M00843,Convenience Merchant 0843,Convenience Store,Johor,2024-08-23
+M00844,Groceries Merchant 0844,Groceries,Kuala Lumpur,2022-09-28
+M00845,Food Merchant 0845,Food & Beverage,Selangor,2024-02-11
+M00846,Online Merchant 0846,Online Marketplace,Perak,2024-07-09
+M00847,Groceries Merchant 0847,Groceries,Kuala Lumpur,2022-12-26
+M00848,Retail Merchant 0848,Retail & Fashion,Selangor,2022-12-09
+M00849,Food Merchant 0849,Food & Beverage,Kedah,2023-06-16
+M00850,Utilities Merchant 0850,Utilities,Johor,2024-06-07
+M00851,Food Merchant 0851,Food & Beverage,Johor,2023-01-17
+M00852,Food Merchant 0852,Food & Beverage,Johor,2023-07-23
+M00853,Online Merchant 0853,Online Marketplace,Kelantan,2024-03-26
+M00854,Entertainment Merchant 0854,Entertainment,Kuala Lumpur,2022-10-08
+M00855,Food Merchant 0855,Food & Beverage,Kedah,2024-05-03
+M00856,Convenience Merchant 0856,Convenience Store,Melaka,2022-07-27
+M00857,Retail Merchant 0857,Retail & Fashion,Sabah,2022-08-02
+M00858,Online Merchant 0858,Online Marketplace,Johor,2022-12-22
+M00859,Groceries Merchant 0859,Groceries,Sarawak,2023-03-06
+M00860,Convenience Merchant 0860,Convenience Store,Johor,2022-02-14
+M00861,Retail Merchant 0861,Retail & Fashion,Johor,2025-12-13
+M00862,Retail Merchant 0862,Retail & Fashion,Penang,2023-04-08
+M00863,Petrol Merchant 0863,Petrol,Kuala Lumpur,2025-04-21
+M00864,Convenience Merchant 0864,Convenience Store,Selangor,2025-09-14
+M00865,Food Merchant 0865,Food & Beverage,Johor,2025-04-15
+M00866,Entertainment Merchant 0866,Entertainment,Selangor,2025-06-01
+M00867,Online Merchant 0867,Online Marketplace,Johor,2022-05-31
+M00868,Petrol Merchant 0868,Petrol,Perak,2023-07-13
+M00869,Food Merchant 0869,Food & Beverage,Melaka,2025-01-24
+M00870,Food Merchant 0870,Food & Beverage,Selangor,2024-05-13
+M00871,Retail Merchant 0871,Retail & Fashion,Perak,2022-01-09
+M00872,Food Merchant 0872,Food & Beverage,Johor,2024-05-01
+M00873,Telco Merchant 0873,Telco,Selangor,2025-04-21
+M00874,Groceries Merchant 0874,Groceries,Kuala Lumpur,2025-05-28
+M00875,Retail Merchant 0875,Retail & Fashion,Selangor,2023-07-30
+M00876,Online Merchant 0876,Online Marketplace,Selangor,2022-12-21
+M00877,Groceries Merchant 0877,Groceries,Kuala Lumpur,2023-04-10
+M00878,Groceries Merchant 0878,Groceries,Johor,2023-03-21
+M00879,Transport Merchant 0879,Transport & Parking,Penang,2023-06-04
+M00880,Transport Merchant 0880,Transport & Parking,Selangor,2023-03-29
+M00881,Groceries Merchant 0881,Groceries,Selangor,2023-11-17
+M00882,Transport Merchant 0882,Transport & Parking,Selangor,2022-03-03
+M00883,Entertainment Merchant 0883,Entertainment,Penang,2023-02-17
+M00884,Convenience Merchant 0884,Convenience Store,Kuala Lumpur,2023-04-18
+M00885,Food Merchant 0885,Food & Beverage,Penang,2022-08-19
+M00886,Groceries Merchant 0886,Groceries,Kuala Lumpur,2025-08-09
+M00887,Groceries Merchant 0887,Groceries,Selangor,2024-10-10
+M00888,Food Merchant 0888,Food & Beverage,Melaka,2025-09-29
+M00889,Food Merchant 0889,Food & Beverage,Selangor,2024-04-22
+M00890,Retail Merchant 0890,Retail & Fashion,Selangor,2022-06-14
+M00891,Groceries Merchant 0891,Groceries,Selangor,2025-09-18
+M00892,Utilities Merchant 0892,Utilities,Perlis,2023-11-19
+M00893,Food Merchant 0893,Food & Beverage,Perak,2024-10-23
+M00894,Food Merchant 0894,Food & Beverage,Perak,2023-07-27
+M00895,Retail Merchant 0895,Retail & Fashion,Perlis,2024-01-12
+M00896,Online Merchant 0896,Online Marketplace,Selangor,2024-01-05
+M00897,Food Merchant 0897,Food & Beverage,Terengganu,2023-03-04
+M00898,Food Merchant 0898,Food & Beverage,Selangor,2024-04-12
+M00899,Food Merchant 0899,Food & Beverage,Perak,2025-01-05
+M00900,Convenience Merchant 0900,Convenience Store,Johor,2022-01-31
+M00901,Convenience Merchant 0901,Convenience Store,Johor,2022-07-16
+M00902,Food Merchant 0902,Food & Beverage,Melaka,2025-06-17
+M00903,Food Merchant 0903,Food & Beverage,Selangor,2024-05-04
+M00904,Convenience Merchant 0904,Convenience Store,Labuan,2025-12-31
+M00905,Utilities Merchant 0905,Utilities,Johor,2024-06-26
+M00906,Transport Merchant 0906,Transport & Parking,Sabah,2024-09-07
+M00907,Convenience Merchant 0907,Convenience Store,Terengganu,2025-09-10
+M00908,Food Merchant 0908,Food & Beverage,Selangor,2024-09-17
+M00909,Food Merchant 0909,Food & Beverage,Melaka,2023-05-10
+M00910,Food Merchant 0910,Food & Beverage,Perak,2024-03-02
+M00911,Retail Merchant 0911,Retail & Fashion,Sarawak,2022-12-20
+M00912,Online Merchant 0912,Online Marketplace,Selangor,2023-05-17
+M00913,Entertainment Merchant 0913,Entertainment,Penang,2024-10-17
+M00914,Telco Merchant 0914,Telco,Sabah,2022-08-12
+M00915,Telco Merchant 0915,Telco,Johor,2024-10-04
+M00916,Utilities Merchant 0916,Utilities,Selangor,2024-05-26
+M00917,Food Merchant 0917,Food & Beverage,Kuala Lumpur,2023-04-08
+M00918,Food Merchant 0918,Food & Beverage,Pahang,2022-03-09
+M00919,Groceries Merchant 0919,Groceries,Selangor,2024-11-22
+M00920,Convenience Merchant 0920,Convenience Store,Sarawak,2025-05-21
+M00921,Food Merchant 0921,Food & Beverage,Labuan,2024-12-31
+M00922,Online Merchant 0922,Online Marketplace,Selangor,2023-09-24
+M00923,Transport Merchant 0923,Transport & Parking,Selangor,2024-09-07
+M00924,Convenience Merchant 0924,Convenience Store,Sabah,2023-09-15
+M00925,Food Merchant 0925,Food & Beverage,Selangor,2023-06-22
+M00926,Food Merchant 0926,Food & Beverage,Perak,2023-05-06
+M00927,Food Merchant 0927,Food & Beverage,Sarawak,2022-11-13
+M00928,Online Merchant 0928,Online Marketplace,Perak,2025-12-25
+M00929,Transport Merchant 0929,Transport & Parking,Johor,2024-09-26
+M00930,Retail Merchant 0930,Retail & Fashion,Sarawak,2022-09-20
+M00931,Food Merchant 0931,Food & Beverage,Perak,2025-07-21
+M00932,Groceries Merchant 0932,Groceries,Selangor,2022-08-15
+M00933,Groceries Merchant 0933,Groceries,Perak,2024-06-09
+M00934,Retail Merchant 0934,Retail & Fashion,Pahang,2022-09-06
+M00935,Petrol Merchant 0935,Petrol,Sabah,2023-06-26
+M00936,Food Merchant 0936,Food & Beverage,Johor,2024-09-14
+M00937,Utilities Merchant 0937,Utilities,Kuala Lumpur,2026-02-07
+M00938,Food Merchant 0938,Food & Beverage,Selangor,2026-01-27
+M00939,Online Merchant 0939,Online Marketplace,Kuala Lumpur,2025-09-05
+M00940,Food Merchant 0940,Food & Beverage,Selangor,2022-12-20
+M00941,Food Merchant 0941,Food & Beverage,Perlis,2022-05-21
+M00942,Online Merchant 0942,Online Marketplace,Kuala Lumpur,2025-09-20
+M00943,Food Merchant 0943,Food & Beverage,Kelantan,2025-10-16
+M00944,Groceries Merchant 0944,Groceries,Selangor,2023-02-22
+M00945,Groceries Merchant 0945,Groceries,Kuala Lumpur,2022-01-29
+M00946,Food Merchant 0946,Food & Beverage,Johor,2024-08-29
+M00947,Retail Merchant 0947,Retail & Fashion,Kuala Lumpur,2022-04-25
+M00948,Online Merchant 0948,Online Marketplace,Kedah,2022-03-02
+M00949,Online Merchant 0949,Online Marketplace,Terengganu,2025-11-06
+M00950,Groceries Merchant 0950,Groceries,Pahang,2024-01-14
+M00951,Convenience Merchant 0951,Convenience Store,Selangor,2022-06-18
+M00952,Food Merchant 0952,Food & Beverage,Kedah,2024-09-08
+M00953,Food Merchant 0953,Food & Beverage,Selangor,2023-07-08
+M00954,Food Merchant 0954,Food & Beverage,Negeri Sembilan,2024-03-15
+M00955,Utilities Merchant 0955,Utilities,Penang,2025-09-10
+M00956,Online Merchant 0956,Online Marketplace,Kuala Lumpur,2022-12-23
+M00957,Petrol Merchant 0957,Petrol,Selangor,2024-08-27
+M00958,Convenience Merchant 0958,Convenience Store,Selangor,2025-05-27
+M00959,Convenience Merchant 0959,Convenience Store,Kuala Lumpur,2023-09-28
+M00960,Convenience Merchant 0960,Convenience Store,Negeri Sembilan,2025-12-26
+M00961,Convenience Merchant 0961,Convenience Store,Kedah,2023-11-04
+M00962,Groceries Merchant 0962,Groceries,Terengganu,2023-11-20
+M00963,Food Merchant 0963,Food & Beverage,Selangor,2025-08-19
+M00964,Food Merchant 0964,Food & Beverage,Perak,2024-08-11
+M00965,Utilities Merchant 0965,Utilities,Kuala Lumpur,2025-07-27
+M00966,Convenience Merchant 0966,Convenience Store,Penang,2025-03-31
+M00967,Utilities Merchant 0967,Utilities,Kuala Lumpur,2024-12-04
+M00968,Food Merchant 0968,Food & Beverage,Kuala Lumpur,2022-12-29
+M00969,Convenience Merchant 0969,Convenience Store,Perak,2023-08-22
+M00970,Food Merchant 0970,Food & Beverage,Selangor,2025-07-20
+M00971,Food Merchant 0971,Food & Beverage,Johor,2024-07-13
+M00972,Food Merchant 0972,Food & Beverage,Sabah,2023-02-25
+M00973,Food Merchant 0973,Food & Beverage,Selangor,2023-05-07
+M00974,Entertainment Merchant 0974,Entertainment,Melaka,2025-03-09
+M00975,Groceries Merchant 0975,Groceries,Penang,2022-09-25
+M00976,Transport Merchant 0976,Transport & Parking,Kelantan,2022-06-18
+M00977,Convenience Merchant 0977,Convenience Store,Sabah,2025-02-21
+M00978,Groceries Merchant 0978,Groceries,Sarawak,2023-03-09
+M00979,Convenience Merchant 0979,Convenience Store,Sarawak,2025-02-22
+M00980,Food Merchant 0980,Food & Beverage,Pahang,2024-03-11
+M00981,Telco Merchant 0981,Telco,Perak,2026-02-05
+M00982,Petrol Merchant 0982,Petrol,Kuala Lumpur,2024-02-27
+M00983,Retail Merchant 0983,Retail & Fashion,Selangor,2025-07-25
+M00984,Convenience Merchant 0984,Convenience Store,Perak,2025-06-29
+M00985,Food Merchant 0985,Food & Beverage,Selangor,2022-11-14
+M00986,Entertainment Merchant 0986,Entertainment,Kuala Lumpur,2026-02-03
+M00987,Groceries Merchant 0987,Groceries,Selangor,2025-01-23
+M00988,Food Merchant 0988,Food & Beverage,Penang,2022-06-10
+M00989,Groceries Merchant 0989,Groceries,Selangor,2022-01-10
+M00990,Petrol Merchant 0990,Petrol,Perak,2023-02-12
+M00991,Transport Merchant 0991,Transport & Parking,Kedah,2022-01-25
+M00992,Retail Merchant 0992,Retail & Fashion,Kelantan,2023-06-21
+M00993,Petrol Merchant 0993,Petrol,Kuala Lumpur,2026-02-03
+M00994,Food Merchant 0994,Food & Beverage,Penang,2023-12-20
+M00995,Entertainment Merchant 0995,Entertainment,Perak,2022-02-05
+M00996,Groceries Merchant 0996,Groceries,Johor,2024-01-11
+M00997,Transport Merchant 0997,Transport & Parking,Sabah,2022-11-25
+M00998,Food Merchant 0998,Food & Beverage,Selangor,2025-07-08
+M00999,Telco Merchant 0999,Telco,Terengganu,2022-05-16
+M01000,Food Merchant 1000,Food & Beverage,Selangor,2025-03-01
+M01001,Food Merchant 1001,Food & Beverage,Kelantan,2023-10-31
+M01002,Convenience Merchant 1002,Convenience Store,Perak,2022-01-29
+M01003,Food Merchant 1003,Food & Beverage,Kuala Lumpur,2024-10-06
+M01004,Food Merchant 1004,Food & Beverage,Sarawak,2023-11-14
+M01005,Transport Merchant 1005,Transport & Parking,Selangor,2025-03-03
+M01006,Groceries Merchant 1006,Groceries,Kedah,2024-07-16
+M01007,Entertainment Merchant 1007,Entertainment,Perak,2025-03-26
+M01008,Groceries Merchant 1008,Groceries,Selangor,2023-11-22
+M01009,Retail Merchant 1009,Retail & Fashion,Selangor,2022-01-12
+M01010,Convenience Merchant 1010,Convenience Store,Sarawak,2022-07-15
+M01011,Transport Merchant 1011,Transport & Parking,Kuala Lumpur,2023-11-20
+M01012,Transport Merchant 1012,Transport & Parking,Negeri Sembilan,2023-08-20
+M01013,Convenience Merchant 1013,Convenience Store,Kedah,2025-04-06
+M01014,Utilities Merchant 1014,Utilities,Sarawak,2023-09-10
+M01015,Groceries Merchant 1015,Groceries,Kuala Lumpur,2025-07-14
+M01016,Food Merchant 1016,Food & Beverage,Sarawak,2022-10-09
+M01017,Retail Merchant 1017,Retail & Fashion,Melaka,2023-08-01
+M01018,Online Merchant 1018,Online Marketplace,Selangor,2025-02-08
+M01019,Food Merchant 1019,Food & Beverage,Kuala Lumpur,2022-07-06
+M01020,Groceries Merchant 1020,Groceries,Kuala Lumpur,2023-04-28
+M01021,Online Merchant 1021,Online Marketplace,Johor,2025-02-01
+M01022,Retail Merchant 1022,Retail & Fashion,Sarawak,2024-06-02
+M01023,Telco Merchant 1023,Telco,Johor,2025-03-13
+M01024,Convenience Merchant 1024,Convenience Store,Perak,2024-02-13
+M01025,Transport Merchant 1025,Transport & Parking,Kuala Lumpur,2025-07-12
+M01026,Groceries Merchant 1026,Groceries,Selangor,2025-08-09
+M01027,Utilities Merchant 1027,Utilities,Kuala Lumpur,2026-01-01
+M01028,Groceries Merchant 1028,Groceries,Pahang,2022-07-03
+M01029,Retail Merchant 1029,Retail & Fashion,Perak,2024-06-05
+M01030,Groceries Merchant 1030,Groceries,Johor,2022-06-21
+M01031,Convenience Merchant 1031,Convenience Store,Kedah,2022-12-10
+M01032,Retail Merchant 1032,Retail & Fashion,Selangor,2023-03-27
+M01033,Convenience Merchant 1033,Convenience Store,Kuala Lumpur,2024-08-27
+M01034,Entertainment Merchant 1034,Entertainment,Kuala Lumpur,2023-10-09
+M01035,Groceries Merchant 1035,Groceries,Perlis,2025-07-21
+M01036,Transport Merchant 1036,Transport & Parking,Sarawak,2023-03-24
+M01037,Groceries Merchant 1037,Groceries,Perak,2024-07-14
+M01038,Groceries Merchant 1038,Groceries,Selangor,2025-02-18
+M01039,Groceries Merchant 1039,Groceries,Selangor,2026-01-10
+M01040,Food Merchant 1040,Food & Beverage,Sabah,2023-01-03
+M01041,Food Merchant 1041,Food & Beverage,Johor,2025-01-05
+M01042,Transport Merchant 1042,Transport & Parking,Melaka,2022-05-08
+M01043,Transport Merchant 1043,Transport & Parking,Kedah,2024-03-26
+M01044,Transport Merchant 1044,Transport & Parking,Johor,2023-09-13
+M01045,Food Merchant 1045,Food & Beverage,Sarawak,2025-12-08
+M01046,Groceries Merchant 1046,Groceries,Terengganu,2025-03-06
+M01047,Food Merchant 1047,Food & Beverage,Johor,2025-10-22
+M01048,Petrol Merchant 1048,Petrol,Sabah,2025-06-29
+M01049,Online Merchant 1049,Online Marketplace,Negeri Sembilan,2023-09-09
+M01050,Food Merchant 1050,Food & Beverage,Kuala Lumpur,2025-01-05
+M01051,Transport Merchant 1051,Transport & Parking,Negeri Sembilan,2022-02-15
+M01052,Food Merchant 1052,Food & Beverage,Selangor,2024-04-16
+M01053,Food Merchant 1053,Food & Beverage,Sabah,2022-03-12
+M01054,Food Merchant 1054,Food & Beverage,Kedah,2024-12-22
+M01055,Food Merchant 1055,Food & Beverage,Perak,2025-12-21
+M01056,Retail Merchant 1056,Retail & Fashion,Penang,2024-10-19
+M01057,Entertainment Merchant 1057,Entertainment,Perak,2025-06-13
+M01058,Food Merchant 1058,Food & Beverage,Selangor,2022-12-18
+M01059,Convenience Merchant 1059,Convenience Store,Selangor,2026-01-30
+M01060,Retail Merchant 1060,Retail & Fashion,Kuala Lumpur,2024-04-06
+M01061,Utilities Merchant 1061,Utilities,Perak,2024-10-08
+M01062,Transport Merchant 1062,Transport & Parking,Johor,2025-03-01
+M01063,Food Merchant 1063,Food & Beverage,Kuala Lumpur,2024-08-17
+M01064,Transport Merchant 1064,Transport & Parking,Pahang,2023-04-21
+M01065,Groceries Merchant 1065,Groceries,Johor,2024-07-06
+M01066,Telco Merchant 1066,Telco,Johor,2024-09-07
+M01067,Groceries Merchant 1067,Groceries,Johor,2025-07-10
+M01068,Retail Merchant 1068,Retail & Fashion,Selangor,2023-12-24
+M01069,Food Merchant 1069,Food & Beverage,Sarawak,2024-01-23
+M01070,Groceries Merchant 1070,Groceries,Johor,2024-01-25
+M01071,Online Merchant 1071,Online Marketplace,Selangor,2022-06-21
+M01072,Transport Merchant 1072,Transport & Parking,Terengganu,2022-05-16
+M01073,Groceries Merchant 1073,Groceries,Kelantan,2022-01-31
+M01074,Entertainment Merchant 1074,Entertainment,Sarawak,2024-09-26
+M01075,Online Merchant 1075,Online Marketplace,Pahang,2023-09-21
+M01076,Groceries Merchant 1076,Groceries,Negeri Sembilan,2025-07-22
+M01077,Convenience Merchant 1077,Convenience Store,Kuala Lumpur,2024-11-19
+M01078,Convenience Merchant 1078,Convenience Store,Perak,2022-08-01
+M01079,Transport Merchant 1079,Transport & Parking,Perak,2022-05-31
+M01080,Groceries Merchant 1080,Groceries,Kuala Lumpur,2023-07-04
+M01081,Food Merchant 1081,Food & Beverage,Kuala Lumpur,2025-10-13
+M01082,Entertainment Merchant 1082,Entertainment,Selangor,2022-03-15
+M01083,Entertainment Merchant 1083,Entertainment,Sabah,2022-10-09
+M01084,Online Merchant 1084,Online Marketplace,Kedah,2022-02-14
+M01085,Telco Merchant 1085,Telco,Kedah,2023-09-13
+M01086,Retail Merchant 1086,Retail & Fashion,Kuala Lumpur,2026-01-24
+M01087,Retail Merchant 1087,Retail & Fashion,Selangor,2024-10-22
+M01088,Retail Merchant 1088,Retail & Fashion,Johor,2024-01-11
+M01089,Convenience Merchant 1089,Convenience Store,Penang,2022-08-05
+M01090,Convenience Merchant 1090,Convenience Store,Negeri Sembilan,2023-06-18
+M01091,Food Merchant 1091,Food & Beverage,Pahang,2024-02-26
+M01092,Transport Merchant 1092,Transport & Parking,Negeri Sembilan,2023-02-17
+M01093,Food Merchant 1093,Food & Beverage,Pahang,2024-11-23
+M01094,Food Merchant 1094,Food & Beverage,Terengganu,2026-01-10
+M01095,Transport Merchant 1095,Transport & Parking,Johor,2022-11-05
+M01096,Groceries Merchant 1096,Groceries,Selangor,2023-01-14
+M01097,Food Merchant 1097,Food & Beverage,Selangor,2022-07-09
+M01098,Petrol Merchant 1098,Petrol,Johor,2024-12-24
+M01099,Online Merchant 1099,Online Marketplace,Kuala Lumpur,2023-11-24
+M01100,Food Merchant 1100,Food & Beverage,Selangor,2023-03-02
+M01101,Food Merchant 1101,Food & Beverage,Terengganu,2022-11-25
+M01102,Groceries Merchant 1102,Groceries,Selangor,2022-04-16
+M01103,Petrol Merchant 1103,Petrol,Terengganu,2023-12-16
+M01104,Petrol Merchant 1104,Petrol,Kedah,2024-10-21
+M01105,Food Merchant 1105,Food & Beverage,Sabah,2022-12-19
+M01106,Petrol Merchant 1106,Petrol,Sabah,2022-01-03
+M01107,Food Merchant 1107,Food & Beverage,Kuala Lumpur,2023-12-11
+M01108,Groceries Merchant 1108,Groceries,Sabah,2024-10-10
+M01109,Telco Merchant 1109,Telco,Selangor,2023-06-02
+M01110,Food Merchant 1110,Food & Beverage,Melaka,2023-01-11
+M01111,Food Merchant 1111,Food & Beverage,Kuala Lumpur,2022-08-20
+M01112,Groceries Merchant 1112,Groceries,Kuala Lumpur,2025-01-24
+M01113,Transport Merchant 1113,Transport & Parking,Sarawak,2025-07-16
+M01114,Entertainment Merchant 1114,Entertainment,Sabah,2025-02-28
+M01115,Telco Merchant 1115,Telco,Johor,2024-02-17
+M01116,Food Merchant 1116,Food & Beverage,Sabah,2024-12-22
+M01117,Food Merchant 1117,Food & Beverage,Selangor,2023-08-19
+M01118,Petrol Merchant 1118,Petrol,Sabah,2022-02-06
+M01119,Food Merchant 1119,Food & Beverage,Kuala Lumpur,2023-07-06
+M01120,Online Merchant 1120,Online Marketplace,Kuala Lumpur,2024-11-21
+M01121,Transport Merchant 1121,Transport & Parking,Selangor,2024-08-29
+M01122,Food Merchant 1122,Food & Beverage,Kuala Lumpur,2026-01-25
+M01123,Petrol Merchant 1123,Petrol,Kuala Lumpur,2026-02-05
+M01124,Food Merchant 1124,Food & Beverage,Johor,2022-12-30
+M01125,Groceries Merchant 1125,Groceries,Selangor,2022-01-15
+M01126,Convenience Merchant 1126,Convenience Store,Selangor,2023-02-16
+M01127,Convenience Merchant 1127,Convenience Store,Penang,2025-08-07
+M01128,Retail Merchant 1128,Retail & Fashion,Selangor,2025-05-05
+M01129,Transport Merchant 1129,Transport & Parking,Sarawak,2022-05-29
+M01130,Telco Merchant 1130,Telco,Melaka,2022-08-29
+M01131,Telco Merchant 1131,Telco,Johor,2024-04-25
+M01132,Convenience Merchant 1132,Convenience Store,Negeri Sembilan,2024-09-17
+M01133,Food Merchant 1133,Food & Beverage,Selangor,2026-01-13
+M01134,Retail Merchant 1134,Retail & Fashion,Selangor,2025-02-06
+M01135,Telco Merchant 1135,Telco,Sarawak,2022-11-14
+M01136,Groceries Merchant 1136,Groceries,Kedah,2022-02-25
+M01137,Convenience Merchant 1137,Convenience Store,Kelantan,2024-08-08
+M01138,Groceries Merchant 1138,Groceries,Selangor,2024-04-10
+M01139,Food Merchant 1139,Food & Beverage,Kedah,2025-10-14
+M01140,Retail Merchant 1140,Retail & Fashion,Johor,2024-05-13
+M01141,Groceries Merchant 1141,Groceries,Kuala Lumpur,2024-01-22
+M01142,Petrol Merchant 1142,Petrol,Selangor,2023-04-01
+M01143,Petrol Merchant 1143,Petrol,Labuan,2022-05-10
+M01144,Petrol Merchant 1144,Petrol,Selangor,2025-08-07
+M01145,Groceries Merchant 1145,Groceries,Kelantan,2025-05-24
+M01146,Groceries Merchant 1146,Groceries,Sabah,2022-09-02
+M01147,Retail Merchant 1147,Retail & Fashion,Sarawak,2024-11-21
+M01148,Petrol Merchant 1148,Petrol,Sarawak,2023-07-01
+M01149,Convenience Merchant 1149,Convenience Store,Pahang,2023-10-18
+M01150,Online Merchant 1150,Online Marketplace,Selangor,2025-06-27
+M01151,Food Merchant 1151,Food & Beverage,Selangor,2025-06-17
+M01152,Online Merchant 1152,Online Marketplace,Perak,2022-10-13
+M01153,Food Merchant 1153,Food & Beverage,Kuala Lumpur,2023-04-07
+M01154,Food Merchant 1154,Food & Beverage,Selangor,2025-05-17
+M01155,Convenience Merchant 1155,Convenience Store,Selangor,2025-10-07
+M01156,Food Merchant 1156,Food & Beverage,Kuala Lumpur,2022-04-29
+M01157,Food Merchant 1157,Food & Beverage,Selangor,2025-06-04
+M01158,Food Merchant 1158,Food & Beverage,Selangor,2024-01-04
+M01159,Groceries Merchant 1159,Groceries,Negeri Sembilan,2024-06-04
+M01160,Petrol Merchant 1160,Petrol,Kuala Lumpur,2022-04-23
+M01161,Food Merchant 1161,Food & Beverage,Perlis,2024-10-17
+M01162,Transport Merchant 1162,Transport & Parking,Terengganu,2024-10-13
+M01163,Petrol Merchant 1163,Petrol,Selangor,2024-09-21
+M01164,Food Merchant 1164,Food & Beverage,Sarawak,2025-03-31
+M01165,Food Merchant 1165,Food & Beverage,Perak,2025-11-20
+M01166,Online Merchant 1166,Online Marketplace,Sarawak,2025-06-28
+M01167,Petrol Merchant 1167,Petrol,Selangor,2025-01-22
+M01168,Convenience Merchant 1168,Convenience Store,Selangor,2026-01-11
+M01169,Petrol Merchant 1169,Petrol,Selangor,2024-10-08
+M01170,Food Merchant 1170,Food & Beverage,Perak,2024-10-05
+M01171,Groceries Merchant 1171,Groceries,Perlis,2024-03-24
+M01172,Retail Merchant 1172,Retail & Fashion,Sabah,2025-02-27
+M01173,Food Merchant 1173,Food & Beverage,Sarawak,2022-04-18
+M01174,Retail Merchant 1174,Retail & Fashion,Perlis,2024-01-29
+M01175,Convenience Merchant 1175,Convenience Store,Sabah,2023-09-30
+M01176,Retail Merchant 1176,Retail & Fashion,Selangor,2025-10-01
+M01177,Convenience Merchant 1177,Convenience Store,Pahang,2022-04-19
+M01178,Groceries Merchant 1178,Groceries,Johor,2024-08-23
+M01179,Food Merchant 1179,Food & Beverage,Selangor,2022-10-04
+M01180,Food Merchant 1180,Food & Beverage,Penang,2025-08-18
+M01181,Retail Merchant 1181,Retail & Fashion,Melaka,2025-07-01
+M01182,Food Merchant 1182,Food & Beverage,Kuala Lumpur,2022-12-20
+M01183,Food Merchant 1183,Food & Beverage,Penang,2025-07-31
+M01184,Food Merchant 1184,Food & Beverage,Selangor,2024-01-16
+M01185,Food Merchant 1185,Food & Beverage,Selangor,2025-12-27
+M01186,Petrol Merchant 1186,Petrol,Selangor,2024-12-30
+M01187,Groceries Merchant 1187,Groceries,Sarawak,2022-02-21
+M01188,Telco Merchant 1188,Telco,Pahang,2022-11-01
+M01189,Food Merchant 1189,Food & Beverage,Selangor,2023-08-29
+M01190,Transport Merchant 1190,Transport & Parking,Kuala Lumpur,2022-11-14
+M01191,Groceries Merchant 1191,Groceries,Selangor,2022-07-18
+M01192,Groceries Merchant 1192,Groceries,Selangor,2026-01-07
+M01193,Online Merchant 1193,Online Marketplace,Perak,2025-07-27
+M01194,Telco Merchant 1194,Telco,Sarawak,2023-10-14
+M01195,Online Merchant 1195,Online Marketplace,Sabah,2022-11-19
+M01196,Food Merchant 1196,Food & Beverage,Johor,2022-09-30
+M01197,Food Merchant 1197,Food & Beverage,Perak,2025-10-05
+M01198,Transport Merchant 1198,Transport & Parking,Selangor,2023-05-13
+M01199,Food Merchant 1199,Food & Beverage,Selangor,2022-01-19
+M01200,Retail Merchant 1200,Retail & Fashion,Melaka,2023-08-20
+M01201,Convenience Merchant 1201,Convenience Store,Kedah,2023-11-13
+M01202,Convenience Merchant 1202,Convenience Store,Melaka,2024-07-23
+M01203,Petrol Merchant 1203,Petrol,Negeri Sembilan,2023-05-24
+M01204,Retail Merchant 1204,Retail & Fashion,Sabah,2025-10-16
+M01205,Food Merchant 1205,Food & Beverage,Melaka,2024-08-23
+M01206,Food Merchant 1206,Food & Beverage,Johor,2026-01-19
+M01207,Transport Merchant 1207,Transport & Parking,Selangor,2023-07-05
+M01208,Convenience Merchant 1208,Convenience Store,Selangor,2024-09-04
+M01209,Food Merchant 1209,Food & Beverage,Selangor,2023-07-03
+M01210,Groceries Merchant 1210,Groceries,Selangor,2024-11-15
+M01211,Retail Merchant 1211,Retail & Fashion,Kuala Lumpur,2025-01-23
+M01212,Petrol Merchant 1212,Petrol,Sarawak,2023-04-28
+M01213,Convenience Merchant 1213,Convenience Store,Kedah,2025-11-07
+M01214,Groceries Merchant 1214,Groceries,Perak,2025-07-09
+M01215,Food Merchant 1215,Food & Beverage,Selangor,2025-09-03
+M01216,Convenience Merchant 1216,Convenience Store,Sarawak,2022-11-23
+M01217,Groceries Merchant 1217,Groceries,Kuala Lumpur,2024-12-12
+M01218,Convenience Merchant 1218,Convenience Store,Selangor,2022-06-09
+M01219,Retail Merchant 1219,Retail & Fashion,Kuala Lumpur,2022-06-08
+M01220,Food Merchant 1220,Food & Beverage,Kuala Lumpur,2025-12-30
+M01221,Food Merchant 1221,Food & Beverage,Kuala Lumpur,2022-08-18
+M01222,Food Merchant 1222,Food & Beverage,Kelantan,2025-07-20
+M01223,Online Merchant 1223,Online Marketplace,Kedah,2023-10-09
+M01224,Transport Merchant 1224,Transport & Parking,Sarawak,2023-04-01
+M01225,Food Merchant 1225,Food & Beverage,Selangor,2022-04-21
+M01226,Online Merchant 1226,Online Marketplace,Kelantan,2024-10-09
+M01227,Convenience Merchant 1227,Convenience Store,Sabah,2024-12-17
+M01228,Convenience Merchant 1228,Convenience Store,Selangor,2023-12-02
+M01229,Entertainment Merchant 1229,Entertainment,Sabah,2025-04-29
+M01230,Food Merchant 1230,Food & Beverage,Penang,2023-04-30
+M01231,Food Merchant 1231,Food & Beverage,Johor,2024-04-07
+M01232,Transport Merchant 1232,Transport & Parking,Selangor,2023-03-07
+M01233,Food Merchant 1233,Food & Beverage,Penang,2024-05-23
+M01234,Retail Merchant 1234,Retail & Fashion,Selangor,2022-07-24
+M01235,Food Merchant 1235,Food & Beverage,Selangor,2023-12-16
+M01236,Food Merchant 1236,Food & Beverage,Selangor,2024-04-03
+M01237,Food Merchant 1237,Food & Beverage,Terengganu,2024-04-14
+M01238,Groceries Merchant 1238,Groceries,Kuala Lumpur,2023-11-01
+M01239,Food Merchant 1239,Food & Beverage,Kuala Lumpur,2024-08-23
+M01240,Food Merchant 1240,Food & Beverage,Kuala Lumpur,2024-02-08
+M01241,Online Merchant 1241,Online Marketplace,Negeri Sembilan,2023-03-01
+M01242,Groceries Merchant 1242,Groceries,Perak,2022-11-20
+M01243,Groceries Merchant 1243,Groceries,Negeri Sembilan,2024-08-29
+M01244,Food Merchant 1244,Food & Beverage,Kuala Lumpur,2025-11-08
+M01245,Groceries Merchant 1245,Groceries,Selangor,2025-02-03
+M01246,Food Merchant 1246,Food & Beverage,Perak,2024-08-15
+M01247,Transport Merchant 1247,Transport & Parking,Kuala Lumpur,2025-10-14
+M01248,Food Merchant 1248,Food & Beverage,Kedah,2025-09-11
+M01249,Online Merchant 1249,Online Marketplace,Pahang,2024-01-30
+M01250,Entertainment Merchant 1250,Entertainment,Johor,2022-06-13
+M01251,Food Merchant 1251,Food & Beverage,Terengganu,2024-08-09
+M01252,Food Merchant 1252,Food & Beverage,Perak,2024-07-23
+M01253,Food Merchant 1253,Food & Beverage,Kuala Lumpur,2023-02-21
+M01254,Transport Merchant 1254,Transport & Parking,Penang,2025-06-28
+M01255,Food Merchant 1255,Food & Beverage,Selangor,2025-07-28
+M01256,Online Merchant 1256,Online Marketplace,Kedah,2023-05-12
+M01257,Retail Merchant 1257,Retail & Fashion,Selangor,2023-12-17
+M01258,Petrol Merchant 1258,Petrol,Kuala Lumpur,2022-10-20
+M01259,Convenience Merchant 1259,Convenience Store,Perak,2022-09-25
+M01260,Telco Merchant 1260,Telco,Selangor,2023-02-02
+M01261,Food Merchant 1261,Food & Beverage,Selangor,2023-07-03
+M01262,Groceries Merchant 1262,Groceries,Sarawak,2023-02-14
+M01263,Groceries Merchant 1263,Groceries,Selangor,2022-08-16
+M01264,Utilities Merchant 1264,Utilities,Johor,2023-11-02
+M01265,Transport Merchant 1265,Transport & Parking,Kuala Lumpur,2024-07-24
+M01266,Petrol Merchant 1266,Petrol,Kuala Lumpur,2023-05-04
+M01267,Food Merchant 1267,Food & Beverage,Selangor,2024-03-11
+M01268,Telco Merchant 1268,Telco,Kedah,2023-02-11
+M01269,Convenience Merchant 1269,Convenience Store,Terengganu,2024-11-21
+M01270,Convenience Merchant 1270,Convenience Store,Selangor,2024-08-30
+M01271,Telco Merchant 1271,Telco,Terengganu,2025-12-11
+M01272,Groceries Merchant 1272,Groceries,Perak,2022-03-21
+M01273,Groceries Merchant 1273,Groceries,Sabah,2025-07-03
+M01274,Transport Merchant 1274,Transport & Parking,Sarawak,2023-05-26
+M01275,Food Merchant 1275,Food & Beverage,Sarawak,2022-04-10
+M01276,Groceries Merchant 1276,Groceries,Kelantan,2024-10-31
+M01277,Food Merchant 1277,Food & Beverage,Penang,2022-09-15
+M01278,Food Merchant 1278,Food & Beverage,Penang,2022-09-21
+M01279,Online Merchant 1279,Online Marketplace,Kuala Lumpur,2026-01-09
+M01280,Transport Merchant 1280,Transport & Parking,Selangor,2022-11-28
+M01281,Groceries Merchant 1281,Groceries,Sabah,2024-03-31
+M01282,Groceries Merchant 1282,Groceries,Selangor,2022-10-28
+M01283,Groceries Merchant 1283,Groceries,Kuala Lumpur,2022-07-05
+M01284,Transport Merchant 1284,Transport & Parking,Selangor,2022-01-02
+M01285,Entertainment Merchant 1285,Entertainment,Selangor,2022-01-25
+M01286,Entertainment Merchant 1286,Entertainment,Sabah,2023-12-12
+M01287,Groceries Merchant 1287,Groceries,Sabah,2023-10-14
+M01288,Groceries Merchant 1288,Groceries,Johor,2022-02-28
+M01289,Convenience Merchant 1289,Convenience Store,Selangor,2023-06-09
+M01290,Convenience Merchant 1290,Convenience Store,Johor,2023-02-14
+M01291,Convenience Merchant 1291,Convenience Store,Kuala Lumpur,2024-05-06
+M01292,Transport Merchant 1292,Transport & Parking,Sarawak,2026-02-01
+M01293,Convenience Merchant 1293,Convenience Store,Perak,2024-11-03
+M01294,Groceries Merchant 1294,Groceries,Penang,2025-10-09
+M01295,Groceries Merchant 1295,Groceries,Penang,2022-10-16
+M01296,Groceries Merchant 1296,Groceries,Terengganu,2022-11-19
+M01297,Food Merchant 1297,Food & Beverage,Kedah,2025-01-31
+M01298,Food Merchant 1298,Food & Beverage,Penang,2023-04-11
+M01299,Retail Merchant 1299,Retail & Fashion,Johor,2025-06-27
+M01300,Groceries Merchant 1300,Groceries,Selangor,2023-11-27
+M01301,Food Merchant 1301,Food & Beverage,Melaka,2022-10-29
+M01302,Convenience Merchant 1302,Convenience Store,Kuala Lumpur,2025-06-20
+M01303,Retail Merchant 1303,Retail & Fashion,Kuala Lumpur,2024-04-05
+M01304,Food Merchant 1304,Food & Beverage,Labuan,2025-04-18
+M01305,Petrol Merchant 1305,Petrol,Sarawak,2023-11-10
+M01306,Entertainment Merchant 1306,Entertainment,Selangor,2022-07-09
+M01307,Transport Merchant 1307,Transport & Parking,Selangor,2024-10-18
+M01308,Transport Merchant 1308,Transport & Parking,Selangor,2022-07-06
+M01309,Food Merchant 1309,Food & Beverage,Perak,2024-09-21
+M01310,Utilities Merchant 1310,Utilities,Selangor,2023-09-18
+M01311,Groceries Merchant 1311,Groceries,Melaka,2025-04-02
+M01312,Entertainment Merchant 1312,Entertainment,Melaka,2025-07-29
+M01313,Transport Merchant 1313,Transport & Parking,Penang,2023-09-04
+M01314,Food Merchant 1314,Food & Beverage,Perak,2025-08-16
+M01315,Food Merchant 1315,Food & Beverage,Kuala Lumpur,2022-06-16
+M01316,Retail Merchant 1316,Retail & Fashion,Selangor,2022-06-11
+M01317,Convenience Merchant 1317,Convenience Store,Sarawak,2026-01-30
+M01318,Food Merchant 1318,Food & Beverage,Selangor,2024-05-11
+M01319,Retail Merchant 1319,Retail & Fashion,Selangor,2023-11-08
+M01320,Online Merchant 1320,Online Marketplace,Kuala Lumpur,2022-08-22
+M01321,Convenience Merchant 1321,Convenience Store,Selangor,2023-03-10
+M01322,Convenience Merchant 1322,Convenience Store,Johor,2024-10-26
+M01323,Food Merchant 1323,Food & Beverage,Sarawak,2025-05-17
+M01324,Petrol Merchant 1324,Petrol,Kedah,2025-10-06
+M01325,Groceries Merchant 1325,Groceries,Perak,2023-09-04
+M01326,Online Merchant 1326,Online Marketplace,Pahang,2023-11-14
+M01327,Groceries Merchant 1327,Groceries,Johor,2022-09-02
+M01328,Convenience Merchant 1328,Convenience Store,Pahang,2022-05-05
+M01329,Food Merchant 1329,Food & Beverage,Penang,2023-10-19
+M01330,Food Merchant 1330,Food & Beverage,Kuala Lumpur,2024-05-18
+M01331,Petrol Merchant 1331,Petrol,Melaka,2022-06-06
+M01332,Convenience Merchant 1332,Convenience Store,Kuala Lumpur,2023-09-05
+M01333,Convenience Merchant 1333,Convenience Store,Selangor,2024-08-20
+M01334,Utilities Merchant 1334,Utilities,Kuala Lumpur,2025-05-01
+M01335,Utilities Merchant 1335,Utilities,Johor,2025-11-08
+M01336,Online Merchant 1336,Online Marketplace,Kuala Lumpur,2023-05-26
+M01337,Food Merchant 1337,Food & Beverage,Penang,2023-08-11
+M01338,Transport Merchant 1338,Transport & Parking,Pahang,2025-08-05
+M01339,Online Merchant 1339,Online Marketplace,Kuala Lumpur,2024-11-05
+M01340,Groceries Merchant 1340,Groceries,Penang,2023-02-15
+M01341,Food Merchant 1341,Food & Beverage,Kuala Lumpur,2024-10-24
+M01342,Petrol Merchant 1342,Petrol,Kelantan,2022-08-25
+M01343,Convenience Merchant 1343,Convenience Store,Selangor,2023-11-05
+M01344,Convenience Merchant 1344,Convenience Store,Selangor,2023-04-05
+M01345,Telco Merchant 1345,Telco,Penang,2026-01-28
+M01346,Transport Merchant 1346,Transport & Parking,Sabah,2022-02-22
+M01347,Groceries Merchant 1347,Groceries,Kedah,2025-07-09
+M01348,Groceries Merchant 1348,Groceries,Perak,2023-02-26
+M01349,Groceries Merchant 1349,Groceries,Kedah,2022-02-24
+M01350,Food Merchant 1350,Food & Beverage,Johor,2024-09-17
+M01351,Petrol Merchant 1351,Petrol,Selangor,2024-10-14
+M01352,Petrol Merchant 1352,Petrol,Selangor,2022-08-02
+M01353,Food Merchant 1353,Food & Beverage,Selangor,2022-02-27
+M01354,Groceries Merchant 1354,Groceries,Kuala Lumpur,2022-06-17
+M01355,Online Merchant 1355,Online Marketplace,Penang,2023-09-06
+M01356,Food Merchant 1356,Food & Beverage,Kuala Lumpur,2022-07-18
+M01357,Convenience Merchant 1357,Convenience Store,Perak,2024-11-20
+M01358,Convenience Merchant 1358,Convenience Store,Johor,2022-04-27
+M01359,Retail Merchant 1359,Retail & Fashion,Sabah,2025-03-29
+M01360,Food Merchant 1360,Food & Beverage,Sabah,2025-08-04
+M01361,Transport Merchant 1361,Transport & Parking,Kuala Lumpur,2024-12-11
+M01362,Groceries Merchant 1362,Groceries,Kuala Lumpur,2025-11-17
+M01363,Transport Merchant 1363,Transport & Parking,Perak,2025-11-09
+M01364,Food Merchant 1364,Food & Beverage,Perak,2022-03-11
+M01365,Convenience Merchant 1365,Convenience Store,Kuala Lumpur,2023-05-28
+M01366,Convenience Merchant 1366,Convenience Store,Kuala Lumpur,2025-02-14
+M01367,Food Merchant 1367,Food & Beverage,Sarawak,2023-05-25
+M01368,Food Merchant 1368,Food & Beverage,Sabah,2025-01-10
+M01369,Food Merchant 1369,Food & Beverage,Selangor,2025-03-07
+M01370,Groceries Merchant 1370,Groceries,Johor,2026-02-04
+M01371,Food Merchant 1371,Food & Beverage,Negeri Sembilan,2023-05-10
+M01372,Utilities Merchant 1372,Utilities,Selangor,2023-06-06
+M01373,Groceries Merchant 1373,Groceries,Pahang,2022-02-06
+M01374,Petrol Merchant 1374,Petrol,Selangor,2023-03-05
+M01375,Telco Merchant 1375,Telco,Penang,2023-02-25
+M01376,Food Merchant 1376,Food & Beverage,Johor,2023-11-11
+M01377,Transport Merchant 1377,Transport & Parking,Selangor,2023-09-24
+M01378,Online Merchant 1378,Online Marketplace,Negeri Sembilan,2025-07-08
+M01379,Transport Merchant 1379,Transport & Parking,Johor,2025-03-06
+M01380,Groceries Merchant 1380,Groceries,Terengganu,2024-12-28
+M01381,Groceries Merchant 1381,Groceries,Kuala Lumpur,2022-01-08
+M01382,Food Merchant 1382,Food & Beverage,Pahang,2023-12-09
+M01383,Convenience Merchant 1383,Convenience Store,Melaka,2024-12-30
+M01384,Telco Merchant 1384,Telco,Perak,2023-01-02
+M01385,Utilities Merchant 1385,Utilities,Selangor,2023-09-30
+M01386,Food Merchant 1386,Food & Beverage,Sarawak,2024-12-26
+M01387,Retail Merchant 1387,Retail & Fashion,Penang,2025-04-06
+M01388,Groceries Merchant 1388,Groceries,Melaka,2025-07-05
+M01389,Entertainment Merchant 1389,Entertainment,Johor,2023-10-07
+M01390,Food Merchant 1390,Food & Beverage,Kuala Lumpur,2023-08-23
+M01391,Entertainment Merchant 1391,Entertainment,Selangor,2023-07-29
+M01392,Petrol Merchant 1392,Petrol,Sarawak,2024-09-29
+M01393,Food Merchant 1393,Food & Beverage,Terengganu,2023-09-22
+M01394,Food Merchant 1394,Food & Beverage,Selangor,2023-08-24
+M01395,Petrol Merchant 1395,Petrol,Sarawak,2022-09-10
+M01396,Food Merchant 1396,Food & Beverage,Melaka,2023-12-19
+M01397,Convenience Merchant 1397,Convenience Store,Selangor,2022-12-22
+M01398,Entertainment Merchant 1398,Entertainment,Selangor,2024-02-27
+M01399,Convenience Merchant 1399,Convenience Store,Sarawak,2025-08-25
+M01400,Groceries Merchant 1400,Groceries,Sabah,2025-03-09
+M01401,Groceries Merchant 1401,Groceries,Selangor,2023-12-19
+M01402,Food Merchant 1402,Food & Beverage,Kelantan,2026-01-06
+M01403,Utilities Merchant 1403,Utilities,Penang,2026-01-10
+M01404,Groceries Merchant 1404,Groceries,Negeri Sembilan,2023-10-29
+M01405,Food Merchant 1405,Food & Beverage,Pahang,2025-02-19
+M01406,Food Merchant 1406,Food & Beverage,Kelantan,2023-05-29
+M01407,Utilities Merchant 1407,Utilities,Penang,2025-08-10
+M01408,Food Merchant 1408,Food & Beverage,Kuala Lumpur,2023-07-15
+M01409,Online Merchant 1409,Online Marketplace,Penang,2023-01-23
+M01410,Retail Merchant 1410,Retail & Fashion,Selangor,2022-07-20
+M01411,Petrol Merchant 1411,Petrol,Sabah,2025-06-17
+M01412,Telco Merchant 1412,Telco,Selangor,2023-03-22
+M01413,Online Merchant 1413,Online Marketplace,Penang,2025-05-04
+M01414,Utilities Merchant 1414,Utilities,Selangor,2022-05-10
+M01415,Food Merchant 1415,Food & Beverage,Kuala Lumpur,2024-01-22
+M01416,Petrol Merchant 1416,Petrol,Kuala Lumpur,2023-10-04
+M01417,Convenience Merchant 1417,Convenience Store,Perak,2023-10-21
+M01418,Convenience Merchant 1418,Convenience Store,Kedah,2022-09-09
+M01419,Online Merchant 1419,Online Marketplace,Selangor,2022-04-21
+M01420,Telco Merchant 1420,Telco,Pahang,2023-06-04
+M01421,Retail Merchant 1421,Retail & Fashion,Pahang,2023-12-07
+M01422,Convenience Merchant 1422,Convenience Store,Kuala Lumpur,2025-04-05
+M01423,Convenience Merchant 1423,Convenience Store,Sabah,2023-11-25
+M01424,Groceries Merchant 1424,Groceries,Johor,2023-01-04
+M01425,Groceries Merchant 1425,Groceries,Selangor,2023-01-29
+M01426,Groceries Merchant 1426,Groceries,Penang,2024-07-06
+M01427,Food Merchant 1427,Food & Beverage,Selangor,2023-10-16
+M01428,Food Merchant 1428,Food & Beverage,Pahang,2025-09-13
+M01429,Petrol Merchant 1429,Petrol,Melaka,2023-10-22
+M01430,Groceries Merchant 1430,Groceries,Kelantan,2024-04-30
+M01431,Entertainment Merchant 1431,Entertainment,Perak,2022-04-06
+M01432,Transport Merchant 1432,Transport & Parking,Perak,2022-10-18
+M01433,Food Merchant 1433,Food & Beverage,Perlis,2025-06-29
+M01434,Food Merchant 1434,Food & Beverage,Kuala Lumpur,2023-06-02
+M01435,Food Merchant 1435,Food & Beverage,Selangor,2023-09-24
+M01436,Telco Merchant 1436,Telco,Perak,2024-06-04
+M01437,Food Merchant 1437,Food & Beverage,Kuala Lumpur,2022-03-28
+M01438,Convenience Merchant 1438,Convenience Store,Kuala Lumpur,2024-01-30
+M01439,Entertainment Merchant 1439,Entertainment,Selangor,2023-06-04
+M01440,Telco Merchant 1440,Telco,Perak,2022-08-11
+M01441,Food Merchant 1441,Food & Beverage,Kuala Lumpur,2023-09-20
+M01442,Food Merchant 1442,Food & Beverage,Selangor,2023-11-02
+M01443,Food Merchant 1443,Food & Beverage,Selangor,2022-10-07
+M01444,Food Merchant 1444,Food & Beverage,Johor,2024-03-25
+M01445,Food Merchant 1445,Food & Beverage,Pahang,2025-01-24
+M01446,Convenience Merchant 1446,Convenience Store,Kuala Lumpur,2023-02-05
+M01447,Entertainment Merchant 1447,Entertainment,Sabah,2025-12-20
+M01448,Convenience Merchant 1448,Convenience Store,Kedah,2024-07-07
+M01449,Transport Merchant 1449,Transport & Parking,Kuala Lumpur,2025-03-05
+M01450,Food Merchant 1450,Food & Beverage,Kelantan,2022-04-16
+M01451,Petrol Merchant 1451,Petrol,Sarawak,2025-02-25
+M01452,Transport Merchant 1452,Transport & Parking,Perak,2023-05-20
+M01453,Online Merchant 1453,Online Marketplace,Selangor,2024-12-01
+M01454,Utilities Merchant 1454,Utilities,Selangor,2025-04-21
+M01455,Groceries Merchant 1455,Groceries,Putrajaya,2023-01-11
+M01456,Food Merchant 1456,Food & Beverage,Kedah,2023-01-24
+M01457,Food Merchant 1457,Food & Beverage,Melaka,2022-03-31
+M01458,Groceries Merchant 1458,Groceries,Negeri Sembilan,2024-06-26
+M01459,Utilities Merchant 1459,Utilities,Selangor,2025-03-07
+M01460,Groceries Merchant 1460,Groceries,Kedah,2023-09-08
+M01461,Petrol Merchant 1461,Petrol,Johor,2022-08-30
+M01462,Convenience Merchant 1462,Convenience Store,Kedah,2023-04-20
+M01463,Food Merchant 1463,Food & Beverage,Selangor,2023-08-28
+M01464,Groceries Merchant 1464,Groceries,Kuala Lumpur,2025-10-06
+M01465,Transport Merchant 1465,Transport & Parking,Sarawak,2022-07-06
+M01466,Retail Merchant 1466,Retail & Fashion,Kedah,2023-05-30
+M01467,Groceries Merchant 1467,Groceries,Perak,2024-08-15
+M01468,Food Merchant 1468,Food & Beverage,Kuala Lumpur,2022-12-22
+M01469,Retail Merchant 1469,Retail & Fashion,Kuala Lumpur,2025-08-20
+M01470,Food Merchant 1470,Food & Beverage,Terengganu,2025-09-25
+M01471,Entertainment Merchant 1471,Entertainment,Johor,2023-07-25
+M01472,Food Merchant 1472,Food & Beverage,Johor,2025-01-23
+M01473,Food Merchant 1473,Food & Beverage,Penang,2025-02-07
+M01474,Convenience Merchant 1474,Convenience Store,Johor,2024-10-19
+M01475,Convenience Merchant 1475,Convenience Store,Penang,2022-10-07
+M01476,Convenience Merchant 1476,Convenience Store,Johor,2022-03-16
+M01477,Groceries Merchant 1477,Groceries,Kelantan,2023-06-05
+M01478,Telco Merchant 1478,Telco,Negeri Sembilan,2022-07-16
+M01479,Convenience Merchant 1479,Convenience Store,Melaka,2023-03-15
+M01480,Convenience Merchant 1480,Convenience Store,Perak,2024-08-15
+M01481,Groceries Merchant 1481,Groceries,Johor,2024-06-02
+M01482,Food Merchant 1482,Food & Beverage,Sarawak,2022-11-11
+M01483,Transport Merchant 1483,Transport & Parking,Kelantan,2022-01-27
+M01484,Food Merchant 1484,Food & Beverage,Perak,2022-12-05
+M01485,Transport Merchant 1485,Transport & Parking,Sarawak,2023-11-14
+M01486,Food Merchant 1486,Food & Beverage,Sarawak,2025-03-14
+M01487,Telco Merchant 1487,Telco,Sabah,2023-07-02
+M01488,Convenience Merchant 1488,Convenience Store,Sarawak,2023-03-05
+M01489,Online Merchant 1489,Online Marketplace,Selangor,2024-04-07
+M01490,Convenience Merchant 1490,Convenience Store,Penang,2022-04-18
+M01491,Food Merchant 1491,Food & Beverage,Perak,2022-12-05
+M01492,Petrol Merchant 1492,Petrol,Selangor,2022-02-24
+M01493,Transport Merchant 1493,Transport & Parking,Pahang,2024-02-28
+M01494,Petrol Merchant 1494,Petrol,Perak,2023-10-27
+M01495,Groceries Merchant 1495,Groceries,Selangor,2024-05-23
+M01496,Transport Merchant 1496,Transport & Parking,Kelantan,2024-07-14
+M01497,Online Merchant 1497,Online Marketplace,Sarawak,2023-08-16
+M01498,Transport Merchant 1498,Transport & Parking,Kedah,2025-07-27
+M01499,Groceries Merchant 1499,Groceries,Johor,2025-10-09
+M01500,Transport Merchant 1500,Transport & Parking,Pahang,2022-06-16
+M01501,Retail Merchant 1501,Retail & Fashion,Johor,2025-10-12
+M01502,Utilities Merchant 1502,Utilities,Perak,2022-10-23
+M01503,Groceries Merchant 1503,Groceries,Selangor,2023-01-08
+M01504,Groceries Merchant 1504,Groceries,Sabah,2024-03-05
+M01505,Petrol Merchant 1505,Petrol,Sarawak,2022-02-14
+M01506,Convenience Merchant 1506,Convenience Store,Perak,2023-07-01
+M01507,Retail Merchant 1507,Retail & Fashion,Penang,2022-10-19
+M01508,Convenience Merchant 1508,Convenience Store,Kelantan,2023-12-25
+M01509,Food Merchant 1509,Food & Beverage,Sabah,2025-05-07
+M01510,Retail Merchant 1510,Retail & Fashion,Kuala Lumpur,2025-10-18
+M01511,Food Merchant 1511,Food & Beverage,Terengganu,2022-11-15
+M01512,Food Merchant 1512,Food & Beverage,Sarawak,2024-03-28
+M01513,Transport Merchant 1513,Transport & Parking,Perlis,2023-12-13
+M01514,Retail Merchant 1514,Retail & Fashion,Terengganu,2023-09-15
+M01515,Online Merchant 1515,Online Marketplace,Negeri Sembilan,2024-08-07
+M01516,Food Merchant 1516,Food & Beverage,Kedah,2026-01-24
+M01517,Food Merchant 1517,Food & Beverage,Perak,2023-08-31
+M01518,Utilities Merchant 1518,Utilities,Selangor,2022-04-08
+M01519,Food Merchant 1519,Food & Beverage,Penang,2025-10-05
+M01520,Food Merchant 1520,Food & Beverage,Kedah,2025-10-30
+M01521,Food Merchant 1521,Food & Beverage,Penang,2023-04-29
+M01522,Convenience Merchant 1522,Convenience Store,Pahang,2024-01-23
+M01523,Online Merchant 1523,Online Marketplace,Selangor,2025-07-17
+M01524,Retail Merchant 1524,Retail & Fashion,Johor,2024-01-26
+M01525,Retail Merchant 1525,Retail & Fashion,Penang,2023-12-23
+M01526,Food Merchant 1526,Food & Beverage,Johor,2025-10-14
+M01527,Groceries Merchant 1527,Groceries,Selangor,2025-05-28
+M01528,Convenience Merchant 1528,Convenience Store,Selangor,2024-01-31
+M01529,Food Merchant 1529,Food & Beverage,Kelantan,2022-08-31
+M01530,Food Merchant 1530,Food & Beverage,Penang,2023-10-20
+M01531,Groceries Merchant 1531,Groceries,Selangor,2024-10-11
+M01532,Food Merchant 1532,Food & Beverage,Selangor,2023-02-13
+M01533,Convenience Merchant 1533,Convenience Store,Johor,2024-03-16
+M01534,Retail Merchant 1534,Retail & Fashion,Selangor,2024-09-15
+M01535,Food Merchant 1535,Food & Beverage,Sarawak,2022-05-08
+M01536,Convenience Merchant 1536,Convenience Store,Kedah,2024-05-04
+M01537,Petrol Merchant 1537,Petrol,Kuala Lumpur,2025-01-11
+M01538,Retail Merchant 1538,Retail & Fashion,Perak,2022-11-18
+M01539,Petrol Merchant 1539,Petrol,Selangor,2024-04-02
+M01540,Groceries Merchant 1540,Groceries,Kuala Lumpur,2024-11-30
+M01541,Petrol Merchant 1541,Petrol,Negeri Sembilan,2022-03-08
+M01542,Food Merchant 1542,Food & Beverage,Penang,2024-08-24
+M01543,Groceries Merchant 1543,Groceries,Negeri Sembilan,2023-01-25
+M01544,Food Merchant 1544,Food & Beverage,Kuala Lumpur,2023-08-20
+M01545,Convenience Merchant 1545,Convenience Store,Kuala Lumpur,2024-08-30
+M01546,Groceries Merchant 1546,Groceries,Johor,2022-01-07
+M01547,Food Merchant 1547,Food & Beverage,Johor,2022-01-26
+M01548,Retail Merchant 1548,Retail & Fashion,Labuan,2023-11-01
+M01549,Groceries Merchant 1549,Groceries,Selangor,2025-11-25
+M01550,Food Merchant 1550,Food & Beverage,Pahang,2022-01-10
+M01551,Food Merchant 1551,Food & Beverage,Pahang,2025-03-29
+M01552,Groceries Merchant 1552,Groceries,Perak,2022-04-23
+M01553,Groceries Merchant 1553,Groceries,Kuala Lumpur,2024-01-04
+M01554,Groceries Merchant 1554,Groceries,Penang,2023-10-08
+M01555,Food Merchant 1555,Food & Beverage,Kuala Lumpur,2023-12-04
+M01556,Retail Merchant 1556,Retail & Fashion,Kedah,2022-05-03
+M01557,Entertainment Merchant 1557,Entertainment,Penang,2025-02-04
+M01558,Convenience Merchant 1558,Convenience Store,Melaka,2023-02-18
+M01559,Transport Merchant 1559,Transport & Parking,Perak,2025-03-02
+M01560,Online Merchant 1560,Online Marketplace,Penang,2024-09-10
+M01561,Telco Merchant 1561,Telco,Sarawak,2024-04-06
+M01562,Transport Merchant 1562,Transport & Parking,Penang,2023-04-08
+M01563,Online Merchant 1563,Online Marketplace,Negeri Sembilan,2024-09-05
+M01564,Entertainment Merchant 1564,Entertainment,Selangor,2026-02-05
+M01565,Petrol Merchant 1565,Petrol,Terengganu,2025-10-16
+M01566,Convenience Merchant 1566,Convenience Store,Kelantan,2025-10-06
+M01567,Food Merchant 1567,Food & Beverage,Pahang,2022-11-26
+M01568,Food Merchant 1568,Food & Beverage,Penang,2024-05-27
+M01569,Convenience Merchant 1569,Convenience Store,Kelantan,2023-08-20
+M01570,Convenience Merchant 1570,Convenience Store,Kuala Lumpur,2025-12-21
+M01571,Groceries Merchant 1571,Groceries,Kedah,2025-11-26
+M01572,Convenience Merchant 1572,Convenience Store,Selangor,2025-07-26
+M01573,Convenience Merchant 1573,Convenience Store,Kuala Lumpur,2022-09-02
+M01574,Petrol Merchant 1574,Petrol,Johor,2023-04-24
+M01575,Food Merchant 1575,Food & Beverage,Kuala Lumpur,2024-12-02
+M01576,Food Merchant 1576,Food & Beverage,Johor,2025-01-29
+M01577,Petrol Merchant 1577,Petrol,Kelantan,2023-06-10
+M01578,Online Merchant 1578,Online Marketplace,Kuala Lumpur,2022-07-25
+M01579,Telco Merchant 1579,Telco,Sarawak,2022-07-25
+M01580,Online Merchant 1580,Online Marketplace,Selangor,2024-10-23
+M01581,Online Merchant 1581,Online Marketplace,Kedah,2023-11-13
+M01582,Groceries Merchant 1582,Groceries,Kedah,2024-01-07
+M01583,Groceries Merchant 1583,Groceries,Johor,2025-05-08
+M01584,Food Merchant 1584,Food & Beverage,Sarawak,2022-01-26
+M01585,Transport Merchant 1585,Transport & Parking,Negeri Sembilan,2025-02-05
+M01586,Entertainment Merchant 1586,Entertainment,Kedah,2023-02-16
+M01587,Groceries Merchant 1587,Groceries,Johor,2025-10-28
+M01588,Convenience Merchant 1588,Convenience Store,Penang,2025-12-04
+M01589,Food Merchant 1589,Food & Beverage,Kedah,2024-01-24
+M01590,Food Merchant 1590,Food & Beverage,Kuala Lumpur,2023-04-19
+M01591,Food Merchant 1591,Food & Beverage,Kedah,2022-12-16
+M01592,Food Merchant 1592,Food & Beverage,Kuala Lumpur,2022-09-30
+M01593,Utilities Merchant 1593,Utilities,Kelantan,2026-02-07
+M01594,Groceries Merchant 1594,Groceries,Selangor,2022-10-09
+M01595,Petrol Merchant 1595,Petrol,Selangor,2023-11-01
+M01596,Retail Merchant 1596,Retail & Fashion,Labuan,2023-12-20
+M01597,Food Merchant 1597,Food & Beverage,Pahang,2024-10-15
+M01598,Food Merchant 1598,Food & Beverage,Pahang,2025-06-17
+M01599,Petrol Merchant 1599,Petrol,Terengganu,2024-04-16
+M01600,Food Merchant 1600,Food & Beverage,Johor,2025-02-11
+M01601,Entertainment Merchant 1601,Entertainment,Kuala Lumpur,2024-04-30
+M01602,Food Merchant 1602,Food & Beverage,Selangor,2023-10-18
+M01603,Retail Merchant 1603,Retail & Fashion,Penang,2022-08-25
+M01604,Petrol Merchant 1604,Petrol,Selangor,2022-11-10
+M01605,Food Merchant 1605,Food & Beverage,Melaka,2023-10-11
+M01606,Food Merchant 1606,Food & Beverage,Selangor,2022-03-11
+M01607,Utilities Merchant 1607,Utilities,Selangor,2023-04-20
+M01608,Food Merchant 1608,Food & Beverage,Kuala Lumpur,2023-11-25
+M01609,Groceries Merchant 1609,Groceries,Selangor,2023-12-10
+M01610,Groceries Merchant 1610,Groceries,Kuala Lumpur,2025-05-07
+M01611,Food Merchant 1611,Food & Beverage,Sabah,2025-12-22
+M01612,Petrol Merchant 1612,Petrol,Kuala Lumpur,2024-12-30
+M01613,Petrol Merchant 1613,Petrol,Perak,2022-04-30
+M01614,Groceries Merchant 1614,Groceries,Negeri Sembilan,2023-09-05
+M01615,Petrol Merchant 1615,Petrol,Perak,2024-12-30
+M01616,Food Merchant 1616,Food & Beverage,Sarawak,2024-06-11
+M01617,Food Merchant 1617,Food & Beverage,Johor,2023-11-18
+M01618,Transport Merchant 1618,Transport & Parking,Selangor,2023-10-17
+M01619,Telco Merchant 1619,Telco,Kuala Lumpur,2023-09-01
+M01620,Food Merchant 1620,Food & Beverage,Terengganu,2024-05-18
+M01621,Food Merchant 1621,Food & Beverage,Perak,2022-09-26
+M01622,Convenience Merchant 1622,Convenience Store,Kuala Lumpur,2024-02-16
+M01623,Petrol Merchant 1623,Petrol,Johor,2022-11-05
+M01624,Food Merchant 1624,Food & Beverage,Kelantan,2024-10-18
+M01625,Groceries Merchant 1625,Groceries,Sabah,2025-07-21
+M01626,Retail Merchant 1626,Retail & Fashion,Perak,2024-02-01
+M01627,Groceries Merchant 1627,Groceries,Negeri Sembilan,2023-08-05
+M01628,Food Merchant 1628,Food & Beverage,Sabah,2025-11-11
+M01629,Food Merchant 1629,Food & Beverage,Sabah,2024-09-16
+M01630,Groceries Merchant 1630,Groceries,Selangor,2023-10-05
+M01631,Convenience Merchant 1631,Convenience Store,Selangor,2022-02-13
+M01632,Online Merchant 1632,Online Marketplace,Terengganu,2022-01-24
+M01633,Transport Merchant 1633,Transport & Parking,Perak,2022-11-29
+M01634,Retail Merchant 1634,Retail & Fashion,Johor,2022-12-21
+M01635,Telco Merchant 1635,Telco,Perak,2024-12-18
+M01636,Groceries Merchant 1636,Groceries,Selangor,2024-01-21
+M01637,Groceries Merchant 1637,Groceries,Kelantan,2026-02-08
+M01638,Entertainment Merchant 1638,Entertainment,Selangor,2024-03-21
+M01639,Food Merchant 1639,Food & Beverage,Kelantan,2025-09-16
+M01640,Retail Merchant 1640,Retail & Fashion,Penang,2024-04-08
+M01641,Retail Merchant 1641,Retail & Fashion,Kuala Lumpur,2023-06-22
+M01642,Food Merchant 1642,Food & Beverage,Selangor,2024-12-07
+M01643,Convenience Merchant 1643,Convenience Store,Kelantan,2023-11-06
+M01644,Food Merchant 1644,Food & Beverage,Selangor,2023-02-16
+M01645,Food Merchant 1645,Food & Beverage,Selangor,2023-12-11
+M01646,Convenience Merchant 1646,Convenience Store,Kedah,2024-09-24
+M01647,Food Merchant 1647,Food & Beverage,Kuala Lumpur,2023-07-18
+M01648,Petrol Merchant 1648,Petrol,Johor,2024-11-22
+M01649,Entertainment Merchant 1649,Entertainment,Kuala Lumpur,2026-01-11
+M01650,Petrol Merchant 1650,Petrol,Pahang,2023-09-09
+M01651,Food Merchant 1651,Food & Beverage,Kuala Lumpur,2023-03-19
+M01652,Food Merchant 1652,Food & Beverage,Selangor,2023-08-27
+M01653,Food Merchant 1653,Food & Beverage,Kuala Lumpur,2025-06-11
+M01654,Food Merchant 1654,Food & Beverage,Selangor,2022-09-26
+M01655,Utilities Merchant 1655,Utilities,Kuala Lumpur,2025-12-31
+M01656,Groceries Merchant 1656,Groceries,Selangor,2023-09-13
+M01657,Food Merchant 1657,Food & Beverage,Selangor,2025-06-16
+M01658,Online Merchant 1658,Online Marketplace,Johor,2025-03-26
+M01659,Groceries Merchant 1659,Groceries,Pahang,2025-03-21
+M01660,Food Merchant 1660,Food & Beverage,Selangor,2025-09-25
+M01661,Food Merchant 1661,Food & Beverage,Selangor,2022-10-05
+M01662,Transport Merchant 1662,Transport & Parking,Negeri Sembilan,2024-06-09
+M01663,Petrol Merchant 1663,Petrol,Negeri Sembilan,2022-05-29
+M01664,Food Merchant 1664,Food & Beverage,Sabah,2023-03-26
+M01665,Entertainment Merchant 1665,Entertainment,Kuala Lumpur,2022-03-02
+M01666,Online Merchant 1666,Online Marketplace,Johor,2024-10-20
+M01667,Online Merchant 1667,Online Marketplace,Selangor,2024-06-30
+M01668,Food Merchant 1668,Food & Beverage,Selangor,2025-01-15
+M01669,Food Merchant 1669,Food & Beverage,Johor,2022-09-22
+M01670,Online Merchant 1670,Online Marketplace,Perak,2023-05-14
+M01671,Groceries Merchant 1671,Groceries,Kuala Lumpur,2024-10-11
+M01672,Transport Merchant 1672,Transport & Parking,Perak,2025-05-24
+M01673,Retail Merchant 1673,Retail & Fashion,Kuala Lumpur,2025-08-21
+M01674,Food Merchant 1674,Food & Beverage,Kuala Lumpur,2022-04-21
+M01675,Petrol Merchant 1675,Petrol,Kedah,2023-08-27
+M01676,Entertainment Merchant 1676,Entertainment,Pahang,2022-01-17
+M01677,Retail Merchant 1677,Retail & Fashion,Kuala Lumpur,2025-05-12
+M01678,Groceries Merchant 1678,Groceries,Perak,2022-07-04
+M01679,Online Merchant 1679,Online Marketplace,Kuala Lumpur,2025-05-18
+M01680,Convenience Merchant 1680,Convenience Store,Selangor,2022-08-23
+M01681,Retail Merchant 1681,Retail & Fashion,Sarawak,2022-01-24
+M01682,Petrol Merchant 1682,Petrol,Selangor,2025-08-11
+M01683,Retail Merchant 1683,Retail & Fashion,Johor,2023-10-21
+M01684,Food Merchant 1684,Food & Beverage,Penang,2023-09-30
+M01685,Food Merchant 1685,Food & Beverage,Selangor,2024-08-28
+M01686,Food Merchant 1686,Food & Beverage,Selangor,2023-02-17
+M01687,Convenience Merchant 1687,Convenience Store,Kuala Lumpur,2024-11-02
+M01688,Convenience Merchant 1688,Convenience Store,Terengganu,2023-10-06
+M01689,Transport Merchant 1689,Transport & Parking,Perak,2023-02-13
+M01690,Groceries Merchant 1690,Groceries,Johor,2023-08-16
+M01691,Petrol Merchant 1691,Petrol,Selangor,2022-01-10
+M01692,Entertainment Merchant 1692,Entertainment,Perak,2023-03-29
+M01693,Food Merchant 1693,Food & Beverage,Selangor,2024-06-06
+M01694,Retail Merchant 1694,Retail & Fashion,Penang,2022-07-26
+M01695,Retail Merchant 1695,Retail & Fashion,Sarawak,2022-06-27
+M01696,Convenience Merchant 1696,Convenience Store,Johor,2024-09-10
+M01697,Food Merchant 1697,Food & Beverage,Kuala Lumpur,2023-10-05
+M01698,Petrol Merchant 1698,Petrol,Selangor,2022-07-24
+M01699,Utilities Merchant 1699,Utilities,Selangor,2025-01-26
+M01700,Retail Merchant 1700,Retail & Fashion,Johor,2025-03-09
+M01701,Entertainment Merchant 1701,Entertainment,Pahang,2022-02-22
+M01702,Telco Merchant 1702,Telco,Kuala Lumpur,2022-10-30
+M01703,Groceries Merchant 1703,Groceries,Perak,2023-07-10
+M01704,Transport Merchant 1704,Transport & Parking,Sarawak,2025-01-02
+M01705,Convenience Merchant 1705,Convenience Store,Selangor,2022-04-22
+M01706,Telco Merchant 1706,Telco,Selangor,2025-04-23
+M01707,Food Merchant 1707,Food & Beverage,Kuala Lumpur,2023-04-25
+M01708,Groceries Merchant 1708,Groceries,Sabah,2022-07-07
+M01709,Online Merchant 1709,Online Marketplace,Johor,2025-07-19
+M01710,Food Merchant 1710,Food & Beverage,Sarawak,2022-05-11
+M01711,Petrol Merchant 1711,Petrol,Pahang,2022-07-14
+M01712,Groceries Merchant 1712,Groceries,Kedah,2025-11-25
+M01713,Telco Merchant 1713,Telco,Putrajaya,2024-02-19
+M01714,Online Merchant 1714,Online Marketplace,Kedah,2023-11-26
+M01715,Groceries Merchant 1715,Groceries,Pahang,2024-10-28
+M01716,Petrol Merchant 1716,Petrol,Kelantan,2024-08-03
+M01717,Groceries Merchant 1717,Groceries,Sarawak,2024-07-09
+M01718,Transport Merchant 1718,Transport & Parking,Kedah,2022-02-04
+M01719,Transport Merchant 1719,Transport & Parking,Melaka,2024-04-07
+M01720,Petrol Merchant 1720,Petrol,Johor,2023-02-23
+M01721,Food Merchant 1721,Food & Beverage,Sabah,2025-04-26
+M01722,Food Merchant 1722,Food & Beverage,Penang,2024-01-29
+M01723,Retail Merchant 1723,Retail & Fashion,Pahang,2022-07-05
+M01724,Convenience Merchant 1724,Convenience Store,Johor,2025-08-22
+M01725,Convenience Merchant 1725,Convenience Store,Kelantan,2023-03-03
+M01726,Food Merchant 1726,Food & Beverage,Kedah,2023-02-12
+M01727,Groceries Merchant 1727,Groceries,Terengganu,2025-11-05
+M01728,Online Merchant 1728,Online Marketplace,Kuala Lumpur,2025-03-08
+M01729,Food Merchant 1729,Food & Beverage,Sarawak,2025-07-13
+M01730,Groceries Merchant 1730,Groceries,Kedah,2024-09-20
+M01731,Utilities Merchant 1731,Utilities,Melaka,2025-09-27
+M01732,Food Merchant 1732,Food & Beverage,Negeri Sembilan,2022-06-22
+M01733,Retail Merchant 1733,Retail & Fashion,Perak,2024-06-18
+M01734,Food Merchant 1734,Food & Beverage,Perak,2023-03-17
+M01735,Online Merchant 1735,Online Marketplace,Selangor,2023-08-21
+M01736,Retail Merchant 1736,Retail & Fashion,Terengganu,2022-12-23
+M01737,Online Merchant 1737,Online Marketplace,Kuala Lumpur,2022-11-04
+M01738,Food Merchant 1738,Food & Beverage,Sarawak,2023-10-26
+M01739,Convenience Merchant 1739,Convenience Store,Kedah,2025-10-09
+M01740,Petrol Merchant 1740,Petrol,Johor,2024-08-11
+M01741,Food Merchant 1741,Food & Beverage,Selangor,2023-06-09
+M01742,Food Merchant 1742,Food & Beverage,Selangor,2023-10-13
+M01743,Food Merchant 1743,Food & Beverage,Pahang,2024-03-05
+M01744,Utilities Merchant 1744,Utilities,Penang,2023-01-02
+M01745,Retail Merchant 1745,Retail & Fashion,Selangor,2024-02-21
+M01746,Transport Merchant 1746,Transport & Parking,Sarawak,2024-11-09
+M01747,Retail Merchant 1747,Retail & Fashion,Kuala Lumpur,2022-12-31
+M01748,Convenience Merchant 1748,Convenience Store,Pahang,2024-05-26
+M01749,Convenience Merchant 1749,Convenience Store,Kuala Lumpur,2024-11-28
+M01750,Groceries Merchant 1750,Groceries,Selangor,2024-02-18
+M01751,Transport Merchant 1751,Transport & Parking,Selangor,2023-03-14
+M01752,Food Merchant 1752,Food & Beverage,Penang,2024-04-11
+M01753,Online Merchant 1753,Online Marketplace,Johor,2025-04-04
+M01754,Petrol Merchant 1754,Petrol,Sarawak,2022-11-29
+M01755,Groceries Merchant 1755,Groceries,Johor,2024-05-12
+M01756,Transport Merchant 1756,Transport & Parking,Kuala Lumpur,2024-10-17
+M01757,Food Merchant 1757,Food & Beverage,Kuala Lumpur,2023-04-28
+M01758,Telco Merchant 1758,Telco,Kuala Lumpur,2023-08-05
+M01759,Entertainment Merchant 1759,Entertainment,Melaka,2025-08-26
+M01760,Entertainment Merchant 1760,Entertainment,Selangor,2023-06-30
+M01761,Groceries Merchant 1761,Groceries,Putrajaya,2024-06-16
+M01762,Food Merchant 1762,Food & Beverage,Kuala Lumpur,2022-08-13
+M01763,Food Merchant 1763,Food & Beverage,Selangor,2025-10-20
+M01764,Food Merchant 1764,Food & Beverage,Kuala Lumpur,2024-06-14
+M01765,Food Merchant 1765,Food & Beverage,Selangor,2025-02-14
+M01766,Food Merchant 1766,Food & Beverage,Kedah,2024-06-22
+M01767,Telco Merchant 1767,Telco,Penang,2023-06-18
+M01768,Food Merchant 1768,Food & Beverage,Kuala Lumpur,2023-05-26
+M01769,Food Merchant 1769,Food & Beverage,Sabah,2024-11-17
+M01770,Petrol Merchant 1770,Petrol,Sabah,2025-07-13
+M01771,Transport Merchant 1771,Transport & Parking,Melaka,2022-07-11
+M01772,Petrol Merchant 1772,Petrol,Terengganu,2025-06-22
+M01773,Transport Merchant 1773,Transport & Parking,Sabah,2025-05-30
+M01774,Online Merchant 1774,Online Marketplace,Kelantan,2022-06-13
+M01775,Transport Merchant 1775,Transport & Parking,Kedah,2022-06-12
+M01776,Convenience Merchant 1776,Convenience Store,Penang,2024-11-08
+M01777,Retail Merchant 1777,Retail & Fashion,Sarawak,2025-06-18
+M01778,Groceries Merchant 1778,Groceries,Selangor,2023-08-14
+M01779,Groceries Merchant 1779,Groceries,Kedah,2024-08-18
+M01780,Convenience Merchant 1780,Convenience Store,Terengganu,2026-02-08
+M01781,Food Merchant 1781,Food & Beverage,Selangor,2023-04-30
+M01782,Petrol Merchant 1782,Petrol,Kelantan,2022-12-04
+M01783,Food Merchant 1783,Food & Beverage,Melaka,2026-01-27
+M01784,Food Merchant 1784,Food & Beverage,Kuala Lumpur,2023-02-25
+M01785,Food Merchant 1785,Food & Beverage,Penang,2023-12-10
+M01786,Online Merchant 1786,Online Marketplace,Melaka,2023-10-26
+M01787,Groceries Merchant 1787,Groceries,Terengganu,2024-02-24
+M01788,Retail Merchant 1788,Retail & Fashion,Selangor,2023-02-08
+M01789,Online Merchant 1789,Online Marketplace,Kuala Lumpur,2024-10-15
+M01790,Food Merchant 1790,Food & Beverage,Sarawak,2024-11-03
+M01791,Retail Merchant 1791,Retail & Fashion,Kuala Lumpur,2022-10-28
+M01792,Groceries Merchant 1792,Groceries,Kuala Lumpur,2023-12-23
+M01793,Food Merchant 1793,Food & Beverage,Selangor,2022-03-28
+M01794,Retail Merchant 1794,Retail & Fashion,Selangor,2022-11-28
+M01795,Entertainment Merchant 1795,Entertainment,Perak,2026-01-20
+M01796,Food Merchant 1796,Food & Beverage,Sabah,2024-01-30
+M01797,Convenience Merchant 1797,Convenience Store,Sabah,2024-07-23
+M01798,Food Merchant 1798,Food & Beverage,Kedah,2025-08-26
+M01799,Convenience Merchant 1799,Convenience Store,Johor,2024-12-06
+M01800,Transport Merchant 1800,Transport & Parking,Kuala Lumpur,2025-04-03
+M01801,Transport Merchant 1801,Transport & Parking,Selangor,2024-12-04
+M01802,Transport Merchant 1802,Transport & Parking,Selangor,2024-01-19
+M01803,Food Merchant 1803,Food & Beverage,Kuala Lumpur,2024-08-06
+M01804,Retail Merchant 1804,Retail & Fashion,Selangor,2023-03-09
+M01805,Retail Merchant 1805,Retail & Fashion,Selangor,2025-08-28
+M01806,Retail Merchant 1806,Retail & Fashion,Selangor,2022-09-27
+M01807,Food Merchant 1807,Food & Beverage,Sabah,2025-08-19
+M01808,Groceries Merchant 1808,Groceries,Sabah,2025-08-10
+M01809,Groceries Merchant 1809,Groceries,Melaka,2022-08-02
+M01810,Food Merchant 1810,Food & Beverage,Kedah,2024-12-01
+M01811,Food Merchant 1811,Food & Beverage,Perak,2026-01-24
+M01812,Groceries Merchant 1812,Groceries,Selangor,2024-05-08
+M01813,Retail Merchant 1813,Retail & Fashion,Perak,2023-05-26
+M01814,Food Merchant 1814,Food & Beverage,Selangor,2025-08-12
+M01815,Petrol Merchant 1815,Petrol,Johor,2024-02-08
+M01816,Convenience Merchant 1816,Convenience Store,Johor,2022-07-02
+M01817,Retail Merchant 1817,Retail & Fashion,Johor,2023-01-09
+M01818,Convenience Merchant 1818,Convenience Store,Kuala Lumpur,2024-10-20
+M01819,Convenience Merchant 1819,Convenience Store,Sarawak,2023-11-15
+M01820,Transport Merchant 1820,Transport & Parking,Kelantan,2022-11-22
+M01821,Entertainment Merchant 1821,Entertainment,Kedah,2025-04-13
+M01822,Convenience Merchant 1822,Convenience Store,Sabah,2022-06-30
+M01823,Convenience Merchant 1823,Convenience Store,Penang,2022-11-25
+M01824,Transport Merchant 1824,Transport & Parking,Selangor,2023-11-30
+M01825,Retail Merchant 1825,Retail & Fashion,Sarawak,2022-03-01
+M01826,Food Merchant 1826,Food & Beverage,Penang,2023-08-05
+M01827,Convenience Merchant 1827,Convenience Store,Kuala Lumpur,2025-09-26
+M01828,Convenience Merchant 1828,Convenience Store,Kuala Lumpur,2025-11-12
+M01829,Entertainment Merchant 1829,Entertainment,Melaka,2025-07-31
+M01830,Convenience Merchant 1830,Convenience Store,Sabah,2023-05-01
+M01831,Convenience Merchant 1831,Convenience Store,Johor,2022-04-08
+M01832,Utilities Merchant 1832,Utilities,Perak,2025-05-07
+M01833,Convenience Merchant 1833,Convenience Store,Johor,2023-07-14
+M01834,Food Merchant 1834,Food & Beverage,Johor,2025-01-28
+M01835,Food Merchant 1835,Food & Beverage,Kuala Lumpur,2022-06-28
+M01836,Food Merchant 1836,Food & Beverage,Johor,2024-09-28
+M01837,Food Merchant 1837,Food & Beverage,Sarawak,2024-05-29
+M01838,Groceries Merchant 1838,Groceries,Selangor,2025-10-12
+M01839,Retail Merchant 1839,Retail & Fashion,Kedah,2022-06-02
+M01840,Retail Merchant 1840,Retail & Fashion,Kuala Lumpur,2023-09-04
+M01841,Food Merchant 1841,Food & Beverage,Sabah,2026-01-24
+M01842,Convenience Merchant 1842,Convenience Store,Sabah,2023-08-08
+M01843,Food Merchant 1843,Food & Beverage,Sabah,2024-09-14
+M01844,Utilities Merchant 1844,Utilities,Perak,2022-08-30
+M01845,Food Merchant 1845,Food & Beverage,Terengganu,2024-12-28
+M01846,Transport Merchant 1846,Transport & Parking,Penang,2023-02-18
+M01847,Groceries Merchant 1847,Groceries,Sarawak,2024-05-08
+M01848,Transport Merchant 1848,Transport & Parking,Sarawak,2025-08-12
+M01849,Groceries Merchant 1849,Groceries,Kuala Lumpur,2024-09-18
+M01850,Retail Merchant 1850,Retail & Fashion,Kuala Lumpur,2023-12-13
+M01851,Food Merchant 1851,Food & Beverage,Johor,2022-10-13
+M01852,Entertainment Merchant 1852,Entertainment,Kuala Lumpur,2023-05-28
+M01853,Convenience Merchant 1853,Convenience Store,Johor,2025-06-27
+M01854,Retail Merchant 1854,Retail & Fashion,Johor,2022-11-21
+M01855,Online Merchant 1855,Online Marketplace,Perak,2024-09-11
+M01856,Telco Merchant 1856,Telco,Selangor,2023-12-29
+M01857,Food Merchant 1857,Food & Beverage,Kelantan,2023-04-27
+M01858,Food Merchant 1858,Food & Beverage,Johor,2024-12-10
+M01859,Food Merchant 1859,Food & Beverage,Sarawak,2023-06-28
+M01860,Food Merchant 1860,Food & Beverage,Selangor,2023-03-07
+M01861,Transport Merchant 1861,Transport & Parking,Johor,2024-03-04
+M01862,Telco Merchant 1862,Telco,Selangor,2025-02-10
+M01863,Telco Merchant 1863,Telco,Sabah,2025-07-20
+M01864,Convenience Merchant 1864,Convenience Store,Kuala Lumpur,2024-08-02
+M01865,Transport Merchant 1865,Transport & Parking,Melaka,2024-09-19
+M01866,Online Merchant 1866,Online Marketplace,Kuala Lumpur,2025-03-27
+M01867,Entertainment Merchant 1867,Entertainment,Perak,2023-02-08
+M01868,Food Merchant 1868,Food & Beverage,Kuala Lumpur,2023-01-12
+M01869,Convenience Merchant 1869,Convenience Store,Perak,2023-12-27
+M01870,Petrol Merchant 1870,Petrol,Johor,2024-08-04
+M01871,Groceries Merchant 1871,Groceries,Johor,2024-08-26
+M01872,Groceries Merchant 1872,Groceries,Selangor,2022-08-19
+M01873,Telco Merchant 1873,Telco,Selangor,2025-03-16
+M01874,Telco Merchant 1874,Telco,Selangor,2023-06-30
+M01875,Entertainment Merchant 1875,Entertainment,Labuan,2025-08-08
+M01876,Petrol Merchant 1876,Petrol,Johor,2024-12-22
+M01877,Food Merchant 1877,Food & Beverage,Selangor,2026-01-14
+M01878,Groceries Merchant 1878,Groceries,Terengganu,2024-08-05
+M01879,Convenience Merchant 1879,Convenience Store,Selangor,2024-03-02
+M01880,Convenience Merchant 1880,Convenience Store,Johor,2022-10-09
+M01881,Convenience Merchant 1881,Convenience Store,Sarawak,2023-08-21
+M01882,Transport Merchant 1882,Transport & Parking,Negeri Sembilan,2025-07-11
+M01883,Groceries Merchant 1883,Groceries,Sarawak,2023-07-28
+M01884,Retail Merchant 1884,Retail & Fashion,Johor,2022-03-22
+M01885,Groceries Merchant 1885,Groceries,Terengganu,2023-01-03
+M01886,Groceries Merchant 1886,Groceries,Selangor,2024-06-11
+M01887,Food Merchant 1887,Food & Beverage,Perlis,2024-08-01
+M01888,Food Merchant 1888,Food & Beverage,Pahang,2026-01-15
+M01889,Online Merchant 1889,Online Marketplace,Melaka,2025-11-01
+M01890,Groceries Merchant 1890,Groceries,Kuala Lumpur,2024-03-08
+M01891,Food Merchant 1891,Food & Beverage,Selangor,2024-04-11
+M01892,Retail Merchant 1892,Retail & Fashion,Sabah,2025-04-16
+M01893,Convenience Merchant 1893,Convenience Store,Penang,2022-03-14
+M01894,Food Merchant 1894,Food & Beverage,Penang,2024-06-11
+M01895,Groceries Merchant 1895,Groceries,Melaka,2023-12-13
+M01896,Food Merchant 1896,Food & Beverage,Perak,2025-03-20
+M01897,Transport Merchant 1897,Transport & Parking,Kuala Lumpur,2025-04-15
+M01898,Food Merchant 1898,Food & Beverage,Johor,2024-09-10
+M01899,Food Merchant 1899,Food & Beverage,Selangor,2024-09-12
+M01900,Food Merchant 1900,Food & Beverage,Selangor,2024-11-02
+M01901,Transport Merchant 1901,Transport & Parking,Selangor,2024-05-20
+M01902,Food Merchant 1902,Food & Beverage,Kelantan,2022-12-08
+M01903,Online Merchant 1903,Online Marketplace,Sarawak,2023-03-03
+M01904,Food Merchant 1904,Food & Beverage,Penang,2025-01-17
+M01905,Transport Merchant 1905,Transport & Parking,Johor,2024-07-16
+M01906,Groceries Merchant 1906,Groceries,Sabah,2022-12-23
+M01907,Groceries Merchant 1907,Groceries,Kelantan,2025-08-09
+M01908,Food Merchant 1908,Food & Beverage,Pahang,2026-01-10
+M01909,Petrol Merchant 1909,Petrol,Penang,2024-07-28
+M01910,Online Merchant 1910,Online Marketplace,Kelantan,2022-12-08
+M01911,Food Merchant 1911,Food & Beverage,Penang,2025-11-08
+M01912,Food Merchant 1912,Food & Beverage,Johor,2022-12-22
+M01913,Entertainment Merchant 1913,Entertainment,Pahang,2023-10-11
+M01914,Convenience Merchant 1914,Convenience Store,Johor,2025-07-12
+M01915,Food Merchant 1915,Food & Beverage,Johor,2024-02-21
+M01916,Food Merchant 1916,Food & Beverage,Kuala Lumpur,2022-12-31
+M01917,Transport Merchant 1917,Transport & Parking,Penang,2022-05-01
+M01918,Retail Merchant 1918,Retail & Fashion,Penang,2023-06-26
+M01919,Transport Merchant 1919,Transport & Parking,Sabah,2024-10-05
+M01920,Utilities Merchant 1920,Utilities,Johor,2024-12-07
+M01921,Convenience Merchant 1921,Convenience Store,Selangor,2022-12-01
+M01922,Groceries Merchant 1922,Groceries,Pahang,2022-08-27
+M01923,Convenience Merchant 1923,Convenience Store,Kuala Lumpur,2024-11-18
+M01924,Groceries Merchant 1924,Groceries,Melaka,2022-08-27
+M01925,Food Merchant 1925,Food & Beverage,Selangor,2022-04-07
+M01926,Food Merchant 1926,Food & Beverage,Perak,2023-12-31
+M01927,Groceries Merchant 1927,Groceries,Penang,2024-05-06
+M01928,Retail Merchant 1928,Retail & Fashion,Kelantan,2023-01-01
+M01929,Food Merchant 1929,Food & Beverage,Selangor,2022-11-13
+M01930,Groceries Merchant 1930,Groceries,Negeri Sembilan,2022-12-20
+M01931,Transport Merchant 1931,Transport & Parking,Penang,2023-05-30
+M01932,Transport Merchant 1932,Transport & Parking,Perak,2022-01-14
+M01933,Petrol Merchant 1933,Petrol,Penang,2022-01-18
+M01934,Petrol Merchant 1934,Petrol,Selangor,2023-07-10
+M01935,Retail Merchant 1935,Retail & Fashion,Penang,2022-01-30
+M01936,Food Merchant 1936,Food & Beverage,Kuala Lumpur,2023-04-23
+M01937,Convenience Merchant 1937,Convenience Store,Kuala Lumpur,2024-05-21
+M01938,Transport Merchant 1938,Transport & Parking,Sabah,2022-02-16
+M01939,Food Merchant 1939,Food & Beverage,Penang,2024-07-15
+M01940,Food Merchant 1940,Food & Beverage,Selangor,2024-07-20
+M01941,Food Merchant 1941,Food & Beverage,Selangor,2024-05-10
+M01942,Convenience Merchant 1942,Convenience Store,Selangor,2024-07-28
+M01943,Groceries Merchant 1943,Groceries,Selangor,2025-04-28
+M01944,Food Merchant 1944,Food & Beverage,Perak,2022-04-17
+M01945,Petrol Merchant 1945,Petrol,Selangor,2022-09-11
+M01946,Entertainment Merchant 1946,Entertainment,Pahang,2023-04-21
+M01947,Food Merchant 1947,Food & Beverage,Selangor,2024-10-29
+M01948,Entertainment Merchant 1948,Entertainment,Selangor,2025-08-02
+M01949,Food Merchant 1949,Food & Beverage,Pahang,2025-10-09
+M01950,Entertainment Merchant 1950,Entertainment,Kuala Lumpur,2024-05-23
+M01951,Utilities Merchant 1951,Utilities,Johor,2023-09-08
+M01952,Food Merchant 1952,Food & Beverage,Terengganu,2023-09-10
+M01953,Retail Merchant 1953,Retail & Fashion,Melaka,2022-03-31
+M01954,Telco Merchant 1954,Telco,Sarawak,2023-11-29
+M01955,Entertainment Merchant 1955,Entertainment,Selangor,2024-02-09
+M01956,Telco Merchant 1956,Telco,Perak,2022-11-09
+M01957,Convenience Merchant 1957,Convenience Store,Putrajaya,2025-02-25
+M01958,Food Merchant 1958,Food & Beverage,Melaka,2025-05-02
+M01959,Online Merchant 1959,Online Marketplace,Selangor,2023-03-30
+M01960,Transport Merchant 1960,Transport & Parking,Johor,2025-10-03
+M01961,Transport Merchant 1961,Transport & Parking,Kuala Lumpur,2022-06-10
+M01962,Groceries Merchant 1962,Groceries,Selangor,2025-09-27
+M01963,Transport Merchant 1963,Transport & Parking,Sarawak,2025-02-26
+M01964,Food Merchant 1964,Food & Beverage,Kuala Lumpur,2022-12-02
+M01965,Retail Merchant 1965,Retail & Fashion,Kuala Lumpur,2024-09-02
+M01966,Food Merchant 1966,Food & Beverage,Selangor,2023-04-12
+M01967,Retail Merchant 1967,Retail & Fashion,Penang,2025-04-14
+M01968,Online Merchant 1968,Online Marketplace,Selangor,2022-08-29
+M01969,Convenience Merchant 1969,Convenience Store,Johor,2023-01-03
+M01970,Convenience Merchant 1970,Convenience Store,Selangor,2023-04-06
+M01971,Groceries Merchant 1971,Groceries,Terengganu,2022-10-27
+M01972,Utilities Merchant 1972,Utilities,Selangor,2023-05-15
+M01973,Retail Merchant 1973,Retail & Fashion,Penang,2024-06-22
+M01974,Groceries Merchant 1974,Groceries,Selangor,2024-08-07
+M01975,Food Merchant 1975,Food & Beverage,Selangor,2024-04-10
+M01976,Food Merchant 1976,Food & Beverage,Selangor,2022-10-12
+M01977,Convenience Merchant 1977,Convenience Store,Selangor,2022-10-31
+M01978,Utilities Merchant 1978,Utilities,Selangor,2025-10-11
+M01979,Retail Merchant 1979,Retail & Fashion,Penang,2023-01-13
+M01980,Food Merchant 1980,Food & Beverage,Sabah,2022-06-04
+M01981,Online Merchant 1981,Online Marketplace,Selangor,2023-11-12
+M01982,Groceries Merchant 1982,Groceries,Johor,2022-01-11
+M01983,Online Merchant 1983,Online Marketplace,Perak,2023-05-29
+M01984,Food Merchant 1984,Food & Beverage,Kuala Lumpur,2025-07-06
+M01985,Transport Merchant 1985,Transport & Parking,Johor,2023-02-06
+M01986,Entertainment Merchant 1986,Entertainment,Selangor,2024-11-21
+M01987,Food Merchant 1987,Food & Beverage,Selangor,2024-01-05
+M01988,Retail Merchant 1988,Retail & Fashion,Johor,2023-06-18
+M01989,Telco Merchant 1989,Telco,Putrajaya,2024-09-19
+M01990,Food Merchant 1990,Food & Beverage,Labuan,2024-06-12
+M01991,Food Merchant 1991,Food & Beverage,Terengganu,2023-04-23
+M01992,Retail Merchant 1992,Retail & Fashion,Johor,2022-12-02
+M01993,Groceries Merchant 1993,Groceries,Selangor,2025-10-07
+M01994,Food Merchant 1994,Food & Beverage,Kuala Lumpur,2022-09-10
+M01995,Convenience Merchant 1995,Convenience Store,Kuala Lumpur,2025-12-10
+M01996,Retail Merchant 1996,Retail & Fashion,Selangor,2023-12-08
+M01997,Food Merchant 1997,Food & Beverage,Selangor,2026-02-04
+M01998,Groceries Merchant 1998,Groceries,Johor,2023-06-14
+M01999,Online Merchant 1999,Online Marketplace,Kuala Lumpur,2024-04-28
+M02000,Convenience Merchant 2000,Convenience Store,Selangor,2024-07-11

@@ -1,0 +1,38 @@
+/// App or web.
+table dim_channel
+	lineageTag: 1e1d830b-61d8-5195-b2de-7ebd8ca3abc3
+
+	column channel
+		dataType: string
+		lineageTag: 00622e13-8039-5690-81b6-f4e2ea1352e4
+		summarizeBy: none
+		sourceColumn: channel
+		sortByColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	column sort_order
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 70044e8d-cdda-5f5d-aca2-9621947fcbca
+		summarizeBy: none
+		sourceColumn: sort_order
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_channel = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_channel.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"channel", type text},
+				        {"sort_order", Int64.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

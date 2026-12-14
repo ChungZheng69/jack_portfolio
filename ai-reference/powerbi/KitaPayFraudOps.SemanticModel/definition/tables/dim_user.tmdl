@@ -1,0 +1,84 @@
+/// Wallet users. Used for the Account 360 drill-through.
+table dim_user
+	lineageTag: 69c61d43-05b4-5f40-8b3e-06c102447a8c
+
+	column user_id
+		dataType: string
+		lineageTag: 9b7a367c-91f3-5393-9c4f-280c14de8031
+		summarizeBy: none
+		sourceColumn: user_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column signup_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 34e914d1-9d13-52cf-bd7b-3e17abccb1bc
+		summarizeBy: none
+		sourceColumn: signup_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column state
+		dataType: string
+		lineageTag: 8b7ba82e-0143-5593-91d0-5401eeff0786
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column age_band
+		dataType: string
+		lineageTag: 8c8a2bd7-a70f-5ec4-acd8-17c4f13cac78
+		summarizeBy: none
+		sourceColumn: age_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column kyc_tier
+		dataType: string
+		lineageTag: d527e801-af1d-530f-ba70-dadedef2f5ea
+		summarizeBy: none
+		sourceColumn: kyc_tier
+
+		annotation SummarizationSetBy = Automatic
+
+	column joined_in_period
+		dataType: boolean
+		lineageTag: a77c1ab2-ff5f-5c24-b202-48214e005bfe
+		summarizeBy: none
+		sourceColumn: joined_in_period
+
+		annotation SummarizationSetBy = Automatic
+
+	column devices_linked
+		dataType: int64
+		formatString: 0
+		lineageTag: ee404153-537d-5532-80bd-4514a9cb326c
+		summarizeBy: none
+		sourceColumn: devices_linked
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_user = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_user.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"user_id", type text},
+				        {"signup_date", type date},
+				        {"state", type text},
+				        {"age_band", type text},
+				        {"kyc_tier", type text},
+				        {"joined_in_period", type logical},
+				        {"devices_linked", Int64.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

@@ -1,0 +1,9 @@
+rule_id,rule_name,logic_description,weight,threshold,target_typology,active_from
+R01,Transfer velocity,4 or more outgoing transfers by one user within 60 minutes,30,count >= 4 in 60 min,Account takeover / mule,2026-01-01
+R02,New device + high value,"Outgoing transfer of RM1,000+ within 24 hours of linking a new device",35,amount >= 1000 and device age < 24h,Account takeover,2026-01-01
+R03,Mule fan-in,Cash-out or bank transfer after receiving P2P from 5+ different senders in the previous 24 hours,40,distinct senders >= 5 in 24h,Money mule,2026-01-01
+R04,Device sharing on promo payout,Promo credit paid to an account on a device linked to 4+ accounts in the last 30 days,30,accounts on device >= 4 in 30 days,Promo abuse,2026-01-01
+R05,"First-time payee, large transfer","Transfer of RM1,500+ to a payee first added in the last 24 hours",30,amount >= 1500 and payee age < 24h,Impersonation scam,2026-01-01
+R06,Card top-up then cash-out,"Outgoing transfer within 30 min of a card top-up covering 80%+ of it, on an account under 7 days old",45,"top-up >= 80% of amount, gap <= 30 min, account age < 7 days",Stolen card,2026-01-01
+R07,Security change then drain,Outgoing transfer of RM500+ within 2 hours of a password reset or phone-number change,45,amount >= 500 and security change < 2h before,Account takeover,2026-01-01
+R08,Risky network,"Outgoing transfer from a foreign IP, VPN or hosting network",15,ip_country != MY or VPN or hosting IP,Any,2026-01-01

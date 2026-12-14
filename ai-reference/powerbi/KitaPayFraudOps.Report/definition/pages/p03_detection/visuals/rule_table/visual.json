@@ -1,0 +1,169 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.2.0/schema.json",
+  "name": "rule_table",
+  "position": {
+    "x": 16,
+    "y": 222,
+    "z": 22000,
+    "height": 462,
+    "width": 740,
+    "tabOrder": 22000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_rule"
+                    }
+                  },
+                  "Property": "rule_label"
+                }
+              },
+              "queryRef": "dim_rule.rule_label",
+              "nativeQueryRef": "rule_label",
+              "displayName": "Rule"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_rule"
+                    }
+                  },
+                  "Property": "queue"
+                }
+              },
+              "queryRef": "dim_rule.queue",
+              "nativeQueryRef": "queue",
+              "displayName": "Queue"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Rule Hits"
+                }
+              },
+              "queryRef": "_Measures.Rule Hits",
+              "nativeQueryRef": "Rule Hits",
+              "displayName": "Hits"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Rule Share of Hits %"
+                }
+              },
+              "queryRef": "_Measures.Rule Share of Hits %",
+              "nativeQueryRef": "Rule Share of Hits %",
+              "displayName": "Share of hits"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Rule Precision"
+                }
+              },
+              "queryRef": "_Measures.Rule Precision",
+              "nativeQueryRef": "Rule Precision",
+              "displayName": "Precision"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Rule FP Rate"
+                }
+              },
+              "queryRef": "_Measures.Rule FP Rate",
+              "nativeQueryRef": "Rule FP Rate",
+              "displayName": "False-positive rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Rule Fraud Loss Flagged (MYR)"
+                }
+              },
+              "queryRef": "_Measures.Rule Fraud Loss Flagged (MYR)",
+              "nativeQueryRef": "Rule Fraud Loss Flagged (MYR)",
+              "displayName": "Fraud value flagged"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Rule Hits"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rule scorecard (back-test)'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

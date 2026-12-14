@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KitaPay Fraud Ops · Portfolio case study</title>
+  <meta name="description" content="A fraud-operations command centre for a fictional Malaysian e-wallet: synthetic data, SQL detection rules, Power BI and an interactive dashboard.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#dashboard">Skip to dashboard</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>KitaPay Fraud Ops</a>
+    <nav aria-label="Sections">
+      <a href="#case-study">Case study</a>
+      <a href="#dashboard">Dashboard</a>
+      <a href="#method">Method</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- ================= Case study landing ================= -->
+    <section id="case-study" class="hero">
+      <p class="eyebrow">Portfolio case study · synthetic data · fictional brand</p>
+      <h1>A fraud-ops command centre for a Malaysian e&#8209;wallet</h1>
+      <p class="lede">
+        KitaPay is a fictional e-wallet with 40,000 users and 313,000 transactions over six months
+        (June–November 2026). Its fraud team works an alert queue on day and night shifts. This project asks
+        the questions a fraud operations lead would ask on a Monday morning, and answers them with SQL
+        detection rules, a Power BI model and this dashboard.
+      </p>
+      <div class="hero-stats" id="hero-stats" aria-live="polite"></div>
+      <ol class="steps">
+        <li><strong>Simulate</strong> users, devices, payments, five fraud types and a case queue in Python, with realistic messy data.</li>
+        <li><strong>Detect</strong> with eight weighted SQL rules in DuckDB, scored 0–100 and back-tested on every transaction.</li>
+        <li><strong>Model</strong> a star schema in Power BI (TMDL + PBIR) with time intelligence, drill-through and a threshold what-if.</li>
+        <li><strong>Explain</strong> in five steps: overview, patterns, detection, operations, recommended actions.</li>
+      </ol>
+      <a class="cta" href="#dashboard">Explore the dashboard ↓</a>
+    </section>
+
+    <!-- ================= Dashboard ================= -->
+    <section id="dashboard" aria-label="Dashboard">
+      <div class="filterbar" role="region" aria-label="Filters">
+        <div class="filters">
+          <label>From <select id="f-m0"></select></label>
+          <label>To <select id="f-m1"></select></label>
+          <label>Fraud type <select id="f-typ"></select></label>
+          <label>Channel <select id="f-ch"></select></label>
+          <label>State <select id="f-st"></select></label>
+          <label>Risk band <select id="f-band"></select></label>
+          <button type="button" id="f-reset" class="btn">Reset filters</button>
+        </div>
+        <p class="filter-note" id="filter-note">Tip: click a bar to filter the whole dashboard by it; click again to clear.</p>
+      </div>
+
+      <nav class="storynav" aria-label="Story steps">
+        <a href="#overview"><span>1</span> Overview</a>
+        <a href="#patterns"><span>2</span> Patterns</a>
+        <a href="#detection"><span>3</span> Detection</a>
+        <a href="#operations"><span>4</span> Operations</a>
+        <a href="#actions"><span>5</span> Actions</a>
+      </nav>
+
+      <div id="load-error" class="notice" hidden></div>
+
+      <!-- 1 Overview -->
+      <section id="overview" class="page">
+        <p class="step">Step 1 of 5 · Overview</p>
+        <h2>Is fraud getting worse, and what is it costing us?</h2>
+        <div class="kpis" id="kpis-overview"></div>
+        <p class="headline" id="headline" aria-live="polite"></p>
+        <div class="grid g-2-1-1">
+          <figure class="card">
+            <figcaption>
+              <h3>Weekly trend</h3>
+              <div class="seg" id="trend-metric" role="group" aria-label="Trend metric"></div>
+            </figcaption>
+            <div class="chart" id="ch-trend"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Gross loss by fraud type</h3><p class="sub">Click a bar to filter</p></figcaption>
+            <div class="chart" id="ch-loss-type"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Loss vs money held or recovered</h3><p class="sub">By month · click a month to filter</p></figcaption>
+            <div class="chart" id="ch-loss-month"></div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 2 Patterns -->
+      <section id="patterns" class="page">
+        <p class="step">Step 2 of 5 · Patterns</p>
+        <h2>Where, when and how is fraud happening?</h2>
+        <div class="grid g-2-1-1">
+          <figure class="card">
+            <figcaption><h3>Fraud rate by hour of day</h3><p class="sub">Basis points (1 bps = 0.01%) · account takeover peaks while customers sleep</p></figcaption>
+            <div class="chart" id="ch-hour"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Fraud rate by account age</h3><p class="sub">bps</p></figcaption>
+            <div class="chart" id="ch-age"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Fraud rate by device</h3><p class="sub">bps · device linked in the last 24h vs known</p></figcaption>
+            <div class="chart" id="ch-device"></div>
+          </figure>
+        </div>
+        <div class="grid g-2-1">
+          <figure class="card">
+            <figcaption><h3>Fraud transactions by month and type</h3><p class="sub">Campaign months: Merdeka referral drive (late Aug–early Sep), 11.11 sale (Nov)</p></figcaption>
+            <div class="chart tall" id="ch-type-month"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Fraud rate by state</h3><p class="sub">bps · click a bar to filter</p></figcaption>
+            <div class="chart tall" id="ch-state"></div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 3 Detection -->
+      <section id="detection" class="page">
+        <p class="step">Step 3 of 5 · Detection</p>
+        <h2>Which rules earn their alerts, and where should the threshold sit?</h2>
+        <div class="whatif card">
+          <div class="slider">
+            <label for="threshold">What-if alert threshold <output id="threshold-out">30</output></label>
+            <input type="range" id="threshold" min="0" max="100" step="5" value="30">
+            <p class="sub">Production threshold is 30. Every number here is a back-test over all transactions.</p>
+          </div>
+          <div class="kpis kpis-5" id="kpis-whatif"></div>
+        </div>
+        <div class="grid g-1-1">
+          <figure class="card">
+            <figcaption><h3>Precision and recall by threshold</h3><p class="sub">Raising the threshold trades caught fraud for fewer alerts</p></figcaption>
+            <div class="chart" id="ch-threshold"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Precision by rule</h3><p class="sub">Share of each rule's hits that were fraud</p></figcaption>
+            <div class="chart" id="ch-rule-precision"></div>
+          </figure>
+        </div>
+        <figure class="card">
+          <figcaption><h3>Rule scorecard</h3><p class="sub">Click a column heading to sort</p></figcaption>
+          <div class="table-wrap"><table class="data sortable" id="tbl-rules"></table></div>
+        </figure>
+      </section>
+
+      <!-- 4 Operations -->
+      <section id="operations" class="page">
+        <p class="step">Step 4 of 5 · Operations</p>
+        <h2>Is the queue under control, and does speed save money?</h2>
+        <div class="kpis" id="kpis-ops"></div>
+        <div class="grid g-1-1">
+          <figure class="card">
+            <figcaption><h3>SLA breach by month and shift</h3><p class="sub">Share of cases closed after their SLA (Critical 1h, High 4h, Medium 12h)</p></figcaption>
+            <div class="chart" id="ch-sla-month"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Recovery by time to close</h3><p class="sub">Confirmed fraud only · share of value held or recalled</p></figcaption>
+            <div class="chart" id="ch-recovery"></div>
+          </figure>
+        </div>
+        <div class="grid g-1-1">
+          <figure class="card">
+            <figcaption><h3>Average handle time by queue</h3><p class="sub">Minutes of analyst work per case</p></figcaption>
+            <div class="chart" id="ch-queue"></div>
+          </figure>
+          <figure class="card">
+            <figcaption><h3>Productivity by analyst tenure</h3><p class="sub">Analyst shifts follow the month filter only</p></figcaption>
+            <div class="table-wrap"><table class="data" id="tbl-tenure"></table></div>
+          </figure>
+        </div>
+      </section>
+
+      <!-- 5 Actions -->
+      <section id="actions" class="page">
+        <p class="step">Step 5 of 5 · Recommendations</p>
+        <h2>What should we change next quarter?</h2>
+        <p class="sub">Each action is tied to a number on an earlier step. Figures are for the full June–November period.</p>
+        <div class="recs" id="recs"></div>
+        <p class="caveat">
+          Caveats: the last month is understated until late fraud reports arrive (chargebacks take about three weeks).
+          Rule results are a back-test on synthetic data; a real rule change would run in shadow mode first.
+          Any mention of regulation in this project is general, not legal advice.
+        </p>
+      </section>
+    </section>
+
+    <!-- ================= Method ================= -->
+    <section id="method" class="page method">
+      <h2>How it was built</h2>
+      <div class="grid g-1-1-1">
+        <div class="card prose">
+          <h3>Data</h3>
+          <p>A seeded Python generator creates users, devices, payees, merchants and 313k transactions, then injects five fraud
+            types (impersonation scams, account takeover, money mules, promo abuse, stolen-card top-ups) and legitimate look-alikes
+            such as bill splits and new phones. It also simulates a 15-analyst queue with day and night shifts.</p>
+          <p>Messy on purpose: amounts stored as text, state-name aliases, missing channels and devices, duplicate alerts and a
+            six-hour rule-engine outage. The SQL staging layer cleans each one and logs it.</p>
+        </div>
+        <div class="card prose">
+          <h3>Detection</h3>
+          <p>Eight rules written in DuckDB SQL (window functions, as-of joins, self-joins) each add a weight to a 0–100 risk
+            score. Score 30+ raises an alert; bands set the SLA. A reconciliation proves the SQL back-test matches the
+            production alerts, and explains every mismatch.</p>
+          <div class="table-wrap"><table class="data compact" id="tbl-rule-defs"></table></div>
+        </div>
+        <div class="card prose">
+          <h3>Power BI and this site</h3>
+          <p>The same star schema feeds a Power BI project saved as text (TMDL model, PBIR report): 90 documented measures,
+            prior-period comparisons, rolling windows, a threshold what-if, a field-parameter trend and an Account 360
+            drill-through.</p>
+          <p>This page reads a 0.6 MB file of pre-aggregated counts, never raw transactions, and re-filters it in your
+            browser. Totals match the SQL and Power BI exactly.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Synthetic data generated for portfolio purposes. KitaPay is fictional.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>

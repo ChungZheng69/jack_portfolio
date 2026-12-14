@@ -1,0 +1,309 @@
+/// One row per wallet transaction (Jun-Nov 2026), with its risk score and confirmed-fraud label.
+table fact_transactions
+	lineageTag: f883a5f8-fcfc-5b03-a684-a625a40385f1
+
+	column txn_id
+		dataType: string
+		lineageTag: 32030f63-cc9d-5f35-b54d-f56588c2f57d
+		summarizeBy: none
+		sourceColumn: txn_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column date
+		dataType: dateTime
+		isHidden
+		formatString: dd mmm yyyy
+		lineageTag: e4cbd2f8-9231-523d-be05-4aa433fef741
+		summarizeBy: none
+		sourceColumn: date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column txn_ts
+		dataType: dateTime
+		formatString: dd mmm yyyy hh:nn
+		lineageTag: 06329e7c-176e-5cdb-b3c3-7b90aaff8160
+		summarizeBy: none
+		sourceColumn: txn_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column txn_hour
+		dataType: int64
+		formatString: 0
+		lineageTag: 1fdaeac6-03cc-55a0-acb0-38b9033b7371
+		summarizeBy: none
+		sourceColumn: txn_hour
+
+		annotation SummarizationSetBy = Automatic
+
+	column user_id
+		dataType: string
+		isHidden
+		lineageTag: 39f50b2c-93d7-5ee2-957d-19cca76ba6b3
+		summarizeBy: none
+		sourceColumn: user_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column merchant_id
+		dataType: string
+		isHidden
+		lineageTag: bbbf728f-d9a9-538c-9b92-2f682025338f
+		summarizeBy: none
+		sourceColumn: merchant_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column state
+		dataType: string
+		isHidden
+		lineageTag: 2d9c282d-cb54-57bf-a5d3-dc3d0663deca
+		summarizeBy: none
+		sourceColumn: state
+
+		annotation SummarizationSetBy = Automatic
+
+	column channel
+		dataType: string
+		isHidden
+		lineageTag: 86a19c39-185d-563c-84d3-cc1b1df3ba48
+		summarizeBy: none
+		sourceColumn: channel
+
+		annotation SummarizationSetBy = Automatic
+
+	column txn_type
+		dataType: string
+		lineageTag: e043c180-9947-5480-997a-f43f125f9664
+		summarizeBy: none
+		sourceColumn: txn_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column amount_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: 503384d6-fd6e-544f-9ed6-ab7d289f8bf0
+		summarizeBy: sum
+		sourceColumn: amount_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_outflow
+		dataType: boolean
+		lineageTag: 3f6d4687-4b38-544b-8f28-ac7e5981c22f
+		summarizeBy: none
+		sourceColumn: is_outflow
+
+		annotation SummarizationSetBy = Automatic
+
+	column payee_id
+		dataType: string
+		lineageTag: b77e4390-1037-562b-a36e-b6a9bebc7410
+		summarizeBy: none
+		sourceColumn: payee_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column device_id
+		dataType: string
+		lineageTag: 0dfcf6f1-dcc0-56a6-8652-bf5649ee1e03
+		summarizeBy: none
+		sourceColumn: device_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column device_status
+		dataType: string
+		lineageTag: 9150c56e-1eb1-5677-9646-8e205dc450ce
+		summarizeBy: none
+		sourceColumn: device_status
+
+		annotation SummarizationSetBy = Automatic
+
+	column network_type
+		dataType: string
+		lineageTag: 2a88ef8c-7a60-5e71-96eb-ef95f906e517
+		summarizeBy: none
+		sourceColumn: network_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_age_days
+		dataType: int64
+		formatString: 0
+		lineageTag: a5110de2-bb35-5d54-aff3-c05fffa1d637
+		summarizeBy: none
+		sourceColumn: account_age_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column account_age_band
+		dataType: string
+		lineageTag: 356c97db-9c3e-550f-b390-2e87d681ec1c
+		summarizeBy: none
+		sourceColumn: account_age_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_score
+		dataType: int64
+		formatString: 0
+		lineageTag: df804df5-1dea-5d79-9446-2741324e1776
+		summarizeBy: none
+		sourceColumn: risk_score
+
+		annotation SummarizationSetBy = Automatic
+
+	column risk_band
+		dataType: string
+		isHidden
+		lineageTag: 4e5dc552-1f14-5350-9d60-741fdb77b0ac
+		summarizeBy: none
+		sourceColumn: risk_band
+
+		annotation SummarizationSetBy = Automatic
+
+	column rules_hit
+		dataType: string
+		lineageTag: d0eda0c3-e509-5e31-b580-a9cb7f65d08c
+		summarizeBy: none
+		sourceColumn: rules_hit
+
+		annotation SummarizationSetBy = Automatic
+
+	column primary_rule_id
+		dataType: string
+		lineageTag: 972f2d71-177b-582e-a0ca-2afb30de5f32
+		summarizeBy: none
+		sourceColumn: primary_rule_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_alerted
+		dataType: boolean
+		lineageTag: 02bec733-a1bb-5aed-9979-5fe1e8bb3456
+		summarizeBy: none
+		sourceColumn: is_alerted
+
+		annotation SummarizationSetBy = Automatic
+
+	column alert_id
+		dataType: string
+		isHidden
+		lineageTag: c913d211-f53b-5f3b-b250-0d4a5060cb5b
+		summarizeBy: none
+		sourceColumn: alert_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column fraud_typology
+		dataType: string
+		isHidden
+		lineageTag: 6bf9bfbc-07d4-54f2-b594-12c776a40222
+		summarizeBy: none
+		sourceColumn: fraud_typology
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_fraud
+		dataType: boolean
+		lineageTag: 10614aab-71f7-58a5-8904-e0a598ed8f16
+		summarizeBy: none
+		sourceColumn: is_fraud
+
+		annotation SummarizationSetBy = Automatic
+
+	column loss_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: c5948278-bb85-5425-9acd-caf0face400f
+		summarizeBy: sum
+		sourceColumn: loss_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	column reported_date
+		dataType: dateTime
+		formatString: dd mmm yyyy
+		lineageTag: 0055322e-085b-5644-a340-d7e934b0fb22
+		summarizeBy: none
+		sourceColumn: reported_date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column days_to_report
+		dataType: int64
+		formatString: 0
+		lineageTag: d396f41e-c2fc-5139-b645-1841c247af82
+		summarizeBy: none
+		sourceColumn: days_to_report
+
+		annotation SummarizationSetBy = Automatic
+
+	column report_source
+		dataType: string
+		lineageTag: 5ac64a1b-5741-56f1-8962-ed48b067ea46
+		summarizeBy: none
+		sourceColumn: report_source
+
+		annotation SummarizationSetBy = Automatic
+
+	column recovered_myr
+		dataType: decimal
+		formatString: #,0.00
+		lineageTag: bdf9463f-d570-5818-806a-adc1ca9ec179
+		summarizeBy: sum
+		sourceColumn: recovered_myr
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_transactions = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "fact_transactions.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"txn_id", type text},
+				        {"date", type date},
+				        {"txn_ts", type datetime},
+				        {"txn_hour", Int64.Type},
+				        {"user_id", type text},
+				        {"merchant_id", type text},
+				        {"state", type text},
+				        {"channel", type text},
+				        {"txn_type", type text},
+				        {"amount_myr", Currency.Type},
+				        {"is_outflow", type logical},
+				        {"payee_id", type text},
+				        {"device_id", type text},
+				        {"device_status", type text},
+				        {"network_type", type text},
+				        {"account_age_days", Int64.Type},
+				        {"account_age_band", type text},
+				        {"risk_score", Int64.Type},
+				        {"risk_band", type text},
+				        {"rules_hit", type text},
+				        {"primary_rule_id", type text},
+				        {"is_alerted", type logical},
+				        {"alert_id", type text},
+				        {"fraud_typology", type text},
+				        {"is_fraud", type logical},
+				        {"loss_myr", Currency.Type},
+				        {"reported_date", type date},
+				        {"days_to_report", Int64.Type},
+				        {"report_source", type text},
+				        {"recovered_myr", Currency.Type}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table

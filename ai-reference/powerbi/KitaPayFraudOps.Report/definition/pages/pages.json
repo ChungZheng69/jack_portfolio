@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/pagesMetadata/1.0.0/schema.json",
+  "pageOrder": [
+    "p01_overview",
+    "p02_patterns",
+    "p03_detection",
+    "p04_ops",
+    "p05_recommendations",
+    "p06_account360"
+  ],
+  "activePageName": "p01_overview"
+}

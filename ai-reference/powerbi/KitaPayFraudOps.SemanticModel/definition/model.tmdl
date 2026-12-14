@@ -1,0 +1,31 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder","fact_transactions","fact_alerts","fact_cases","fact_rule_hits","dim_date","dim_user","dim_merchant","dim_location","dim_channel","dim_typology","dim_risk_band","dim_rule","dim_analyst","dim_device_link"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table _Measures
+ref table 'Risk Score Threshold'
+ref table 'Trend Metric'
+ref table fact_transactions
+ref table fact_alerts
+ref table fact_cases
+ref table fact_rule_hits
+ref table dim_date
+ref table dim_user
+ref table dim_merchant
+ref table dim_location
+ref table dim_channel
+ref table dim_typology
+ref table dim_risk_band
+ref table dim_rule
+ref table dim_analyst
+ref table dim_device_link

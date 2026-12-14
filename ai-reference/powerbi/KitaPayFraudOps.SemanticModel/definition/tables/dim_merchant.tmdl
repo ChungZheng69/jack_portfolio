@@ -1,0 +1,53 @@
+/// Merchants for QR and bill payments. 'N/A' for non-merchant transactions.
+table dim_merchant
+	lineageTag: 039987a0-b278-5580-897d-50e7e1de4e85
+
+	column merchant_id
+		dataType: string
+		lineageTag: 38cca862-84ac-5634-9a35-c3f0024496b6
+		summarizeBy: none
+		sourceColumn: merchant_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column merchant_name
+		dataType: string
+		lineageTag: 1be993b8-4b35-5e7d-b7fe-8f60eb56df93
+		summarizeBy: none
+		sourceColumn: merchant_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column merchant_category
+		dataType: string
+		lineageTag: 403ec62d-84c8-5f66-9aa0-bb53f996ca95
+		summarizeBy: none
+		sourceColumn: merchant_category
+
+		annotation SummarizationSetBy = Automatic
+
+	column merchant_state
+		dataType: string
+		lineageTag: c21bd570-62fe-5db9-9bcf-ebc33660089e
+		summarizeBy: none
+		sourceColumn: merchant_state
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_merchant = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "dim_merchant.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    // en-US culture so dates (yyyy-mm-dd) and decimals (.) parse the same on every PC
+				    Typed = Table.TransformColumnTypes(Promoted, {
+				        {"merchant_id", type text},
+				        {"merchant_name", type text},
+				        {"merchant_category", type text},
+				        {"merchant_state", type text}
+				    }, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
