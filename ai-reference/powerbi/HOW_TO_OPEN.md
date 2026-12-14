@@ -97,6 +97,18 @@ pip install jsonschema
 python ai-reference/tools/validate_pbir.py --schemas path/to/json-schemas
 ```
 
+To check the model files with Microsoft's own Tabular Object Model (the library Power BI
+tools use to read TMDL), install the .NET 8 SDK and run:
+
+```
+dotnet run --project ai-reference/tools/tmdl_check -- ai-reference/powerbi/KitaPayFraudOps.SemanticModel/definition
+```
+
+It loads every table, column, measure and relationship, writes the model back out and reads
+it again. Last result: 17 tables, 154 columns, 90 measures, 30 relationships, round-trip
+identical apart from whitespace. It does **not** evaluate DAX (that needs the Power BI
+engine), so step 5 above is still the final test.
+
 ## 8. Rebuilding the report files
 
 The report folder is generated: edit the spec in `tools/build_report.py`, then run
