@@ -4,3 +4,5 @@ data/raw/
 data/kitapay.duckdb
 data/kitapay.duckdb.wal
 __pycache__/
+# Star-schema CSVs for Power BI (~75 MB, mostly fact_transactions): rebuilt by run_all.py
+data/model/
